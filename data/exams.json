@@ -1,7 +1,346 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-28",
   "exams": [
+    {
+      "id": "122",
+      "title": "Examen 122",
+      "date": "2026-11-28",
+      "level": "Muy alto",
+      "timeMinutes": 30,
+      "blocks": [
+        "Temario general y normativa RTVE",
+        "Conocimientos básicos",
+        "Tratamiento digital de la señal de televisión",
+        "Equipos de medida y control",
+        "Grabación y reproducción de vídeo",
+        "Edición de vídeo",
+        "Lenguaje audiovisual y teoría del montaje",
+        "Prevención de riesgos laborales"
+      ],
+      "questions": [
+        {
+          "planIndex": 1,
+          "conceptId": "norm_ley17_organizacion",
+          "difficulty": "media",
+          "questionType": "procedimiento",
+          "prompt": "Según la Ley 17/2006, en la organización básica de la Corporación RTVE, ¿qué órgano tiene competencia para aprobar la estructura organizativa y los presupuestos de la Corporación?",
+          "options": [
+            "La Comisión Parlamentaria de Cultura",
+            "La Presidencia del Gobierno",
+            "El Director de Informativos",
+            "El Consejo de Administración"
+          ],
+          "correctIndex": 3,
+          "explanation": "El Consejo de Administración es el órgano encargado de gobierno y gestión que aprueba la estructura y el presupuesto; la Presidencia del Gobierno y la Comisión parlamentaria no realizan esa aprobación operativa, y el Director de Informativos es un órgano técnico sin competencia presupuestaria.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 2,
+          "conceptId": "prl_incendio",
+          "difficulty": "difícil",
+          "questionType": "aplicación",
+          "prompt": "Conato de incendio en una consola eléctrica con chispas visibles y tensión presente: actuación prioritaria.",
+          "options": [
+            "Cortar inmediatamente la alimentación eléctrica y, si es seguro, extinguir con CO2 o polvo adecuado; activar evacuación si procede",
+            "Intentar apagar con agua pulverizada y aislar el área manteniendo la alimentación hasta la extinción",
+            "Usar extintor de clase A (agua) y ventilar sin cortar la alimentación",
+            "Retirar objetos cercanos y esperar a que el humo disminuya antes de actuar"
+          ],
+          "correctIndex": 0,
+          "explanation": "La primera prioridad es eliminar la tensión eléctrica para evitar electrocución y reencendido; los agentes no conductores aptos para fuegos eléctricos (CO2 o polvo) son adecuados. Agua es peligrosa en fuegos eléctricos y mantener alimentación aumenta riesgo.",
+          "category": "Prevención de riesgos laborales"
+        },
+        {
+          "planIndex": 3,
+          "conceptId": "measure_blackburst_trilevel",
+          "difficulty": "fácil",
+          "questionType": "diagnóstico",
+          "prompt": "En una instalación mixta SD/HD, ¿qué señal de sincronismo es la más adecuada como referencia primaria para fuentes HD?",
+          "options": [
+            "LTC (timecode analógico)",
+            "Black‑burst (PAL/NTSC)",
+            "Tri‑level sync",
+            "Silencio de línea VBI"
+          ],
+          "correctIndex": 2,
+          "explanation": "Tri‑level sync proporciona mayor ancho de banda y estabilidad temporal requerida por HD; black‑burst es adecuado para SD; LTC es código de tiempo, no referencia de línea de vídeo; silencio VBI no es referencia de sincronismo.",
+          "category": "Equipos de medida y control"
+        },
+        {
+          "planIndex": 4,
+          "conceptId": "edit_multicam_timecode",
+          "difficulty": "fácil",
+          "questionType": "directa",
+          "prompt": "Condición necesaria para garantizar una sincronización multicámara fiable cuando todas usan código de tiempo común:",
+          "options": [
+            "Que solo una cámara lleve timecode y las demás se sincronicen por audio",
+            "Que las cámaras tengan zonas de exposición iguales aunque con TC independiente",
+            "Que todas las cámaras registren el mismo framerate y tengan el timecode alineado (jam‑sync) o continuo coherente",
+            "Que las cámaras graben en formatos distintos para evitar colisiones de TC"
+          ],
+          "correctIndex": 2,
+          "explanation": "Para edición multicámara fiable es imprescindible que las cámaras compartan mismo framerate y un TC común o jam‑sync; las otras opciones no garantizan sincronía temporal precisa.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 5,
+          "conceptId": "language_ritmo",
+          "difficulty": "media",
+          "questionType": "interpretación",
+          "prompt": "Definición que mejor distingue ritmo interno y ritmo externo del montaje:",
+          "options": [
+            "Ritmo interno = movimiento y dinámica dentro del plano; ritmo externo = duración y cadencia de los planos en la secuencia",
+            "Ritmo interno = duración de los planos; ritmo externo = color y contraste",
+            "Ritmo interno = tempo musical empleado; ritmo externo = velocidad de cámara",
+            "Ritmo interno = montaje paralelo; ritmo externo = montaje alterno"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ritmo interno se refiere a la energía y movimiento dentro de un plano; ritmo externo es la relación temporal entre planos (duraciones y cortes). Las demás opciones confunden conceptos distintos.",
+          "category": "Lenguaje audiovisual y teoría del montaje"
+        },
+        {
+          "planIndex": 6,
+          "conceptId": "measure_gamut_legalizer",
+          "difficulty": "difícil",
+          "questionType": "procedimiento",
+          "prompt": "Procedimiento operativo ordenado y adecuado para garantizar que una señal cumpla niveles legales de luminancia y gamut antes de playout:",
+          "options": [
+            "Aplicar una LUT creativa para preservar intención cromática y confiar en que el monitor lo ajustará al gamut",
+            "Medir con forma de onda y vectorscopio; aplicar legalizer para recortar niveles fuera de gama y clips de luminancia; volver a verificar y documentar la corrección",
+            "Ajustar únicamente el master RGB en la sesión de edición sin monitorizar en forma de onda; comprobar solo visualmente",
+            "Normalizar la señal mediante compresión dinámica de luminancia sin medición previa"
+          ],
+          "correctIndex": 1,
+          "explanation": "La secuencia correcta es medir, aplicar un legalizer/técnica de limitación específica y verificar; aplicar LUTs creativas o ajustes sin medición puede incumplir legalidad y la verificación visual sin forma de onda es insuficiente.",
+          "category": "Equipos de medida y control"
+        },
+        {
+          "planIndex": 7,
+          "conceptId": "edit_directos_growing",
+          "difficulty": "fácil",
+          "questionType": "directa",
+          "prompt": "Sobre ficheros en crecimiento ('growing files') usados en retransmisiones en directo, indique la afirmación correcta:",
+          "options": [
+            "Nunca es posible acceder a la esencia hasta que el fichero se cierre totalmente",
+            "Se pueden ingerir o copiar mientras el fichero crece, pero la esencia puede estar incompleta hasta el cierre y requerir reconformado al finalizar",
+            "El fichero en crecimiento contiene solo metadatos hasta que se finaliza y no permite reproducción parcial",
+            "Los sistemas modernos obligan a duplicar el fichero completo antes de empezar la reproducción"
+          ],
+          "correctIndex": 1,
+          "explanation": "Los growing files permiten ingest y reproducción parcial durante el directo, pero la esencia puede cambiar hasta el cierre y a menudo requiere verificación/reconformado; las otras opciones son absolutos incorrectos.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 8,
+          "conceptId": "norm_ley5_independencia",
+          "difficulty": "media",
+          "questionType": "compatibilidad",
+          "prompt": "Finalidad esencial de la reforma de 2017 y su consecuencia inmediata en la elección de los órganos de RTVE:",
+          "options": [
+            "Restaurar la independencia y pluralismo de la Corporación, estableciendo elección parlamentaria de sus órganos",
+            "Privatizar la gestión y delegar la elección en la Administración estatal directa",
+            "Transferir la elección de órganos al Consejo de Administración sin intervención parlamentaria",
+            "Sustituir la elección parlamentaria por nombramiento por la Comisión Europea"
+          ],
+          "correctIndex": 0,
+          "explanation": "La Ley 5/2017 buscó recuperar independencia y pluralismo mediante un procedimiento de elección parlamentaria de los órganos; las demás opciones no reflejan la reforma.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 9,
+          "conceptId": "digital_lut_log",
+          "difficulty": "media",
+          "questionType": "interpretación",
+          "prompt": "Cuál es la diferencia operativa entre una LUT de visualización para señales logarítmicas y una LUT creativa de corrección:",
+          "options": [
+            "Ambas realizan la misma transformación técnica y son intercambiables en playout",
+            "La LUT de visualización transforma log a dominio de visualización técnico (gamma/white) para monitoraje; la LUT creativa altera estética y colorimetría con fines artísticos",
+            "La LUT de visualización añade ganancia y ruido; la creativa solo recorta crominancia",
+            "La LUT creativa está diseñada exclusivamente para monitors de cámara y no puede aplicarse en software de color"
+          ],
+          "correctIndex": 1,
+          "explanation": "La LUT de visualización convierte señales log al espacio de visión correcto para evaluación técnica; la creativa busca una intención estética. No son intercambiables sin afectar resultado; las otras afirmaciones son incorrectas.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 10,
+          "conceptId": "record_raid_niveles",
+          "difficulty": "media",
+          "questionType": "diagnóstico",
+          "prompt": "¿Qué configuración RAID ofrece, como característica estándar, posibilidad de reconstrucción tras la pérdida simultánea de dos discos en ubicaciones arbitrarias del conjunto?",
+          "options": [
+            "RAID1",
+            "RAID5",
+            "RAID0",
+            "RAID6"
+          ],
+          "correctIndex": 3,
+          "explanation": "RAID6 emplea doble paridad permitiendo reconstrucción ante fallo simultáneo de dos discos; RAID5 tolera un disco, RAID0 no tolera fallos y RAID1 es espejo que tolera fallo según organización pero no dos discos arbitrarios.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 11,
+          "conceptId": "digital_mxf_op1a_opatom",
+          "difficulty": "fácil",
+          "questionType": "excepción",
+          "prompt": "Indique la afirmación que constituye una excepción respecto a las diferencias operativas entre MXF OP1a y OP‑Atom:",
+          "options": [
+            "OP‑Atom almacena la esencia en archivos separados por pista, facilitando edición y reconformado",
+            "OP1a impide la transmisión por streaming en entornos broadcast y convierte automáticamente a MP4",
+            "OP1a empaqueta todo el contenido de un programa en un solo fichero, adecuado para entrega final",
+            "OP‑Atom facilita el reemplazo individual de pistas sin reempaquetar todo el programa"
+          ],
+          "correctIndex": 1,
+          "explanation": "La afirmación sobre OP1a que asegura que 'impide la transmisión y convierte automáticamente a MP4' es falsa (excepción). OP1a es un contenedor de entrega que no obliga a conversión automática a MP4; las demás describen características operativas reales.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 12,
+          "conceptId": "prl_postura",
+          "difficulty": "difícil",
+          "questionType": "comparación",
+          "prompt": "Comparación entre configuraciones posturales: ¿cuál reúne los ajustes ergonómicos recomendados para prevenir trastornos musculoesqueléticos en un puesto de edición?",
+          "options": [
+            "Asiento alto sin reposapiés, respaldo inclinado al máximo y antebrazos apoyados en ángulo de 45°",
+            "Asiento bajo con rodillas por encima de cadera, sin apoyo lumbar, antebrazos elevados y pantalla baja",
+            "Altura de asiento que deje pies apoyados, soporte lumbar ajustado, antebrazos paralelos al plano de trabajo y pantalla a nivel ocular",
+            "Reposapiés elevado, respaldo rígido y antebrazos sin apoyo para mayor libertad de movimiento"
+          ],
+          "correctIndex": 2,
+          "explanation": "La configuración correcta incluye pies apoyados, apoyo lumbar, antebrazos paralelos y pantalla a nivel ocular; las otras opciones introducen factores de riesgo postural.",
+          "category": "Prevención de riesgos laborales"
+        },
+        {
+          "planIndex": 13,
+          "conceptId": "basic_cpu_gpu_ram",
+          "difficulty": "media",
+          "questionType": "compatibilidad",
+          "prompt": "Compatibilidad entre carga de trabajo y cuellos de botella típicos en postproducción:",
+          "options": [
+            "GPU únicamente determina todos los cuellos de botella en edición moderna",
+            "Render y encoding intensivos → GPU; efectos en tiempo real → RAM; timelines grandes → CPU",
+            "Playback y efectos en tiempo real → CPU; encoding → RAM; caches → GPU",
+            "Render y encoding intensivos → CPU; efectos en tiempo real y aceleración de playback → GPU; proyectos grandes con múltiples pistas y caches → RAM"
+          ],
+          "correctIndex": 3,
+          "explanation": "CPU suele gobernar tareas de render/export; GPU acelera efectos y playback en tiempo real; RAM es crítica para manejar grandes timelines y caches. Las otras opciones asignan incorrectamente las funciones.",
+          "category": "Conocimientos básicos"
+        },
+        {
+          "planIndex": 14,
+          "conceptId": "edit_mezclador_key",
+          "difficulty": "difícil",
+          "questionType": "diagnóstico",
+          "prompt": "Diagnóstico: en un mezclador, la clave (key) aparece en preview correctamente pero al ejecutar AUTO la clave no aparece en la salida program. ¿Cuál es la causa más probable?",
+          "options": [
+            "El botón CUT/TAKE está configurado para desplazar la clave a una capa inferior",
+            "El generador de crominancia (chroma) está fuera de rango y no detecta la clave en AUTO",
+            "El crosspoint físico del canal de entrada está desconectado aunque preview lo muestra",
+            "La clave está asignada solo al bus de preview y no al bus de programa/auto"
+          ],
+          "correctIndex": 3,
+          "explanation": "Si la clave está armada solo en preview, al ejecutar AUTO no se transmite a program; el problema es de enrutamiento/armado de bus. Las otras causas son menos coherentes con la discrepancia preview vs program tras AUTO.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 15,
+          "conceptId": "norm_convenio_clasificacion",
+          "difficulty": "media",
+          "questionType": "procedimiento",
+          "prompt": "Según el III Convenio Colectivo de RTVE, ¿qué criterio operativo se emplea habitualmente para la clasificación profesional y organización del trabajo?",
+          "options": [
+            "La complejidad y responsabilidad del puesto y las funciones asignadas",
+            "La antigüedad exclusiva del trabajador",
+            "La afiliación sindical del trabajador",
+            "El horario preferente del trabajador"
+          ],
+          "correctIndex": 0,
+          "explanation": "La clasificación profesional se basa en la complejidad, responsabilidad y funciones del puesto; antigüedad, afiliación sindical u horario no son criterios primarios de clasificación.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 16,
+          "conceptId": "record_xdcam_estructura",
+          "difficulty": "media",
+          "questionType": "comparación",
+          "prompt": "En soportes XDCAM con spanning, ¿qué afirmación describe mejor la operativa y su dependencia de herramientas compatibles?",
+          "options": [
+            "Spanning elimina los índices y obliga a reindexar manualmente cada fragmento antes de reproducción",
+            "Spanning crea múltiples ficheros independientes sin relación entre ellos; cualquier reproductor mostrará cada fragmento como clip separado",
+            "Spanning concatena físicamente los fragmentos en un único fichero binario que siempre puede leerse sin metadatos",
+            "El spanning fragmenta una grabación larga en varios ficheros ligados por metadatos; para presentar el clip como unidad única se requiere un reproductor o herramienta compatible que interprete esos metadatos"
+          ],
+          "correctIndex": 3,
+          "explanation": "Spanning genera fragmentos con metadatos que los enlazan; una herramienta compatible los presenta como un solo clip. No son independientes sin relación ni concatenados físicamente en un único fichero.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 17,
+          "conceptId": "language_intelectual",
+          "difficulty": "fácil",
+          "questionType": "directa",
+          "prompt": "En el montaje intelectual basado en yuxtaposición, ¿qué recurso formal se utiliza para producir una relación de significado entre dos planos que no comparten continuidad diegética?",
+          "options": [
+            "Raccord de mirada o de acción para asegurar continuidad espacial y temporal.",
+            "Inserción de un primer plano documental del objeto presente en la escena para clarificar la acción.",
+            "Asociación metafórica o analógica entre las dos imágenes (contraste, semejanza o alegoría) que sugiere una idea o juicio.",
+            "Igualación del tempo y la duración de ambos planos para neutralizar impactos interpretativos y mantener coherencia rítmica."
+          ],
+          "correctIndex": 2,
+          "explanation": "La opción correcta es la C: el montaje intelectual funciona por asociación metafórica o analógica entre planos yuxtapuestos, de modo que el espectador construye una idea o juicio a partir del contraste o la semejanza simbólica entre imágenes que no pertenecen a la misma continuidad diegética. La B describe un insert expositivo que identifica literalmente un elemento diegético, no una relación simbólica creada por yuxtaposición; la A es un recurso de raccord orientado a la continuidad espacio‑temporal; la D se refiere al control del ritmo, que modula la recepción pero no establece por sí mismo la relación semántica de tipo intelectual.",
+          "category": "Lenguaje audiovisual y teoría del montaje"
+        },
+        {
+          "planIndex": 18,
+          "conceptId": "digital_intra_longgop",
+          "difficulty": "media",
+          "questionType": "aplicación",
+          "prompt": "Para un flujo de trabajo que requiere frecuentes cortes frame‑a‑frame y correcciones de color, ¿qué esquema de compresión es más apropiado y por qué?",
+          "options": [
+            "Long‑GOP: óptimo para edición frame‑a‑frame por su alta eficiencia y bajo coste de decodificación",
+            "Intraframe (Intra): facilita acceso aleatorio y edición robusta a costa de mayor tamaño y menor eficiencia de compresión",
+            "Long‑GOP: no introduce dependencia entre frames y por tanto es mejor para recoloración intensiva",
+            "Intraframe: reduce el número de frames de referencia y mejora la compresión respecto a Long‑GOP"
+          ],
+          "correctIndex": 1,
+          "explanation": "Intraframe guarda cada frame como unidad independiente, facilitando acceso aleatorio y robustez en edición y grading; a cambio ocupa más y es menos eficiente que Long‑GOP. Las otras opciones confunden dependencias de GOP.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 19,
+          "conceptId": "record_ingest_verificacion",
+          "difficulty": "difícil",
+          "questionType": "excepción",
+          "prompt": "Indique la afirmación que constituye una excepción respecto a la ingesta verificada y control de calidad:",
+          "options": [
+            "Calcular checksum antes y después de la copia y registrar resultados en el manifiesto",
+            "Comprobar y validar la estructura de ficheros y metadatos y anotar discrepancias",
+            "Solo verificar la estructura de carpetas sin realizar checksum si la copia visual parece correcta",
+            "Registrar la operación de ingest y mantener trazabilidad de soportes y registros"
+          ],
+          "correctIndex": 2,
+          "explanation": "Decir que basta verificar visualmente la estructura sin checksum es la excepción incorrecta: la ingesta verificada exige checksums y validación para garantizar integridad; las demás son prácticas correctas.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 20,
+          "conceptId": "basic_bit_depth",
+          "difficulty": "media",
+          "questionType": "interpretación",
+          "prompt": "Interpretación correcta del efecto de aumentar la profundidad de bits desde 8 a 10 bits en un flujo de vídeo:",
+          "options": [
+            "Aumenta el número de niveles de cuantificación, reduce banding y mejora margen para correcciones de color",
+            "Aumenta por sí sola el rango dinámico físico captado por el sensor",
+            "Disminuye el tamaño de los ficheros respecto a 8 bits",
+            "Incrementa el ruido inherente de forma significativa"
+          ],
+          "correctIndex": 0,
+          "explanation": "Subir de 8 a 10 bits incrementa los niveles de cuantificación reduciendo banding y ofreciendo más margen para grading; no cambia el rango físico del sensor y normalmente aumenta, no disminuye, el tamaño de fichero.",
+          "category": "Conocimientos básicos"
+        }
+      ]
+    },
     {
       "id": "121",
       "title": "Examen 121",
