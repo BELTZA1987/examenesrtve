@@ -1,7 +1,346 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "exams": [
+    {
+      "id": "123",
+      "title": "Examen 123",
+      "date": "2026-11-29",
+      "level": "Muy alto",
+      "timeMinutes": 35,
+      "blocks": [
+        "Temario general y normativa RTVE",
+        "Conocimientos básicos",
+        "Tratamiento digital de la señal de televisión",
+        "Equipos de medida y control",
+        "Grabación y reproducción de vídeo",
+        "Edición de vídeo",
+        "Lenguaje audiovisual y teoría del montaje",
+        "Prevención de riesgos laborales"
+      ],
+      "questions": [
+        {
+          "planIndex": 1,
+          "conceptId": "norm_constitucion_derechos",
+          "difficulty": "media",
+          "questionType": "excepción",
+          "prompt": "Indique la afirmación que constituye una excepción respecto a la relación constitucional entre libertad de expresión, derecho a la información veraz y límites legales:",
+          "options": [
+            "La libertad de expresión protege opiniones aunque sean ofensivas, salvo cuando inciten a la violencia o al odio tipificados por la ley.",
+            "El derecho a la información exige que los medios proporcionen datos veraces y contrastados, con responsabilidad especial cuando afectan al honor o la intimidad.",
+            "Los límites a la libertad de expresión deben ser proporcionales y previstos por ley, garantizando recursos judiciales para su tutela.",
+            "La Constitución reconoce un derecho preferente de acceso público a toda información, sin permitir límites para proteger la seguridad nacional o el secreto profesional."
+          ],
+          "correctIndex": 3,
+          "explanation": "La afirmación 3 es la excepción: la Constitución no establece un derecho preferente e ilimitado de acceso a toda información; existen límites legítimos (seguridad nacional, secreto profesional) admisibles y regulados. Los distractores siguientes son compatibles con el marco constitucional: 1 y 2 describen protecciones y responsabilidades y 4 destaca proporcionalidad y garantía judicial, que no son excepciones.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 2,
+          "conceptId": "digital_codec_avc_hevc",
+          "difficulty": "media",
+          "questionType": "comparación",
+          "prompt": "¿Cuál de las siguientes afirmaciones resume con mayor precisión la comparación operativa entre AVC (H.264) y HEVC (H.265) en flujos audiovisuales?",
+          "options": [
+            "AVC siempre exige menos ancho de banda que HEVC para la misma calidad, por lo que es preferible en todas las aplicaciones de emisión.",
+            "HEVC ofrece mejor compresión por bit que AVC, pero implica mayor complejidad de codificación/decodificación y problemas de compatibilidad en equipos más antiguos.",
+            "HEVC reduce la latencia de codificación respecto a AVC de forma significativa, por lo que es la opción estándar en todos los directos.",
+            "AVC y HEVC son equivalentes en eficiencia; la elección es únicamente cuestión de licencia y marca del equipo."
+          ],
+          "correctIndex": 1,
+          "explanation": "La opción 0 es correcta: HEVC suele alcanzar mayor eficiencia por bit, pero exige mayor potencia de cómputo y puede presentar problemas de compatibilidad en terminales y cadenas existentes. El distractor 1 es incorrecto porque no siempre HEVC reduce latencia (2); el distractor 2 exagera la superioridad de AVC; el 3 equipara ambos cuando en realidad la eficiencia no es idéntica y la latencia depende de implementaciones.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 3,
+          "conceptId": "measure_sdi_ancillary",
+          "difficulty": "difícil",
+          "questionType": "procedimiento",
+          "prompt": "Procedimiento correcto para verificar y extraer audio embebido y datos auxiliares (ANC) de una señal SDI:",
+          "options": [
+            "Conectar la señal SDI al de‑embedder, comprobar formato de vídeo y tasa de muestreo, mapear canales AES/EBU y volcar ANC sin validar los timestamps.",
+            "Reprocesar la señal SDI mediante transcoder para obtener un flujo IP, y desde ahí leer ANC con herramientas de fichero que no distinguen formato de línea.",
+            "Extraer primero el audio por extracción directa de paquetes IP, luego comprobar el VPID en un monitor; si los niveles son correctos, registrar los metadatos ANC en el manifest.",
+            "Usar un analizador SDI para identificar líneas ANC y paquetes VPID, confirmar formato y framerate; extraer audio con un de‑embedder configurado según mapeo detectado y verificar integridad con referencia de timecode."
+          ],
+          "correctIndex": 3,
+          "explanation": "La opción 1 describe el procedimiento correcto: identificar ANC y VPID con analizador, confirmar formato/framerate, configurar el de‑embedder según el mapeo detectado y verificar sincronía mediante timecode. El distractor más próximo (0) omite la verificación de timecode y parámetros críticos; los distractores 2 y 3 proponen rutas inadecuadas (extracción desde IP sin comprobar el SDI original o reprocese innecesario) que pueden perder mapeos o metadatos.",
+          "category": "Equipos de medida y control"
+        },
+        {
+          "planIndex": 4,
+          "conceptId": "edit_project_media",
+          "difficulty": "media",
+          "questionType": "comparación",
+          "prompt": "Indique la afirmación que mejor distingue los metadatos de proyecto de los archivos de esencia en un NLE:",
+          "options": [
+            "Los metadatos de proyecto contienen decisiones de edición, estructura de bins y referencias a rutas de media; los archivos de esencia contienen muestras de audio/vídeo y metadatos técnicos embebidos.",
+            "Los archivos de esencia únicamente almacenan descripciones textuales y no contienen muestras de vídeo; los metadatos de proyecto contienen los códecs usados.",
+            "Los metadatos de proyecto se pueden reproducir directamente en playout; los archivos de esencia solo sirven para etiquetas y no para reproducción.",
+            "Ambos son intercambiables: mover el proyecto a otra estación transfiere automáticamente las muestras de esencia sin copiar ficheros."
+          ],
+          "correctIndex": 0,
+          "explanation": "La 0 es correcta: el proyecto guarda la estructura de edición y referencias, mientras que la esencia contiene los datos de audio/vídeo y metadatos técnicos. El distractor más cercano (3) es falso porque el proyecto no contiene las muestras físicas; 1 y 2 son técnicamente incorrectos sobre contenidos y funciones.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 5,
+          "conceptId": "basic_fase_audio",
+          "difficulty": "media",
+          "questionType": "interpretación",
+          "prompt": "Qué síntoma monitorizado indica con mayor probabilidad una inversión de polaridad (fase) entre dos micrófonos de la misma fuente:",
+          "options": [
+            "Aparece un aumento claro de la relación señal/ruido al sumar las pistas en mono.",
+            "La imagen estéreo se vuelve extremadamente amplia sin pérdida de graves al pasar a mono.",
+            "Al mezclar ambas pistas en mono, se produce una atenuación marcada de las frecuencias graves y pérdida de nivel global.",
+            "Se observa un desplazamiento en el espectro hacia frecuencias más altas sin afectar al nivel RMS."
+          ],
+          "correctIndex": 2,
+          "explanation": "La opción 0 es la interpretación correcta: inversión de polaridad entre micrófonos de la misma fuente suele provocar cancelación parcial, especialmente en graves al sumar a mono, reduciendo nivel global. Los distractores no describen correctamente el efecto típico (amplificación, mejora de S/N o cambios de espectro sin pérdida de nivel).",
+          "category": "Conocimientos básicos"
+        },
+        {
+          "planIndex": 6,
+          "conceptId": "record_evs_playlist",
+          "difficulty": "fácil",
+          "questionType": "directa",
+          "prompt": "Al preparar una playlist en EVS/IPDirector antes de publicación para emisión, ¿qué operación es correcta respecto al orden y los clips incluidos?",
+          "options": [
+            "La playlist define el orden de reproducción sin modificar la esencia; se pueden programar transiciones en el servidor si se incluye la información de transición en la playlist.",
+            "Reordenar los clips en la playlist modifica los archivos de origen en el servidor y altera sus contenidos.",
+            "Una vez creada, la playlist impide cualquier cambio en las transiciones hasta que se retire de emisión.",
+            "Publicar una playlist copia automáticamente todos los clips a una carpeta local del playout cambiando sus timecodes."
+          ],
+          "correctIndex": 0,
+          "explanation": "La opción 1 es correcta: una playlist organiza el orden de reproducción sin alterar los clips originales y puede incluir instrucciones de transición que el servidor ejecuta en playout. El distractor 0 es falso (no modifica la esencia), 2 es incorrecto porque las transiciones pueden ajustarse según sistema, y 3 describe una acción no automática ni general en EVS/IPDirector.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 7,
+          "conceptId": "language_fiction",
+          "difficulty": "media",
+          "questionType": "interpretación",
+          "prompt": "Al planificar la cobertura multicámara de una escena de ficción, ¿qué decisión tomada en rodaje contribuye con mayor probabilidad a preservar la continuidad dramática y la coherencia de la interpretación para facilitar el montaje posterior?",
+          "options": [
+            "Modificar el blocking y la posición de cámara entre tomas para obtener mayor variedad visual y disponer de más opciones estéticas en la sala de montaje.",
+            "Rodar las tomas siguiendo estrictamente el orden cronológico de la acción para que la interpretación evolucione de forma natural.",
+            "Priorizar la obtención de múltiples primeros planos y planos detalle con variaciones interpretativas, dejando la continuidad para resolverla en montaje.",
+            "Grabar al completo el plano general (master shot) de la escena antes de abordar los planos medios y primeros planos de cobertura."
+          ],
+          "correctIndex": 3,
+          "explanation": "Grabar primero un plano general (master shot) que cubra la totalidad de la acción conserva la continuidad espacial y temporal de la representación y ofrece al montador una referencia completa de la interpretación y el ritmo escénico; facilita además el encaje de planos de cobertura sin romper la continuidad dramática. El distractor más próximo (rodar en orden cronológico) puede ayudar a la naturalidad actoral, pero no garantiza que exista una cobertura útil ni aporta una referencia visual completa para el montaje; las otras opciones tienden a fragmentar la interpretación o a generar discontinuidades que el montaje deberá corregir con mayor dificultad.",
+          "category": "Lenguaje audiovisual y teoría del montaje"
+        },
+        {
+          "planIndex": 8,
+          "conceptId": "norm_ley13_accesibilidad",
+          "difficulty": "media",
+          "questionType": "interpretación",
+          "prompt": "Según la Ley 13/2022, indique la obligación concreta que deben cumplir los prestadores de servicios audiovisuales:",
+          "options": [
+            "Garantizar subtitulado y audiodescripción en todos los contenidos sin excepción, incluso materiales temporales de corta duración.",
+            "Implementar medidas de accesibilidad como subtitulado, audiodescripción y lengua de signos en los contenidos de interés general o difundidos en horario protegido, según los porcentajes y plazos que establezca la normativa.",
+            "Limitarse a ofrecer herramientas de terceros para accesibilidad si el proveedor no dispone de recursos técnicos propios.",
+            "Eximir de obligaciones de accesibilidad a emisiones en directo bajo cualquier circunstancia por motivos de inmediatez."
+          ],
+          "correctIndex": 1,
+          "explanation": "La opción 1 es la correcta: la ley impone obligaciones concretas sobre subtitulado, audiodescripción y lengua de signos para contenidos de interés general y según horarios y porcentajes regulados. El distractor 0 es absoluto y falso; 2 y 3 son incorrectos porque la ley no permite eximir obligaciones por la falta de recursos ni exime en todos los directos.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 9,
+          "conceptId": "digital_checksum",
+          "difficulty": "difícil",
+          "questionType": "procedimiento",
+          "prompt": "Procedimiento correcto y limitación práctica del uso de checksums en una copia verificada de ficheros:",
+          "options": [
+            "Calcular checksum en origen, copiar ficheros, recalcular checksum en destino y comparar; límite: un checksum detecta cualquier alteración lógica o semántica del fichero.",
+            "Calcular checksum en origen antes de la copia, copiar, recalcular en destino y comparar; límite: detecta cambios bit a bit pero no errores que afecten semánticamente al contenido sin alterar bits (ej.: corrupción en metadatos interpretados), ni asegura compatibilidad de códecs.",
+            "Realizar checksum solo en destino tras la copia; si coincide con un valor estimado, no se necesita comprobar origen; límite: el checksum garantiza la validez del contenedor respecto a especificaciones de códec.",
+            "Usar checksums incrementales durante la copia de bloques y, si algún bloque falla, sustituir con copia incompleta; límite: los checksums son infalibles y no requieren control de versiones."
+          ],
+          "correctIndex": 1,
+          "explanation": "La opción 2 es correcta: el procedimiento de checksum antes y después detecta discrepancias bit a bit; su límite es que solo verifica integridad binaria, no aspectos semánticos o de compatibilidad de códecs/contenerización. El distractor 0 falla al afirmar que detecta alteraciones semánticas; 1 y 3 contienen procedimientos incompletos o afirmaciones erróneas sobre infalibilidad.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 10,
+          "conceptId": "prl_pvd_pausas",
+          "difficulty": "difícil",
+          "questionType": "comparación",
+          "prompt": "Comparación de medidas organizativas para reducir fatiga visual y postural en tareas continuadas frente a pantallas:",
+          "options": [
+            "Eliminar pausas y en su lugar rotar únicamente la postura de pantalla cada 2 horas ofrece la misma reducción de fatiga.",
+            "Concentrar tareas intensivas en bloques largos con una pausa larga al mediodía es más eficaz que alternar tareas y pausas cortas.",
+            "Programar pausas regulares cortas (5–10 min cada hora) y alternar tareas con interacción física (revisión de material impreso o tareas de archivo) reduce más eficazmente la fatiga que pausas menos frecuentes y más largas.",
+            "Limitar la resolución de la pantalla para reducir detalle visual evita la necesidad de pausas y alternancia de tareas."
+          ],
+          "correctIndex": 2,
+          "explanation": "La opción 0 es la comparación correcta: pausas cortas frecuentes y alternancia de tareas con actividad no visual son más efectivas para reducir fatiga visual/postural. Los distractores proponen estrategias menos eficaces o erróneas (bloques largos, ausencia de pausas o medidas irrelevantes como bajar resolución).",
+          "category": "Prevención de riesgos laborales"
+        },
+        {
+          "planIndex": 11,
+          "conceptId": "basic_impedancia_adaptacion",
+          "difficulty": "media",
+          "questionType": "diagnóstico",
+          "prompt": "Diagnóstico más probable ante una desadaptación de impedancias entre una salida de audio balanceada y la entrada siguiente:",
+          "options": [
+            "Reducción de la impedancia de la fuente produciendo siempre daño permanente al equipo receptor.",
+            "Aumento notable del ancho de banda y mejor respuesta en graves por coincidir impedancias.",
+            "Transformación de la señal balanceada en no balanceada sin efectos de nivel ni de ruido.",
+            "Pérdida de nivel y posible alteración de la respuesta en frecuencia, aumento de reflexiones que pueden causar cancelaciones o ruido intermitente."
+          ],
+          "correctIndex": 3,
+          "explanation": "La opción 0 es el diagnóstico correcto: una mala adaptación causa pérdida de nivel, cambios en la respuesta en frecuencia y reflexiones (desajustes) que se manifiestan como cancelaciones o ruido. Los distractores son incorrectos: 1 y 2 describen efectos positivos o inexistentes; 3 y 4 son técnicamente imprecisos o extremos.",
+          "category": "Conocimientos básicos"
+        },
+        {
+          "planIndex": 12,
+          "conceptId": "measure_waveform_rgb_parade",
+          "difficulty": "fácil",
+          "questionType": "compatibilidad",
+          "prompt": "En un RGB Parade, ¿qué lectura indica que existe una dominante azul en las altas luces?",
+          "options": [
+            "La traza verde domina en bajas luces mientras la roja supera claramente a la azul en altas luces.",
+            "Las tres trazas están alineadas y la traza azul es la más baja en altas luces.",
+            "La traza azul llega varios IRE por encima de las trazas roja y verde en el rango de altas luces (zonas próximas a 100 IRE).",
+            "La traza azul aparece desplazada hacia la izquierda del parade, indicando dominante de croma."
+          ],
+          "correctIndex": 2,
+          "explanation": "La opción 0 es correcta: en RGB Parade una dominante azul en altas luces se manifiesta porque la traza azul está por encima de las demás en el rango de altas luminancias. Los distractores describen lecturas que no corresponden a una dominante azul en altas luces.",
+          "category": "Equipos de medida y control"
+        },
+        {
+          "planIndex": 13,
+          "conceptId": "record_lto_ltfs",
+          "difficulty": "difícil",
+          "questionType": "compatibilidad",
+          "prompt": "En un sistema LTO con LTFS para archivo a largo plazo, ¿qué limitación opera que obliga a mantener un catálogo o índice externo para acceso rápido?",
+          "options": [
+            "El acceso físico a archivos en cinta es secuencial; aunque LTFS expone una estructura de fichero, localizar y montar cartuchos es lento sin un índice centralizado.",
+            "LTFS convierte la cinta en almacenamiento aleatorio con latencias equivalentes a disco, por lo que no es necesario ningún catálogo externo.",
+            "Las cintas LTFS no almacenan metadatos sobre los ficheros en el cartucho, impidiendo cualquier búsqueda interna.",
+            "La limitación principal es la imposibilidad de verificar integridad en cinta; por eso se necesita un catálogo."
+          ],
+          "correctIndex": 0,
+          "explanation": "La opción 0 es correcta: la naturaleza física secuencial de la cinta hace que, pese a LTFS, la localización real sea lenta y requiera un índice externo para búsquedas rápidas. El distractor 1 es falso (LTFS no hace que la cinta sea aleatoria), 2 es incorrecto sobre metadatos y 3 confunde verificación con localización.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 14,
+          "conceptId": "prl_in_itinere",
+          "difficulty": "difícil",
+          "questionType": "excepción",
+          "prompt": "Indique la afirmación que constituye una excepción respecto a los elementos que deben concurrir para considerar un desplazamiento como accidente 'in itinere':",
+          "options": [
+            "El trabajador utiliza un medio alternativo no habitual y realiza un desvío voluntario por motivos personales, sin relación con la prestación laboral.",
+            "El desplazamiento se realiza entre el domicilio y el lugar habitual de trabajo por la ruta usual y dentro del tiempo ordinario de desplazamiento.",
+            "El trayecto guarda relación directa con el cumplimiento de la prestación laboral y no se interrumpe con actos ajenos que rompan la continuidad del desplazamiento.",
+            "El accidente ocurre en el tiempo y lugar del desplazamiento con independencia de que el trabajador esté en uso de un transporte colectivo o privado."
+          ],
+          "correctIndex": 0,
+          "explanation": "La opción 1 es la excepción: un desvío voluntario por motivos personales rompe la condición de desplazamiento habitual y puede excluir la consideración 'in itinere'. Las demás describen elementos que sí caracterizan el accidente in itinere.",
+          "category": "Prevención de riesgos laborales"
+        },
+        {
+          "planIndex": 15,
+          "conceptId": "norm_prl_principios",
+          "difficulty": "fácil",
+          "questionType": "aplicación",
+          "prompt": "Si en un puesto de trabajo se detecta una fuente ruidosa que puede eliminarse, ¿qué principio de la Ley 31/1995 debe aplicarse en primer lugar?",
+          "options": [
+            "Delegación de la responsabilidad al trabajador para que gestione su propia protección.",
+            "Suministro inmediato de equipos de protección individual al trabajador como medida prioritaria.",
+            "Aplazamiento de la acción preventiva hasta la evaluación económica de la sustitución.",
+            "Sustitución o eliminación de la fuente de riesgo antes de aplicar medidas de protección individual."
+          ],
+          "correctIndex": 3,
+          "explanation": "La opción 0 aplica el principio correcto: la jerarquía de medidas prioriza la eliminación o sustitución de la fuente antes de recurrir a medidas colectivas o EPI. Los distractores son contrarios o inadecuados a los principios de la acción preventiva.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 16,
+          "conceptId": "edit_alpha_premult",
+          "difficulty": "fácil",
+          "questionType": "diagnóstico",
+          "prompt": "Diagnóstico más probable cuando, al componer un gráfico con canal alpha, aparecen halos oscuros alrededor de los bordes sobre fondos de alto contraste:",
+          "options": [
+            "El archivo de imagen tiene mayor resolución que el fondo, causando un aliasing que se interpreta como halo.",
+            "El monitor está mal calibrado y la LUT aplicada añade un contorno artificial en la salida.",
+            "El gráfico fue exportado con alpha straight pero la composición lo ha tratado como premultiplicado (o viceversa), produciendo fringing en los bordes.",
+            "La composición requiere más antialiasing en formato premultiplicado, pero no guarda relación con el tipo de alpha."
+          ],
+          "correctIndex": 2,
+          "explanation": "La opción 0 es el diagnóstico correcto: halos oscuros son típicos de confundir alpha straight con premultiplied en la composición. Los distractores atribuyen el defecto a calibración, resolución o antialiasing, pero la causa decisiva es el manejo incorrecto del tipo de alpha.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 17,
+          "conceptId": "digital_entrelazado_progresivo",
+          "difficulty": "fácil",
+          "questionType": "aplicación",
+          "prompt": "Al reproducir en un monitor progresivo una fuente originariamente entrelazada que contiene movimiento rápido, ¿qué artefacto de movimiento es el más probable debido a la diferencia temporal entre campos?",
+          "options": [
+            "Oscilación vertical perceptible del fondo ('bobbing') causada por desplazamientos relativos entre campos.",
+            "Bordes serrados (efecto 'peine' o combing) en objetos en movimiento, por desfase temporal entre campos.",
+            "Desenfoque uniforme del movimiento (motion blur) por integración temporal de cada fotograma progresivo.",
+            "Saltos discretos en la posición aparente de objetos (judder) por muestreo a distinta cadencia de cuadros."
+          ],
+          "correctIndex": 1,
+          "explanation": "La opción A es correcta: en entrelazado cada campo recoge la escena en instantes distintos; al mostrarse en modo progresivo sin un desentrelazado adecuado aparecen los bordes serrados o 'combing' en objetos en movimiento, que son la manifestación directa del desfase temporal entre campos. El distractor más próximo (B) describe 'bobbing', que es una oscilación/alteración de posición que puede surgir por ciertos métodos de desentrelazado o por mezcla de campos pero no es lo mismo que el serrado por diferencias temporales entre líneas; C (motion blur) es un efecto de integración temporal de exposición en un fotograma progresivo y no se debe al entrelazado de campos; D (judder) se refiere a saltos o irregularidad en el movimiento por conversiones de cadencia o muestreo de frames, distinto del artefacto de combing causado por campos temporales diferentes.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 18,
+          "conceptId": "record_servidor_concurrencia",
+          "difficulty": "media",
+          "questionType": "excepción",
+          "prompt": "Indique la afirmación que constituye una excepción respecto a factores que limitan la concurrencia de accesos a un servidor de vídeo:",
+          "options": [
+            "El ancho de banda de red disponible y la capacidad de E/S del subsistema de discos son determinantes para el número de reproducciones simultáneas.",
+            "Las licencias de software y las limitaciones del propio servidor pueden imponer un tope de reproducciones concurrentes aunque haya ancho de banda disponible.",
+            "La concurrencia únicamente depende del número de núcleos de CPU del servidor; si la CPU es potente no hay otra limitación relevante.",
+            "La latencia del almacenamiento y la eficiencia de caches influirán en la capacidad real de servir múltiples canales simultáneos."
+          ],
+          "correctIndex": 2,
+          "explanation": "La opción 2 es la excepción: la concurrencia no depende únicamente de la CPU; factores de red, disco, licencias y caching son igualmente o más determinantes. Los demás enunciados describen limitaciones reales.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 19,
+          "conceptId": "language_transition_motivation",
+          "difficulty": "media",
+          "questionType": "procedimiento",
+          "prompt": "Procedimiento motivado para elegir transición según función narrativa temporal:",
+          "options": [
+            "Usar un fundido (dissolve) para indicar paso de tiempo o recuerdo difuso; un corte para continuidad temporal inmediata; un encadenado rápido para cambio leve de plano dentro de la misma acción.",
+            "Aplicar siempre cortes secos para cualquier transición temporal y reservar fundidos únicamente para títulos, sin relación con la temporalidad narrativa.",
+            "Emplear wipes para señalar exclusivamente saltos de tiempo y evitar cualquier uso de fundidos en secuencias dramáticas.",
+            "Seleccionar transiciones aleatoriamente y ajustar su duración para crear heterogeneidad narrativa."
+          ],
+          "correctIndex": 0,
+          "explanation": "La opción 0 describe el procedimiento correcto: fundido sugiere paso de tiempo o recuerdo, corte indica continuidad inmediata y encadenados suaves sirven para pequeñas elipsis. Los distractores proponen reglas rígidas, incorrectas o arbitrarias.",
+          "category": "Lenguaje audiovisual y teoría del montaje"
+        },
+        {
+          "planIndex": 20,
+          "conceptId": "edit_export_qc",
+          "difficulty": "media",
+          "questionType": "compatibilidad",
+          "prompt": "Para la exportación final y control de calidad técnico destinada a emisión, ¿qué verificación es la más completa y compatible con requisitos técnicos habituales?",
+          "options": [
+            "Comprobar únicamente que el fichero se reproduce en el reproductor del editor; la sincronía y los metadatos pueden validarse en emisión.",
+            "Verificar conformidad de contenedor/códec, comprobar niveles de luminancia y croma, confirmar sincronía audio‑vídeo y orden de campos si el material es entrelazado, y validar metadatos obligatorios.",
+            "Garantizar solo que el bitrate es el especificado por el operador de red; los niveles y campos no son críticos si el bitrate es correcto.",
+            "Exportar en varios contenedores sin validar metadatos ni campo de orden para asegurar máxima compatibilidad."
+          ],
+          "correctIndex": 1,
+          "explanation": "La opción 0 es la verificación adecuada: incluye contenedor/códec, niveles legales, sincronía, orden de campos en entrelazado y metadatos, que son controles críticos. Los distractores son insuficientes o negligentes respecto a requisitos técnicos.",
+          "category": "Edición de vídeo"
+        }
+      ]
+    },
     {
       "id": "122",
       "title": "Examen 122",
