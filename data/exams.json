@@ -1,7 +1,346 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "exams": [
+    {
+      "id": "124",
+      "title": "Examen 124",
+      "date": "2026-11-30",
+      "level": "Muy alto",
+      "timeMinutes": 45,
+      "blocks": [
+        "Temario general y normativa RTVE",
+        "Conocimientos básicos",
+        "Tratamiento digital de la señal de televisión",
+        "Equipos de medida y control",
+        "Grabación y reproducción de vídeo",
+        "Edición de vídeo",
+        "Lenguaje audiovisual y teoría del montaje",
+        "Prevención de riesgos laborales"
+      ],
+      "questions": [
+        {
+          "planIndex": 1,
+          "conceptId": "norm_convenio_jornada",
+          "difficulty": "difícil",
+          "questionType": "compatibilidad",
+          "prompt": "Indique la afirmación compatible con la regulación del III Convenio Colectivo respecto a jornada, descansos y turnicidad:",
+          "options": [
+            "El convenio prohíbe por completo la rotación de turnos entre personal afectado por programación nocturna.",
+            "La organización de turnos debe garantizar un descanso mínimo entre jornadas y prever criterios de rotación y compensación cuando proceda.",
+            "Se permite disponer jornadas continuadas sin descanso diario siempre que la media semanal no supere un límite anual pactado.",
+            "El convenio obliga a una duración diaria de jornada idéntica para todos los puestos, sin posibilidad de turnicidad ni horarios especiales."
+          ],
+          "correctIndex": 1,
+          "explanation": "La opción 0 es compatible: el convenio regula organización de turnos garantizando descansos mínimos y establece criterios para rotaciones y compensaciones. Las otras opciones son incompatibles porque son absolutas o contrarias al principio de adaptación mediante turnicidad: 1 prohíbe rotación (falsa), 2 permite jornadas continuadas sin descansos diarios (contradice obligación de descansos mínimos) y 3 impone igualdad absoluta de jornada diaria sin permitir turnos especiales.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 2,
+          "conceptId": "digital_pq_hlg",
+          "difficulty": "media",
+          "questionType": "excepción",
+          "prompt": "Indique la afirmación que constituye una excepción respecto a diferencias de principio y compatibilidad de distribución entre curvas PQ y HLG:",
+          "options": [
+            "PQ está pensado para mastering con referencia a un punto de luminancia máximo y suele requerir metadata de transferencia para reproducir la intención del autor.",
+            "HLG está diseñado para compatibilidad hacia displays SDR/HDR sin metadata adicional y permite una visualización más directa en receptores compatibles.",
+            "Ambas curvas pueden distribuirse en el mismo contenedor, pero su interoperabilidad exige especificar perfil y, en muchos casos, una conversión o metadata para garantizar apariencia consistente.",
+            "PQ y HLG son intercambiables en distribución sin ajustes, ya que ambos se reproducen de forma equivalente en cualquier display HDR."
+          ],
+          "correctIndex": 3,
+          "explanation": "La opción 3 es la excepción: PQ y HLG no son intercambiables sin ajustes; tienen principios distintos y requieren manejo específico para preservar la apariencia. Las opciones 0–2 describen diferencias y restricciones reales: PQ suele requerir metadata, HLG ofrece compatibilidad directa en receptores HLG y ambos pueden compartirse en contenedores si se etiquetan y gestionan correctamente.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 3,
+          "conceptId": "measure_skin_tone",
+          "difficulty": "media",
+          "questionType": "interpretación",
+          "prompt": "En un vectorscopio, ¿qué interpretación y límites corresponden a la línea de tono de piel para evaluar tonos de piel?:",
+          "options": [
+            "Se emplea para ajustar exposición y gamma de forma que la luminancia de la piel coincida con un nivel fijo de IRE.",
+            "Indica el valor absoluto de color que toda piel humana debe alcanzar en Rec.709; cualquier desviación es incorrecta y debe corregirse hasta esa coordenada.",
+            "Es una línea que solo debe utilizarse para balancear blancos y no para evaluar tonos de piel, porque la piel siempre aparece en la misma posición del vectorscopio.",
+            "Sirve como referencia de orientación de matiz y saturación esperada; es útil para detectar desplazamientos cromáticos pero no para medir con precisión el color exacto de la piel debido a variaciones de iluminación y cámara."
+          ],
+          "correctIndex": 3,
+          "explanation": "La opción 0 es correcta: la línea es una referencia de hue/saturación útil para detectar desplazamientos, pero no da un valor absoluto por las variaciones prácticas de iluminación y captura. La 1 (índice 1) es falsa porque asume un valor absoluto; la 2 confunde propósito (no es solo para balance de blancos) y la 3 mezcla colorimetría con control de luminancia (no es su función).",
+          "category": "Equipos de medida y control"
+        },
+        {
+          "planIndex": 4,
+          "conceptId": "edit_color_primaries",
+          "difficulty": "fácil",
+          "questionType": "directa",
+          "prompt": "Indique la afirmación que corresponde a una corrección primaria (global) frente a una corrección secundaria (selectiva):",
+          "options": [
+            "Aislar y modificar exclusivamente la saturación del rango de tonos de piel sin afectar el resto de la imagen.",
+            "Ajustar la exposición general, contraste y balance global de blanco del fotograma completo.",
+            "Aplicar una máscara para corregir el color de un objeto concreto dejando intactas las áreas fuera de la máscara.",
+            "Reemplazar el cielo mediante keying y aplicar una gradación distinta solo en esa zona."
+          ],
+          "correctIndex": 1,
+          "explanation": "La opción 0 describe corrección primaria: ajustes que afectan a todo el fotograma (exposición, contraste, balance de blancos). Las opciones 1–3 son intervenciones selectivas o secundarias (aislar tonos, máscara, reemplazo de cielo), que no son corrección primaria.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 5,
+          "conceptId": "prl_musculoesqueletico",
+          "difficulty": "media",
+          "questionType": "compatibilidad",
+          "prompt": "Seleccione la medida compatible con la prevención de trastornos musculoesqueléticos en tareas continuadas con teclado, ratón y tableta:",
+          "options": [
+            "Usar únicamente atajos de teclado y eliminar el ratón para reducir movimientos repetitivos.",
+            "Incrementar el tiempo de trabajo continuo para adaptar al trabajador a la tarea y reducir cambios posturales innecesarios.",
+            "Ajustar la altura y la inclinación del teclado y reposamuñecas para mantener muñecas neutras y antebrazos próximos a la horizontal, e introducir pausas activas regulares.",
+            "Colocar el monitor muy alto para forzar extensión de cuello y así alternar la carga entre cuello y extremidades superiores."
+          ],
+          "correctIndex": 2,
+          "explanation": "La opción 0 es compatible: posicionar teclado y soporte para mantener postura neutra y programación de pausas reduce riesgos. Las otras opciones son contrarias: 1 aumenta tiempo continuo (empeora), 2 eliminar ratón no es práctico y puede generar otros esfuerzos, 3 elevar excesivamente el monitor genera tensión cervical y no evita TME.",
+          "category": "Prevención de riesgos laborales"
+        },
+        {
+          "planIndex": 6,
+          "conceptId": "basic_ancho_banda",
+          "difficulty": "media",
+          "questionType": "compatibilidad",
+          "prompt": "Disponiendo de una capacidad de salida total C (Mbps), cada flujo constante requiere b (Mbps) y se debe reservar un margen de red m (expresado como fracción, p. ej. 0,2 para 20%). ¿Cuál expresión da el número entero máximo de flujos simultáneos N_max que puede atenderse sin exceder la capacidad útil disponible?",
+          "options": [
+            "N_max = ceil( C * (1 - m) / b )",
+            "N_max = floor( C / ( b * (1 + m) ) )",
+            "N_max = floor( (C - m) / b )",
+            "N_max = floor( C * (1 - m) / b )"
+          ],
+          "correctIndex": 3,
+          "explanation": "La capacidad útil disponible para flujos es C multiplicada por (1−m) cuando se reserva una fracción m de la capacidad para margen; por tanto el número máximo de flujos enteros es (C*(1−m))/b redondeado hacia abajo (floor) para no superar la capacidad. La opción B infla el bitrate por flujo (b*(1+m)) en lugar de reducir la capacidad disponible; son modelos distintos y B subestima/erróneamente calcula la concurrencia si el margen es reserva de capacidad. La opción C resta m en unidades incompatibles (m es fracción, no Mbps) y es dimensionalmente incorrecta. La opción D usa ceil, que puede dar un número que sobrepase la capacidad útil y por tanto es insegura en este contexto.",
+          "category": "Conocimientos básicos"
+        },
+        {
+          "planIndex": 7,
+          "conceptId": "prl_derechos_obligaciones",
+          "difficulty": "media",
+          "questionType": "interpretación",
+          "prompt": "Indique la afirmación que interpreta correctamente derechos y obligaciones del trabajador en materia de prevención:",
+          "options": [
+            "Es responsabilidad exclusiva del trabajador proponer medidas de prevención y ejecutar todas las acciones correctivas sin intervención empresarial.",
+            "El trabajador puede negarse a recibir formación si considera que no es relevante para su puesto, sin consecuencias para la eficacia del sistema de prevención.",
+            "La única obligación del trabajador es utilizar los equipos de protección individual; no tiene responsabilidad sobre la participación en procedimientos preventivos.",
+            "El trabajador tiene derecho a la información y formación en prevención y la obligación de cooperar, utilizar correctamente los medios facilitados y comunicar riesgos detectados."
+          ],
+          "correctIndex": 3,
+          "explanation": "La opción 0 resume correctamente derechos (información y formación) y obligaciones (cooperar, usar medios, notificar riesgos). Las otras opciones tergiversan la distribución de responsabilidades: 1 permite rechazar formación (incorrecto), 2 limita obligaciones del trabajador (incorrecto) y 3 atribuye responsabilidades exclusivas al trabajador (incorrecto).",
+          "category": "Prevención de riesgos laborales"
+        },
+        {
+          "planIndex": 8,
+          "conceptId": "norm_igualdad_plan",
+          "difficulty": "media",
+          "questionType": "excepción",
+          "prompt": "Indique la afirmación que constituye una excepción respecto a medidas previstas en el II Plan de Igualdad y la Guía de Igualdad de RTVE:",
+          "options": [
+            "Establecer protocolos de prevención y actuación frente al acoso sexual y por razón de sexo.",
+            "Promover el uso de un lenguaje y representación no sexista en contenidos y comunicación institucional.",
+            "Imponer cuotas de nombramiento directivo por género sin evaluación previa del impacto o ajustes organizativos.",
+            "Desarrollar medidas de formación y sensibilización para responsables de selección y producción."
+          ],
+          "correctIndex": 2,
+          "explanation": "La opción 2 es la excepción: imponer cuotas sin evaluación ni medidas complementarias no coincide con las prácticas de un plan de igualdad que prioriza medidas evaluadas y proporcionadas. Las opciones 0,1 y 3 (formación, protocolos, lenguaje no sexista) sí forman parte de las medidas habituales de un plan de igualdad.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 9,
+          "conceptId": "record_xdcam_proxy_essence",
+          "difficulty": "difícil",
+          "questionType": "aplicación",
+          "prompt": "En un flujo con XDCAM que genera proxies y archivos MXF de alta resolución (esencia), ¿qué práctica es la correcta durante visionado, selección e ingesta para mantener trazabilidad y eficiencia?:",
+          "options": [
+            "Editar directamente sobre proxies sin conservar mapeo a las essencias, y montar la versión resultante como entrega principal.",
+            "Convertir los proxies en masters cambiando su contenedor y tratar los MXF originales como copias de seguridad inactivas.",
+            "Visualizar y seleccionar con proxies para agilizar revisión; registrar elecciones con metadatos y más tarde relinkear o conformar a los MXF originales para edición final.",
+            "Eliminar los proxies tras la primera selección para liberar espacio, manteniendo solo los MXF originales sin registro de decisiones."
+          ],
+          "correctIndex": 2,
+          "explanation": "La opción 0 es la práctica adecuada: usar proxies para agilizar visionado y selección, conservar metadatos y relinkear/conformar a las essencias MXF para los procesos finales. Las otras opciones ponen en riesgo trazabilidad o integridad: 1 convierte proxies en masters (incorrecto), 2 editar sin relinkear pierde trazabilidad, 3 eliminar proxies sin registrar decisiones impide reconstruir la selección.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 10,
+          "conceptId": "edit_timecode_aux",
+          "difficulty": "fácil",
+          "questionType": "directa",
+          "prompt": "Si en una captura coexisten source timecode, record timecode y un AUX‑TC externo, ¿qué campo se prioriza para sincronización y conformado cuando se quiere respetar la posición original del rodaje?:",
+          "options": [
+            "Marca de tiempo del sistema de archivos (timestamp).",
+            "Record timecode.",
+            "AUX‑TC (timecode auxiliar).",
+            "Source timecode."
+          ],
+          "correctIndex": 3,
+          "explanation": "El source timecode se prioriza para reconstruir la posición original de rodaje y para conformado porque refleja el timecode aplicado en origen. El record TC puede diferir por operaciones de grabación y el AUX‑TC solo se prioriza si se ha definido como referencia externa explícita; el timestamp del sistema de archivos no es fiable para sincronización editorial.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 11,
+          "conceptId": "digital_metadatos",
+          "difficulty": "media",
+          "questionType": "directa",
+          "prompt": "Función principal de metadatos técnicos y descriptivos en catalogación, búsqueda e intercambio:",
+          "options": [
+            "Incrementar el tamaño de los contenedores para asegurar la compatibilidad entre plataformas propietarias sin necesidad de estandarización.",
+            "Sustituir la necesidad de conservar el archivo de esencia porque los metadatos contienen toda la información necesaria.",
+            "Permitir indexación, filtrado y recuperación de activos, además de facilitar intercambio interoperable entre sistemas mediante campos normalizados.",
+            "Codificar la autenticidad legal del archivo sustituyendo checksums y registros de verificación."
+          ],
+          "correctIndex": 2,
+          "explanation": "La opción 0 describe correctamente la función: metadatos permiten indexar, buscar y facilitar intercambio mediante campos estandarizados. Las otras opciones exageran o falsean funciones: metadatos no sustituyen la esencia ni los checksums, ni aumentan tamaño de contenedor para compatibilidad.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 12,
+          "conceptId": "edit_nexis_bandwidth",
+          "difficulty": "difícil",
+          "questionType": "comparación",
+          "prompt": "Respecto al almacenamiento compartido y las reservas de ancho de banda (por ejemplo en sistemas tipo NEXIS/SAN), indique la afirmación que describe con mayor precisión su efecto sobre el rendimiento concurrente:",
+          "options": [
+            "Las reservas o 'guaranteed shares' aseguran throughput constante para clientes concretos pero reducen la capacidad disponible para otros usuarios si la demanda total se acerca al límite del sistema.",
+            "Reservar ancho no afecta a la concurrencia real, porque el sistema asigna dinámicamente paquetes sin límites físicos.",
+            "La reserva de ancho aumenta la latencia de acceso en todos los clientes y por tanto siempre degrada el rendimiento global.",
+            "La mejor práctica es no reservar ancho ninguno y confiar en cachés locales para resolver picos de concurrencia."
+          ],
+          "correctIndex": 0,
+          "explanation": "La opción 0 es precisa: las reservas garantizan rendimiento para clientes pero consumen capacidad total, reduciendo recursos disponibles para otros si la demanda es alta. La opción 1 es incorrecta porque niega límites físicos; la 2 exagera el efecto negativo universal; la 3 propone una práctica no universalmente adecuada sin considerar planificación de recursos.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 13,
+          "conceptId": "language_match_action",
+          "difficulty": "media",
+          "questionType": "aplicación",
+          "prompt": "Procedimiento operativo para asegurar un raccord de movimiento (match on action) entre dos planos:",
+          "options": [
+            "Cortar en el punto de máxima continuidad del desplazamiento (por ejemplo a mitad del gesto), manteniendo el vector y la velocidad percibida del movimiento entre ambos planos.",
+            "Cortar siempre al inicio del movimiento en el segundo plano para enfatizar la acción, aunque el vector cambie.",
+            "Sustituir el movimiento por un plano insertado de reacción para evitar cualquier repetición del gesto entre planos.",
+            "Colocar una transición gradual de 1 segundo para disimular el cambio de eje aunque el movimiento no coincida."
+          ],
+          "correctIndex": 0,
+          "explanation": "La opción 0 describe la práctica correcta: cortar en la continuidad del movimiento preservando vector y velocidad perceptiva. Las demás opciones alteran la continuidad (cortar al inicio con cambio de vector), sustituyen por reacción (no es match on action) o usan transiciones para disimular, lo que no garantiza raccord de movimiento.",
+          "category": "Lenguaje audiovisual y teoría del montaje"
+        },
+        {
+          "planIndex": 14,
+          "conceptId": "digital_gop_ipb",
+          "difficulty": "media",
+          "questionType": "excepción",
+          "prompt": "Indique la afirmación que constituye una excepción respecto a dependencias de predicción y consecuencias de errores en una estructura GOP con I, P y B frames:",
+          "options": [
+            "La corrupción de un B‑frame solo afecta a ese B‑frame y no tiene ninguna consecuencia sobre otros frames dependientes en la reproducción.",
+            "La pérdida de un P‑frame puede afectar a la decodificación de B‑frames y P‑frames que dependen de él dentro del GOP.",
+            "La corrupción de un I‑frame puede invalidar la decodificación de P y B dependientes hasta el siguiente I‑frame.",
+            "La presencia de P y B introduce dependencias temporales que incrementan la latencia de reconstrucción en acceso aleatorio respecto a intraframe."
+          ],
+          "correctIndex": 0,
+          "explanation": "La opción 2 es la excepción: un B‑frame corrupto puede no afectar necesariamente solo a ese B‑frame; según la codificación y decodificador, su corrupción puede provocar artefactos en reproducción y en algunos casos afectar referencias posteriores. Las otras opciones describen efectos de dependencia correctos (I afecta dependientes, P afecta siguientes dependientes y la GOP aumenta latencia de acceso relativo a intraframe).",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 15,
+          "conceptId": "norm_ley17_servicio_publico",
+          "difficulty": "fácil",
+          "questionType": "procedimiento",
+          "prompt": "Procedimiento operativo para verificar que un espacio de RTVE cumple obligaciones de servicio público según la Ley 17/2006:",
+          "options": [
+            "Solicitar autorización previa del órgano de gobierno de la Corporación antes de emitir cualquier contenido informativo.",
+            "Valorar únicamente el número de espectadores para decidir si aplica obligación de servicio público.",
+            "Comprobar si el contenido responde a la misión de servicio público (información, cultura, accesibilidad), verificar elementos de pluralismo y medidas de accesibilidad aplicables y registrar la justificación editorial.",
+            "Aplicar las mismas medidas a todo el contenido sin discriminación entre géneros o formatos, sin evaluar su carácter público."
+          ],
+          "correctIndex": 2,
+          "explanation": "La opción 0 describe el procedimiento: identificar la función de servicio público, comprobar pluralismo y accesibilidad y documentar la decisión editorial. Las otras opciones son insuficientes o incorrectas: 1 reduce a audiencia, 2 exige autorización previa innecesaria y 3 aplica medidas indiscriminadamente sin evaluar obligación.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 16,
+          "conceptId": "basic_audio_balanceado",
+          "difficulty": "fácil",
+          "questionType": "procedimiento",
+          "prompt": "Principio operativo de una conexión de audio balanceada y su efecto sobre interferencias:",
+          "options": [
+            "Se utiliza un tercer conductor activo que detecta interferencias y las elimina mediante filtrado pasivo.",
+            "Dos conductores transportan la misma señal con polaridad invertida; el receptor resta ambas señales cancelando el ruido común (rechazo de modo común).",
+            "Un solo conductor transporta la señal mientras la malla actúa como referencia; cualquier ruido en la malla se suma a la señal.",
+            "La conexión balanceada consiste en duplicar la señal en dos canales independientes para aumentar la potencia."
+          ],
+          "correctIndex": 1,
+          "explanation": "La opción 0 expresa el principio: pareja diferencial con polaridad invertida y resta en el receptor para cancelar ruido común. Las otras definiciones son incorrectas: 1 describe un tercer conductor activo inexistente para este fin, 2 confunde funciones de malla y 3 confunde balanceado con duplicación de señal.",
+          "category": "Conocimientos básicos"
+        },
+        {
+          "planIndex": 17,
+          "conceptId": "measure_lufs_integrated",
+          "difficulty": "difícil",
+          "questionType": "comparación",
+          "prompt": "Compare ventanas de loudness y sus aplicaciones habituales (integrated, short‑term, momentary):",
+          "options": [
+            "Integrated — monitorización de picos instantáneos; Short‑term — normalización de todo el programa; Momentary — medición a largo plazo.",
+            "Integrated — normalización de todo el programa; Short‑term (~3 s) — evaluación de pasajes o escenas; Momentary (~400 ms) — monitorización de variaciones rápidas perceptibles.",
+            "Integrated — medida de breve transitorio; Short‑term — control de archivo; Momentary — ajuste de mastering final.",
+            "Integrated — solo para publicidad; Short‑term — exclusivo para música; Momentary — exclusivo para diálogos."
+          ],
+          "correctIndex": 1,
+          "explanation": "La opción 0 es correcta: integrated para la loudness del programa completo, short‑term para pasajes o escenas de segundos y momentary para variaciones rápidas (orden de centenares de ms). Las otras opciones asignan usos incorrectos o absurdos a las ventanas.",
+          "category": "Equipos de medida y control"
+        },
+        {
+          "planIndex": 18,
+          "conceptId": "record_backup_321",
+          "difficulty": "media",
+          "questionType": "diagnóstico",
+          "prompt": "Diagnóstico: en una sesión de rodaje se ha realizado una única copia de los ficheros en un RAID del mismo rack y se han borrado las copias locales. ¿Qué incumplimiento respecto a la política 3‑2‑1 se ha cometido?:",
+          "options": [
+            "No se han creado al menos tres copias independientes en ubicaciones distintas; depender solo de un RAID local incumple la regla de copias en soportes y ubicaciones separadas.",
+            "Se ha aplicado correctamente la política 3‑2‑1 porque RAID equivale a múltiples copias físicas.",
+            "La política 3‑2‑1 obliga a almacenar todas las copias en la misma red para facilitar la gestión, por lo que la práctica es correcta.",
+            "Solo se incumple si no existe copia en la nube; el resto de prácticas son irrelevantes."
+          ],
+          "correctIndex": 0,
+          "explanation": "La opción 0 diagnostica correctamente la infracción: la política 3‑2‑1 exige copias independientes, en al menos dos tipos de soporte y una fuera de la ubicación principal; depender de un único RAID local no cumple. La 1 asume erróneamente que RAID sustituye a copias independientes (incorrecto) y la 3 y 4 son falsas interpretaciones.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 19,
+          "conceptId": "language_jcut_lcut",
+          "difficulty": "difícil",
+          "questionType": "diagnóstico",
+          "prompt": "Se escucha la locución de la siguiente toma antes de que aparezca su imagen en pantalla. Diagnóstico:",
+          "options": [
+            "Se ha usado un L‑cut: la imagen del plano A continúa mientras su audio persiste, adelantando la siguiente locución.",
+            "Se ha usado un J‑cut: el audio del plano B entra antes de su imagen para anticipar la acción siguiente.",
+            "Se ha aplicado un crossfade de audio para suavizar el cambio entre los dos planos, sin relación con J‑cut ni L‑cut.",
+            "Se trata de un error de sincronización accidental durante la exportación que siempre debe corregirse por corte directo."
+          ],
+          "correctIndex": 1,
+          "explanation": "La opción 0 es correcta: oír la locución del siguiente plano antes de su imagen caracteriza un J‑cut. La 1 confunde con L‑cut (prohibido describirla aquí), la 2 (crossfade) no explica la anticipación de la pista del siguiente plano y la 3 supone un error técnico cuando puede ser un recurso de montaje intencionado.",
+          "category": "Lenguaje audiovisual y teoría del montaje"
+        },
+        {
+          "planIndex": 20,
+          "conceptId": "record_soportes_estado_solido",
+          "difficulty": "fácil",
+          "questionType": "interpretación",
+          "prompt": "Indique la afirmación que interpreta correctamente ventajas, riesgos y práctica recomendada al gestionar soportes de estado sólido (SSD) tras rodaje:",
+          "options": [
+            "Los SSD ofrecen alta velocidad y resistencia al choque; presentan riesgo de desgaste por ciclos P/E y comportamiento de TRIM que puede complicar recuperación; la práctica recomendada es verificar integridad (checksums), clonar si procede y documentar antes de formatear.",
+            "Los SSD son inmunes a fallos y no requieren verificación previa: formatear inmediatamente es suficiente para prepararlos para nueva sesión.",
+            "Por su naturaleza, los SSD no necesitan registros ni trazabilidad; basta con copiar y reutilizar el dispositivo sin control de versiones.",
+            "El uso de SSD elimina la necesidad de copias de seguridad durante el rodaje debido a su fiabilidad intrínseca."
+          ],
+          "correctIndex": 0,
+          "explanation": "La opción 0 resume ventajas (velocidad, robustez física), riesgos (desgaste, TRIM) y práctica correcta (verificar checksums, clonar y documentar antes de formatear). Las otras opciones son falsas y peligrosas: 1,2 y 3 niegan la necesidad de verificación, trazabilidad o copias de seguridad, lo que incumple buenas prácticas.",
+          "category": "Grabación y reproducción de vídeo"
+        }
+      ]
+    },
     {
       "id": "123",
       "title": "Examen 123",
