@@ -3,6 +3,345 @@
   "updatedAt": "2026-12-02",
   "exams": [
     {
+      "id": "126",
+      "title": "Examen 126",
+      "date": "2026-12-02",
+      "level": "Muy alto",
+      "timeMinutes": 40,
+      "blocks": [
+        "Temario general y normativa RTVE",
+        "Conocimientos básicos",
+        "Tratamiento digital de la señal de televisión",
+        "Equipos de medida y control",
+        "Grabación y reproducción de vídeo",
+        "Edición de vídeo",
+        "Lenguaje audiovisual y teoría del montaje",
+        "Prevención de riesgos laborales"
+      ],
+      "questions": [
+        {
+          "planIndex": 1,
+          "conceptId": "norm_convenio_clasificacion",
+          "difficulty": "fácil",
+          "questionType": "interpretación",
+          "prompt": "Indique la afirmación que mejor interpreta la función de la clasificación profesional en el III Convenio respecto a la organización del trabajo:",
+          "options": [
+            "Establece ocupaciones tipo y criterios de adscripción funcional que orientan la asignación de tareas y la organización del trabajo.",
+            "Regula únicamente los salarios y complementos sin influencia en la definición de puestos y funciones.",
+            "Determina de forma exclusiva la duración de la jornada y los turnos aplicables a cada puesto.",
+            "Describe sólo los requisitos formales de contratación sin aportar criterios operativos de organización."
+          ],
+          "correctIndex": 0,
+          "explanation": "El III Convenio utiliza la clasificación para definir ocupaciones tipo y criterios funcionales que sirven para asignar tareas y organizar el trabajo; los demás enunciados limitan la función a aspectos parciales (retribución, jornada o contratación) y no recogen su propósito organizativo.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 2,
+          "conceptId": "edit_evs_exchange",
+          "difficulty": "difícil",
+          "questionType": "compatibilidad",
+          "prompt": "Durante una retransmisión, una estación recibe desde un servidor EVS un clip transferido para edición. ¿Cuál afirmación describe mejor una limitación habitual que reduce los 'handles' disponibles y dificulta el reconformado?",
+          "options": [
+            "La transferencia genera un archivo reempacado o proxy con recorte de límites; los handles quedan limitados porque el clip se transmite ya acotado por el servidor.",
+            "La transferencia se realiza como copia parcial del archivo original (trimmed) y conserva el códec original, por lo que los handles son completos.",
+            "El uso de MXF OP‑Atom garantiza automáticamente handles adicionales porque cada frame se almacena como esencia independiente.",
+            "La transferencia en streaming IFB proporciona handles ilimitados porque el editor solicita frames al servidor bajo demanda."
+          ],
+          "correctIndex": 0,
+          "explanation": "En entornos EVS en vivo es frecuente que se transfiera una copia recortada (trimmed) o un proxy que ya incorpora los límites impuestos por el servidor; por tanto los 'handles' quedan reducidos. El distractor más cercano (opción 0) asume conservación total del original, que no corresponde a la limitación descrita.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 3,
+          "conceptId": "prl_postura",
+          "difficulty": "fácil",
+          "questionType": "diagnóstico",
+          "prompt": "Un editor consulta por dolor lumbar y rigidez en hombros tras jornadas prolongadas. ¿Qué ajuste postural debe priorizarse inicialmente para reducir la tensión lumbar y secundaria en hombros?",
+          "options": [
+            "Ajuste del soporte lumbar y posición del respaldo para mantener la curvatura fisiológica de la zona lumbar.",
+            "Reducir la resolución del monitor para disminuir la carga visual que provoca tensión en hombros.",
+            "Aumentar la altura del escritorio por encima de la línea de los codos para forzar extensión de antebrazos.",
+            "Cambiar el ratón por uno vertical sin revisar la altura del asiento ni el apoyo de los pies."
+          ],
+          "correctIndex": 0,
+          "explanation": "El primer ajuste priorizable ante dolor lumbar es la correcta posición del respaldo y soporte lumbar; con ello se reduce la tensión que puede irradiarse a hombros. Los distractores proponen medidas menos directas o potencialmente contraproducentes sin corregir el apoyo lumbar.",
+          "category": "Prevención de riesgos laborales"
+        },
+        {
+          "planIndex": 4,
+          "conceptId": "digital_bitrate_cbr_vbr",
+          "difficulty": "media",
+          "questionType": "comparación",
+          "prompt": "Compare CBR y VBR: ¿qué afirmación resume mejor su ventaja operativa y su limitación en emisión en directo?",
+          "options": [
+            "CBR asegura un uso de ancho de banda constante y predecible, apropiado para enlaces de emisión; su limitación es menor eficiencia de compresión respecto a VBR.",
+            "VBR garantiza un ancho de banda constante en tiempo real y por tanto es la opción preferida en enlaces de emisión en directo.",
+            "CBR ofrece mayor eficiencia de compresión en escenas complejas y por ello reduce la probabilidad de pérdidas en emisión.",
+            "VBR elimina completamente la posibilidad de fluctuaciones en la latencia de transmisión, siendo ideal para señal en directo."
+          ],
+          "correctIndex": 0,
+          "explanation": "CBR proporciona demanda de ancho de banda estable y predecible, lo que es crítico en enlaces de emisión en directo; su limitación es eficiencia inferior frente a VBR en escenas simples. Los distractores atribuyen propiedades falsas a VBR o a CBR (constancia de VBR, mayor eficiencia de CBR).",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 5,
+          "conceptId": "edit_lineal_abroll",
+          "difficulty": "fácil",
+          "questionType": "diagnóstico",
+          "prompt": "En una configuración de edición lineal A/B Roll, ¿qué función desempeña típicamente la fuente B durante una transición?",
+          "options": [
+            "Servir exclusivamente como referencia de audio sin intervenir en la imagen program.",
+            "Proporcionar el material alternativo (insert o segundo plano) que entra durante la transición preparándose en previsualización para el cambio en el mezclador.",
+            "Mantener siempre la señal de programa mientras A se utiliza sólo para prelectura sin posibilidad de mezcla.",
+            "Operar como copia de seguridad desconectada del bus de mezclas para evitar cortes."
+          ],
+          "correctIndex": 1,
+          "explanation": "En A/B Roll la fuente B suele ser la alternativa que entra durante la transición; se prepara en previsualización y el mezclador ejecuta el corte o fundido. Los otros enunciados describen roles incorrectos o irrelevantes para la función de la fuente B.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 6,
+          "conceptId": "measure_gamut_legalizer",
+          "difficulty": "fácil",
+          "questionType": "comparación",
+          "prompt": "Comparación operativa: legalizador de luminancia frente a limitador de gamut. Señale la afirmación correcta:",
+          "options": [
+            "Ambos dispositivos actúan exclusivamente sobre la luminancia y no afectan a la crominancia.",
+            "El legalizador incrementa selectivamente la saturación para compensar pérdida en conversión; el limitador de gamut altera la luminancia máxima sin tocar el color.",
+            "El legalizador ajusta o recorta niveles de luminancia/RGB para cumplir límites legales; el limitador de gamut reduce saturación y reubica crominancias fuera de gamut para cumplir espacio de color.",
+            "El limitador de gamut es responsable de comprimir el rango dinámico global mientras el legalizador sólo gestiona metadata."
+          ],
+          "correctIndex": 2,
+          "explanation": "El legalizador trabaja sobre niveles (luminancia/picos RGB) para entrar en límites legales; el limitador de gamut actúa sobre la crominancia y reubica o reduce saturaciones fuera del gamut. Los distractores asignan funciones incorrectas o irreales.",
+          "category": "Equipos de medida y control"
+        },
+        {
+          "planIndex": 7,
+          "conceptId": "digital_proxy_diseno",
+          "difficulty": "difícil",
+          "questionType": "directa",
+          "prompt": "Indique el conjunto de criterios técnicos prioritarios al diseñar proxies para un flujo de edición que luego se reconformará a las originales:",
+          "options": [
+            "Priorizar proxies sin metadatos para evitar conflictos de catálogo y reducir el bitrate a valores inferiores a 100 kbps por pista de audio.",
+            "Elegir resolución mínima posible, eliminar pistas de audio irrelevantes y usar un códec con alta compresión para ahorrar espacio; timecode puede recalcularse en la estación de edición.",
+            "Usar siempre proxies en 4K independientemente de la original para facilitar zoom; codec sin considerar CPU disponible.",
+            "Mantener mismo frame rate y timecode que la esencia, resolución reducida razonable (p. ej. 1/2 u 1/4), códec intra‑frame o interframe de baja latencia, bitrate suficiente para ver detalle y conservar todas las pistas de audio y metadatos necesarios."
+          ],
+          "correctIndex": 3,
+          "explanation": "Los proxies deben conservar frame rate, timecode, audio y metadatos esenciales; la resolución y bitrate se reducen pero deben ser suficientes para decisiones editorial y scrubbing. Los distractores proponen pérdida de timecode/metadatos o decisiones ineficaces para reconformado.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 8,
+          "conceptId": "norm_ley5_independencia",
+          "difficulty": "media",
+          "questionType": "compatibilidad",
+          "prompt": "Respecto a la reforma introducida por la Ley 5/2017, señale la afirmación compatible con su finalidad y su efecto en el nombramiento de los órganos de RTVE:",
+          "options": [
+            "Establece que los órganos de RTVE deben ser elegidos por sorteo público para asegurar imparcialidad.",
+            "La reforma transfirió la elección de los órganos de RTVE exclusivamente a los propietarios privados de medios para garantizar pluralidad.",
+            "La Ley 5/2017 suprime la participación parlamentaria en la gestión de RTVE y delega todas las decisiones al presidente del Gobierno.",
+            "La reforma buscó reforzar la independencia y pluralismo mediante procedimientos parlamentarios de designación de los órganos de gobierno de RTVE, reduciendo la dependencia de nombramientos directos por el Ejecutivo."
+          ],
+          "correctIndex": 3,
+          "explanation": "La Ley 5/2017 persigue reforzar independencia y pluralismo mediante mecanismos parlamentarios de designación; las demás opciones describen medidas incongruentes o ficticias.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 9,
+          "conceptId": "prl_pvd_pantalla",
+          "difficulty": "media",
+          "questionType": "procedimiento",
+          "prompt": "Secuencia de acciones correcta para colocar una pantalla de visualización y su entorno a fin de minimizar reflejos y fatiga visual:",
+          "options": [
+            "Colocar la pantalla lo más alta posible, situarla frente a una ventana sin cortinas para aprovechar luz natural intensa y eliminar reposapiés para forzar postura activa.",
+            "Situar la pantalla a distancia de brazo extendido, con la parte superior ligeramente por debajo del nivel ocular, orientar el eje perpendicular a las fuentes de luz directa y ajustar iluminación general difusa; usar apoyo para pies si es necesario.",
+            "Orientar la pantalla paralela a las fuentes de luz y aumentar brillo al máximo para contrastar reflejos; ajustar silla para apoyar sólo la región dorsal.",
+            "Fijar la pantalla a la izquierda del usuario para reducir reflejos; situar fuentes puntuales de luz directa para mejorar enfoque."
+          ],
+          "correctIndex": 1,
+          "explanation": "La práctica correcta combina distancia adecuada, altura del monitor ligeramente por debajo del nivel ocular, orientación que reduzca incidencia directa de luz, iluminación difusa y apoyo de pies si es necesario. Los demás enunciados proponen disposiciones que aumentan reflejos o fatiga.",
+          "category": "Prevención de riesgos laborales"
+        },
+        {
+          "planIndex": 10,
+          "conceptId": "record_servidor_concurrencia",
+          "difficulty": "fácil",
+          "questionType": "excepción",
+          "prompt": "Seleccione la afirmación que constituye una excepción respecto a parámetros que se utilizan habitualmente para dimensionar la capacidad máxima de reproducciones simultáneas en un servidor de vídeo:",
+          "options": [
+            "La capacidad mínima de salida agregada se calcula sumando los bitrates de los flujos concurrentes y aplicando un margen de reserva para variaciones y overhead.",
+            "El rendimiento del subsistema de almacenamiento (MB/s y IOPS) limita la concurrencia cuando las lecturas se realizan directamente desde disco sin un caché que absorba la demanda.",
+            "Los recursos de CPU y memoria afectan al número de reproducciones simultáneas si el servidor realiza tareas por flujo como transcodificación, empaquetado o cifrado en tiempo real.",
+            "La latencia de red (RTT) por sí sola determina el número máximo de reproducciones simultáneas que el servidor puede atender."
+          ],
+          "correctIndex": 3,
+          "explanation": "La opción correcta (excepción) es la 4: la latencia de red, por sí sola, no determina el número máximo de reproducciones simultáneas. La latencia influye en tiempos de arranque, buffers y experiencia de reproducción, pero el límite de concurrencia se determina fundamentalmente por el ancho de banda agregado, el rendimiento de E/S del almacenamiento y la capacidad de CPU/memoria cuando hay procesamiento por flujo. Esto distingue la 4 de la opción 1 (que describe correctamente el cálculo de capacidad por bitrates y margen) y de la 2 y 3 (que señalan correctamente cuellos de botella de disco y de CPU/memoria en casos de procesamiento on‑the‑fly). La 4 exagera el papel de la RTT como parámetro determinante del máximo concurrente.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 11,
+          "conceptId": "language_elipsis",
+          "difficulty": "difícil",
+          "questionType": "interpretación",
+          "prompt": "Indique la afirmación que mejor interpreta la función de la elipsis en montaje para comprimir tiempo narrativo sin perder comprensión:",
+          "options": [
+            "La elipsis obliga a reproducir íntegramente cada suceso para asegurar comprensión temporal absoluta.",
+            "La elipsis consiste en sustituir el ritmo interno por cortes aleatorios sin relación con la continuidad temática.",
+            "La elipsis elimina fragmentos temporales manteniendo pistas visuales y sonoras que permiten al espectador reconstruir causalidad y continuidad narrativa.",
+            "La elipsis equivale siempre a un fundido encadenado entre dos planos para indicar salto temporal."
+          ],
+          "correctIndex": 2,
+          "explanation": "La elipsis suprime tiempo narrativo pero conserva indicios (acciones, sonido, continuidad temática) que permiten al espectador inferir lo sucedido; los distractores describen usos incorrectos o demasiado rígidos.",
+          "category": "Lenguaje audiovisual y teoría del montaje"
+        },
+        {
+          "planIndex": 12,
+          "conceptId": "basic_ohm_potencia",
+          "difficulty": "media",
+          "questionType": "aplicación",
+          "prompt": "Un monitor consume 0,5 A cuando se alimenta a 230 V. ¿Cuál es su resistencia aproximada y la potencia consumida?",
+          "options": [
+            "Resistencia ≈ 230 Ω; potencia ≈ 0,5 W.",
+            "Resistencia ≈ 115 Ω; potencia ≈ 460 W.",
+            "Resistencia ≈ 460 Ω; potencia ≈ 115 W.",
+            "Resistencia ≈ 0,5 Ω; potencia ≈ 115 kW."
+          ],
+          "correctIndex": 2,
+          "explanation": "R = V/I = 230/0,5 ≈ 460 Ω; P = V×I = 230×0,5 = 115 W. Los distractores muestran cálculos incorrectos o unidades erróneas.",
+          "category": "Conocimientos básicos"
+        },
+        {
+          "planIndex": 13,
+          "conceptId": "edit_consolidate_transcode",
+          "difficulty": "media",
+          "questionType": "procedimiento",
+          "prompt": "En un flujo de trabajo de NLE, ¿qué diferencia operativa debe considerarse entre 'Consolidate' y 'Transcode'?",
+          "options": [
+            "Ambos procesos son equivalentes y sólo difieren en el nombre de la operación en cada NLE.",
+            "Consolidate siempre re‑codifica el material a un códec distinto; Transcode únicamente mueve archivos sin alterar códec ni calidad.",
+            "Consolidate elimina metadatos y crea proxies; Transcode sólo copia sin comprimir.",
+            "Consolidate copia/centraliza los archivos de esencia originales (posiblemente recortados con handles) preservando el códec; Transcode genera nuevos archivos re‑codificados en un códec distinto, cambiando esencia y potencialmente la calidad."
+          ],
+          "correctIndex": 3,
+          "explanation": "Consolidate se utiliza para copiar o centralizar la esencia original (manteniendo códec y permitiendo handles), mientras que Transcode re‑codifica creando nuevas versiones con diferente códec; los distractores confunden o invierten las funciones.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 14,
+          "conceptId": "digital_hdr_sdr",
+          "difficulty": "media",
+          "questionType": "compatibilidad",
+          "prompt": "Sobre compatibilidad entre HDR y displays SDR, cuál afirmación es la correcta:",
+          "options": [
+            "Un display SDR interpreta automáticamente señales HDR sin ajustes y muestra siempre una versión fiel del original.",
+            "Para reproducir un máster HDR en un display SDR es necesario un proceso de tone mapping o conversión de transferencia; sin ello las altas luces pueden saturarse o la imagen aparecer con contraste y color incorrectos.",
+            "La única diferencia entre HDR y SDR es la resolución, no la luminancia ni la función de transferencia.",
+            "Convertir HDR a SDR siempre mejora la visibilidad de detalles en altas luces sin requerir calibración."
+          ],
+          "correctIndex": 1,
+          "explanation": "La reproducción adecuada de HDR en SDR requiere tone mapping (conversión de gamma/transferencia y mapeo de luminancia); sin conversión se producen clips o pérdida de intención. Los distractores niegan la necesidad de conversión o confunden conceptos.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 15,
+          "conceptId": "norm_ley17_organizacion",
+          "difficulty": "media",
+          "questionType": "comparación",
+          "prompt": "Seleccione la afirmación que describe con mayor precisión la naturaleza jurídica de la Corporación RTVE según la Ley 17/2006:",
+          "options": [
+            "La Ley atribuye a RTVE la condición de entidad pública con personalidad jurídica propia y órganos regulados por el marco legal de servicio público.",
+            "Define a RTVE como una sociedad mercantil privada sometida exclusivamente al derecho privado.",
+            "Constituye a RTVE como una asociación profesional sin personalidad jurídica propia.",
+            "Transforma a RTVE en una empresa cooperativa gestionada por los trabajadores."
+          ],
+          "correctIndex": 0,
+          "explanation": "La Ley 17/2006 configura a RTVE como entidad pública con personalidad jurídica propia y órganos específicos para cumplir funciones de servicio público; las demás opciones describen formas jurídicas que no corresponden a la Ley.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 16,
+          "conceptId": "measure_router_crosspoint",
+          "difficulty": "media",
+          "questionType": "aplicación",
+          "prompt": "Procedimiento operativo eficaz para verificar empíricamente un crosspoint concreto en una matriz de vídeo cuando el controlador documental es poco fiable:",
+          "options": [
+            "Reiniciar el controlador de la matriz y asumir que el crosspoint funciona si no hay alarmas en el sistema.",
+            "Inyectar un patrón de prueba o señal identificable en la entrada sospechosa, forzar la ruta al destino y comprobar la presencia del patrón en el destino con monitor y medidor de waveform.",
+            "Cambiar la etiqueta del source en el controlador documental para que coincida con la salida y confiar en la documentación.",
+            "Solicitar a otro operador que observe el destino sin introducir ninguna señal de prueba."
+          ],
+          "correctIndex": 1,
+          "explanation": "La verificación práctica más robusta consiste en enviar una señal de prueba por la entrada y confirmarla en el destino con instrumentación; reinicios o cambios en documentación no prueban la ruta física.",
+          "category": "Equipos de medida y control"
+        },
+        {
+          "planIndex": 17,
+          "conceptId": "language_music_sync",
+          "difficulty": "difícil",
+          "questionType": "aplicación",
+          "prompt": "Al sincronizar un montaje con una pieza musical, ¿qué criterio operativo optimiza la coherencia entre cortes y frase musical?",
+          "options": [
+            "Realizar cortes cada compás exactamente, aunque rompa frases musicales, para garantizar ritmo constante.",
+            "Cortar estrictamente al azar entre beats para obtener una sensación de espontaneidad, sin considerar fraseo.",
+            "Ignorar la estructura musical y sincronizar únicamente con el tempo medio sin atender acentos o frases.",
+            "Alinear los puntos de corte con límites de frase y acentos musicales relevantes, respetando la longitud de las frases y los puntos de resolución para preservar continuidad sonora y dramática."
+          ],
+          "correctIndex": 3,
+          "explanation": "Sincronizar en los límites de frase y sobre acentos relevantes conserva la continuidad musical y la lógica de la escucha; cortar al azar o sin respetar fraseo rompe la coherencia y reduce eficacia narrativa.",
+          "category": "Lenguaje audiovisual y teoría del montaje"
+        },
+        {
+          "planIndex": 18,
+          "conceptId": "basic_submuestreo",
+          "difficulty": "media",
+          "questionType": "directa",
+          "prompt": "Indique la consecuencia operativa típica del submuestreo cromático 4:2:0 frente a 4:4:4 en procesos de posproducción avanzada:",
+          "options": [
+            "4:2:0 y 4:4:4 son indistinguibles en workflows que incluyen corrección secundaria selectiva.",
+            "4:2:0 ofrece mayor fidelidad cromática que 4:4:4 y por tanto es preferido en procesos de corrección de color avanzados.",
+            "4:2:0 reduce resolución cromática por marco y puede producir artefactos en keying y en bordes de alto contraste; 4:4:4 preserva crominancia por pixel y es preferible para retoque y chroma key.",
+            "4:2:0 incrementa el ancho de banda necesario respecto a 4:4:4 para la misma resolución."
+          ],
+          "correctIndex": 2,
+          "explanation": "4:2:0 reduce la resolución de crominancia y puede causar artefactos en tareas que requieren precisión de color o chroma key; 4:4:4 mantiene crominancia por píxel. Los otros enunciados contradicen la relación operativa real.",
+          "category": "Conocimientos básicos"
+        },
+        {
+          "planIndex": 19,
+          "conceptId": "record_xdcam_estructura",
+          "difficulty": "media",
+          "questionType": "excepción",
+          "prompt": "En soportes XDCAM con spanning, señale la afirmación que constituye una excepción (no es correcta) sobre su operativa:",
+          "options": [
+            "La recuperación completa de un clip spanning requiere herramientas que reconstruyan la continuidad entre segmentos y lean metadatos asociados.",
+            "Cada segmento de spanning puede ser abierto y reproducido independientemente en cualquier lector sin necesidad de herramienta compatible para reconstrucción.",
+            "El spanning permite grabar clips que superan la capacidad de un único archivo físico dividiéndolos en segmentos dependientes entre sí.",
+            "El acceso y verificación eficiente de clips spanning depende de metadatos y de aplicaciones que ordenen y presenten los segmentos como una única unidad."
+          ],
+          "correctIndex": 1,
+          "explanation": "En XDCAM con spanning los segmentos no son plenamente autónomos; la reproducción coherente de un clip que abarca varios segmentos requiere herramientas compatibles para recomponerlos. La opción 0 es la excepción porque afirma independencia inexistente.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 20,
+          "conceptId": "record_raid_niveles",
+          "difficulty": "difícil",
+          "questionType": "diagnóstico",
+          "prompt": "Diagnóstico: ante la pérdida simultánea de dos discos en un conjunto RAID, ¿qué nivel ofrece normalmente la capacidad de reconstrucción sin pérdida y por qué?",
+          "options": [
+            "RAID0, porque distribuye la información en bloques y añade paridad redundante para reconstrucción múltiple.",
+            "RAID5, porque su única paridad permite reconstrucción tras la pérdida de dos discos simultáneos sin riesgo de pérdida de datos.",
+            "RAID6, porque incorpora doble paridad distribuida que tolera la falla simultánea de dos discos y permite reconstruir los datos.",
+            "RAID1 (mirroring simple), porque permite reconstrucción tras la pérdida simultánea de cualquier número de discos en el conjunto."
+          ],
+          "correctIndex": 2,
+          "explanation": "RAID6 tiene doble paridad y tolera la pérdida de dos discos simultáneamente; RAID5 sólo tolera una falla de disco. RAID0 no tiene redundancia y RAID1 tolera fallos limitados según configuración (no admite pérdida múltiple indiscriminada).",
+          "category": "Grabación y reproducción de vídeo"
+        }
+      ]
+    },
+    {
       "id": "125",
       "title": "Examen 125",
       "date": "2026-12-02",
