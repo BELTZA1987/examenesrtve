@@ -3,6 +3,345 @@
   "updatedAt": "2026-12-02",
   "exams": [
     {
+      "id": "002",
+      "title": "Examen 002",
+      "date": "2026-12-02",
+      "level": "Muy alto",
+      "timeMinutes": 30,
+      "blocks": [
+        "Temario general y normativa RTVE",
+        "Conocimientos básicos",
+        "Tratamiento digital de la señal de televisión",
+        "Equipos de medida y control",
+        "Grabación y reproducción de vídeo",
+        "Edición de vídeo",
+        "Lenguaje audiovisual y teoría del montaje",
+        "Prevención de riesgos laborales"
+      ],
+      "questions": [
+        {
+          "planIndex": 1,
+          "conceptId": "norm_constitucion_derechos",
+          "difficulty": "difícil",
+          "questionType": "aplicación",
+          "prompt": "Según el marco constitucional, señale la afirmación que refleja correctamente la relación entre libertad de expresión, libertad de información, sus límites y las garantías frente a la censura previa:",
+          "options": [
+            "La Constitución prioriza la libertad de expresión e información por encima de otros derechos, permitiendo limitaciones solo mediante disposiciones administrativas urgentes.",
+            "La Constitución permite medidas preventivas de control previo por parte de la Administración cuando exista riesgo de desinformación, siempre que se apliquen por decreto urgente.",
+            "La Constitución no contempla límites a la difusión de información por medios de comunicación; la veracidad solo se regula por autorregulación profesional.",
+            "La Constitución reconoce la libertad de expresión y de información, prohíbe la censura previa y permite que la ley establezca límites y sanciones posteriores para proteger derechos como el honor, la seguridad pública y la veracidad informativa, con control jurisdiccional."
+          ],
+          "correctIndex": 3,
+          "explanation": "La opción correcta refleja que la protección constitucional incluye prohibición de censura previa y admite límites fijados por ley y control judicial para proteger otros derechos; los distractores confunden prioridad absoluta, autorregulación o admisión de control previo administrativo.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 2,
+          "conceptId": "language_intelectual",
+          "difficulty": "difícil",
+          "questionType": "comparación",
+          "prompt": "Cuál de estas yuxtaposiciones de planos ejemplifica montaje intelectual por asociación de ideas:",
+          "options": [
+            "Plano de una mano cerrando una puerta seguido de plano de carretera vacía, ambos sin relación causal evidente.",
+            "Plano de un personaje entrando por una puerta seguido de plano interior que muestra la misma acción desde otra cámara: continuidad espacial.",
+            "Plano de un político sonriendo seguido de plano de un maletín con billetes: se sugiere una idea ética mediante la asociación.",
+            "Plano detalle de un reloj marcando 12:00 seguido de amplio general de una plaza a la misma hora para mantener la continuidad temporal."
+          ],
+          "correctIndex": 2,
+          "explanation": "La opción correcta crea significado agregado (sospecha de corrupción) por yuxtaposición; las otras muestran continuidad espacial/temporal o asociación sin crear nueva interpretación intelectual.",
+          "category": "Lenguaje audiovisual y teoría del montaje"
+        },
+        {
+          "planIndex": 3,
+          "conceptId": "prl_postura",
+          "difficulty": "media",
+          "questionType": "directa",
+          "prompt": "Ajustes posturales esenciales en el puesto de edición para reducir riesgo musculosquelético:",
+          "options": [
+            "Silla fija con respaldo alto, teclado colocado alto para elevar muñecas, ratón sin reposamuñecas y pantalla a la máxima altura posible.",
+            "Silla regulable en altura, apoyo lumbar ajustable, reposabrazos que mantengan antebrazos paralelos a la mesa y pies apoyados en el suelo o reposapiés.",
+            "Silla baja sin apoyo lumbar, antebrazos apoyados sobre los muslos, uso prolongado de taburete y reposapiés innecesario.",
+            "Silla regulable solo en inclinación, reposabrazos fijos altos, teclado en bandeja y monitor colocado lateralmente respecto al eje corporal."
+          ],
+          "correctIndex": 1,
+          "explanation": "La opción correcta enumera los ajustes básicos recomendados: altura de asiento, apoyo lumbar, reposabrazos alineados con mesa y apoyo de pies; los distractores omiten o proponen posturas contrarias a la ergonomía.",
+          "category": "Prevención de riesgos laborales"
+        },
+        {
+          "planIndex": 4,
+          "conceptId": "digital_checksum",
+          "difficulty": "fácil",
+          "questionType": "procedimiento",
+          "prompt": "Sobre el uso de checksums en una transferencia, identifique la afirmación que describe con precisión su alcance y limitaciones:",
+          "options": [
+            "Un checksum detecta cualquier alteración bit a bit entre origen y copia; sin embargo no evita falsificaciones deliberadas ni elimina la posibilidad teórica de colisiones de hash, por lo que es una prueba de integridad práctica pero no infalible.",
+            "Un checksum comparado antes y después garantiza que el fichero es compatible con cualquier códec y que se reproduce correctamente en todos los sistemas.",
+            "Un checksum permite corregir automáticamente los errores detectados en la copia sin necesidad de retransmitir los datos.",
+            "Un checksum evalúa la estructura lógica del contenedor y valida que los metadatos internos sean coherentes con el contenido audiovisual."
+          ],
+          "correctIndex": 0,
+          "explanation": "El checksum confirma igualdad bit a bit y detecta alteraciones en la transferencia; no corrige errores ni garantiza compatibilidad de códecs ni comprueba semántica de metadatos; la opción 1 y 3 y 4 atribuyen capacidades que no tiene.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 5,
+          "conceptId": "language_elipsis",
+          "difficulty": "fácil",
+          "questionType": "excepción",
+          "prompt": "Indique la situación que constituye una excepción: donde la elipsis temporal no logra mantener la comprensión narrativa:",
+          "options": [
+            "Eliminar minutos de viaje entre dos encuentros si ambos planos muestran objetos que permiten inferir continuidad espacial y temporal.",
+            "Suprimir el trayecto de preparación de un experimento cuando los planos muestran claramente el resultado y el antes y después son lógicos.",
+            "Acortar una larga conversación mediante cortes que mantienen el hilo argumental y la línea de diálogo clave.",
+            "Omitir la transición entre causa y efecto cuando la relación causal no es deducible por el espectador y requiere una toma intermedia explicativa."
+          ],
+          "correctIndex": 3,
+          "explanation": "La opción correcta señala un caso donde eliminar tiempo impide comprender la relación causal; las demás permiten mantener comprensión por pistas visuales o diálogo.",
+          "category": "Lenguaje audiovisual y teoría del montaje"
+        },
+        {
+          "planIndex": 6,
+          "conceptId": "basic_impedancia_adaptacion",
+          "difficulty": "media",
+          "questionType": "comparación",
+          "prompt": "Comparación de consecuencias por adaptación de impedancias incorrecta en una cadena audiovisual:",
+          "options": [
+            "Un desajuste de impedancia únicamente afecta a la alimentación eléctrica de los equipos y no a la integridad de la señal.",
+            "Una impedancia mal adaptada solo genera un ligero aumento de ruido de fondo que no afecta al vídeo ni a la sincronía.",
+            "La adaptación incorrecta produce exclusivamente un desplazamiento de la línea de base DC sin afectar a la amplitud de la señal.",
+            "Desajuste de impedancias provoca reflexiones y desadaptación en líneas de alta frecuencia, con pérdida de nivel, imágenes fantasma y degradación de señal en SDI/analógico."
+          ],
+          "correctIndex": 3,
+          "explanation": "La opción correcta describe efectos reales: reflexiones y pérdida de integridad en líneas RF/SDI; las otras minimizan o asignan efectos incorrectos (solo ruido, DC o alimentación), por eso son erróneas.",
+          "category": "Conocimientos básicos"
+        },
+        {
+          "planIndex": 7,
+          "conceptId": "record_xdcam_proxy_essence",
+          "difficulty": "media",
+          "questionType": "directa",
+          "prompt": "Relación y uso típico entre proxies y esencia de alta resolución en un flujo XDCAM durante visionado, selección e ingesta:",
+          "options": [
+            "Los proxies sustituyen permanentemente a la esencia para todas las fases hasta emisión, por lo que la esencia original se descarta tras exportar el proxy final.",
+            "Los proxies permiten visionado y selección rápido en estaciones de baja capacidad; las decisiones se registran y luego se reconforman con la esencia original XDCAM durante ingesta/verificación.",
+            "Durante ingesta la esencia XDCAM se vuelve a codificar obligatoriamente al formato proxy para mantener consistencia de metadatos.",
+            "Los proxies y la esencia deben ser idénticos en bitrate y códec para evitar conflictos en la base de datos de medios."
+          ],
+          "correctIndex": 1,
+          "explanation": "La opción correcta explica el uso de proxies para selección y posterior reconformado a la esencia original; los distractores confunden preservación de esencia, re-codificación obligatoria o exigencias de igualdad de códec.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 8,
+          "conceptId": "norm_prl_principios",
+          "difficulty": "media",
+          "questionType": "diagnóstico",
+          "prompt": "Diagnóstico: en una sala de montaje la empresa no ha evaluado riesgos ergonómicos ni formado a los trabajadores; ¿qué principio de la Ley 31/1995 se incumple de forma más clara?",
+          "options": [
+            "Principio de planificación: no realizar una evaluación previa de riesgos ni establecer medidas preventivas adaptadas, incumpliendo la obligación de planificación de la actividad preventiva.",
+            "Principio de participación: no informar sobre riesgos pertinentes a representantes ni incluir sugerencias de los trabajadores.",
+            "Principio de protección colectiva: se ha priorizado la protección colectiva sobre la individual.",
+            "Principio de proporcionalidad: la empresa aplicó medidas cuyo coste no guarda proporción con el riesgo."
+          ],
+          "correctIndex": 0,
+          "explanation": "La falta de evaluación y formación revela incumplimiento del principio de planificación y de la obligación de evaluar y planificar la prevención; la participación es secundaria aquí y las otras opciones no describen la situación.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 9,
+          "conceptId": "edit_offline_online",
+          "difficulty": "fácil",
+          "questionType": "excepción",
+          "prompt": "Excepción: en qué caso NO es posible reconformar el montaje proxy a los originales mediante la lista de decisiones (EDL/AAF/ADL):",
+          "options": [
+            "Cuando los proxies y los originales comparten timecode y identificadores únicos (GUID) vinculantes.",
+            "Cuando la lista de decisiones contiene referencias basadas en timecode y GUID presentes en los originales.",
+            "Cuando los originales existen pero se han preservado handles suficientes y conservan metadatos inalterados.",
+            "Cuando los proxies no conservan timecode ni identificadores vinculantes con la esencia original, impidiendo el relink automático."
+          ],
+          "correctIndex": 3,
+          "explanation": "La ausencia de timecode/identificadores compartidos impide relink y reconformado automático; las otras opciones describen condiciones compatibles con reconformado.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 10,
+          "conceptId": "digital_proxy_diseno",
+          "difficulty": "media",
+          "questionType": "aplicación",
+          "prompt": "Cuál es el conjunto más adecuado de criterios al diseñar proxies para edición en una sala con CPU limitada:",
+          "options": [
+            "Resguardar proxies en resolución nativa UHD, usar GOP largo HEVC para menor tamaño y máxima compresión, y profundidad de color mínima.",
+            "Resolución reducida (por ejemplo 720p o 1/2), códec intraframe de baja compresión (ProRes LT o DNxHD LB), bitrate moderado y profundidad de color suficiente para correcciones básicas.",
+            "Usar siempre resolución máxima y bitrate para evitar cualquier pérdida; codec con GOP largo para ahorro de espacio.",
+            "Crear proxies en monocromo para reducir tamaño, sin metadatos de timecode, y con tasa de bits variable extrema."
+          ],
+          "correctIndex": 1,
+          "explanation": "La opción correcta equilibra resolución, códec intraframe y bitrate para facilitar edición con CPU limitada; las otras proponen opciones que aumentan carga o eliminan metadatos críticos.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 11,
+          "conceptId": "record_ingest_verificacion",
+          "difficulty": "media",
+          "questionType": "compatibilidad",
+          "prompt": "Seleccione la secuencia de pasos compatible con una ingesta verificada y control de calidad:",
+          "options": [
+            "Registro en catálogo → copia a almacenamiento → verificación manual de frames → envío a emisión.",
+            "Copia al almacenamiento → reproducción aleatoria → edición inmediata → cálculo de checksum solo si hay errores.",
+            "Captura/recepción → copia al almacenamiento → cálculo y comprobación de checksum → validación de estructura y códec → registro en catálogo y generación de informe de ingesta.",
+            "Copia al almacenamiento → eliminación de originales → cálculo de checksum tras eliminación → registro en catálogo."
+          ],
+          "correctIndex": 2,
+          "explanation": "La opción 1 presenta el flujo correcto: copia, checksum, validación de estructura y registro; las demás omiten verificación o realizan pasos en orden incorrecto.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 12,
+          "conceptId": "digital_hdr_sdr",
+          "difficulty": "media",
+          "questionType": "excepción",
+          "prompt": "Excepción: cuál de estas afirmaciones describe un caso en el que la conversión HDR→SDR puede prescindir de procesamiento de mapeo de tonos:",
+          "options": [
+            "Material HDR cuya luminancia máxima y rango de color ya están dentro de los límites de referencia SDR, por lo que un recorte no es necesario.",
+            "Material con picos de luminancia superiores a SDR y amplio gamut Rec.2020, que exige tone mapping y gamut clipping.",
+            "Material grabado en log con amplio rango dinámico que requiere ajuste para conservación de detalle en altas luces.",
+            "Material con metadata HDR dinámica que obliga a adaptar el mapeo a cada escena."
+          ],
+          "correctIndex": 0,
+          "explanation": "Si el material HDR no excede los límites de luminancia y gamut de SDR, la conversión no necesita mapeo complejo; las otras opciones describen situaciones que sí requieren tone mapping o adaptación.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 13,
+          "conceptId": "edit_consolidate_transcode",
+          "difficulty": "media",
+          "questionType": "compatibilidad",
+          "prompt": "Respecto a consolidate frente a transcode, indique la afirmación que describe correctamente su diferencia operativa y su efecto sobre handles y códec:",
+          "options": [
+            "Consolidate fusiona clips en un único contenedor cambiando el códec; transcode solo renombra ficheros sin tocar contenido.",
+            "Transcode copia exactamente los bytes originales sin alterar códec; consolidate siempre recodifica a un formato estándar.",
+            "Consolidate copia rangos seleccionados (incluyendo handles) de la esencia original sin recodificar; transcode re-codifica el material a otro códec, alterando el códec y pudiendo cambiar el tamaño del archivo y la calidad.",
+            "Transcode extrae metadatos y deja los archivos originales intactos; consolidate borra los originales tras comprobación."
+          ],
+          "correctIndex": 2,
+          "explanation": "La opción correcta diferencia consolidate (copia de rangos sin recodificar) y transcode (re-codificación, posible pérdida de calidad y cambio de códec); los distractores describen operaciones incorrectas.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 14,
+          "conceptId": "basic_ancho_banda",
+          "difficulty": "media",
+          "questionType": "procedimiento",
+          "prompt": "Procedimiento de cálculo: para soportar 10 flujos concurrentes de 25 Mbps cada uno, con un margen de red del 15% por overhead y picos, ¿cuál es el ancho de banda mínimo agregado requerido?",
+          "options": [
+            "287.5 Mbps",
+            "250 Mbps",
+            "215 Mbps",
+            "300 Mbps"
+          ],
+          "correctIndex": 0,
+          "explanation": "Cálculo: 10×25 = 250 Mbps; con margen del 15% → 250×1,15 = 287.5 Mbps. Las otras cifras no aplican correctamente el margen.",
+          "category": "Conocimientos básicos"
+        },
+        {
+          "planIndex": 15,
+          "conceptId": "norm_ley5_independencia",
+          "difficulty": "fácil",
+          "questionType": "directa",
+          "prompt": "Finalidad principal de la Ley 5/2017 relativa a RTVE y mecanismo de elección de sus órganos:",
+          "options": [
+            "Recuperar independencia y pluralismo de la Corporación, estableciendo la elección parlamentaria de sus órganos de gobierno para evitar nombramientos exclusivos del Ejecutivo.",
+            "Reforzar la intervención administrativa directa en contenidos y designar órganos ejecutivos por nombramiento ministerial.",
+            "Privatizar parcialmente RTVE y externalizar la elección de sus órganos a consultoras internacionales.",
+            "Establecer censura previa para contenidos sensibles y designar órganos por votación interna del personal."
+          ],
+          "correctIndex": 0,
+          "explanation": "La Ley 5/2017 buscó recuperar independencia y pluralismo cambiando a elección parlamentaria; los distractores proponen intervención ejecutiva, privatización o censura, que no son su finalidad.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 16,
+          "conceptId": "record_lto_ltfs",
+          "difficulty": "media",
+          "questionType": "interpretación",
+          "prompt": "Interpretación: ¿qué limitación operativa de LTO/LTFS debe considerarse al diseñar una política de archivo a largo plazo?",
+          "options": [
+            "Acceso aleatorio inmediato equivalente a disco; no requiere catálogo ni verificación posterior.",
+            "Acceso secuencial que provoca mayor latencia en recuperaciones, necesidad de catálogo/index fiable y verificaciones periódicas de integridad y migración planificada.",
+            "Capacidad ilimitada por cinta, por lo que no es necesario distribuir datos en varias unidades.",
+            "Las cintas LTO son inmunes a degradación física y no precisan migración ni comprobaciones de integridad."
+          ],
+          "correctIndex": 1,
+          "explanation": "La opción correcta menciona la naturaleza secuencial de cinta, la necesidad de catálogo y verificaciones periódicas y de migración; las demás son afirmaciones incorrectas sobre capacidades de LTO.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 17,
+          "conceptId": "edit_export_qc",
+          "difficulty": "fácil",
+          "questionType": "compatibilidad",
+          "prompt": "Lista de comprobaciones mínima en un control de calidad técnico de exportación destinada a emisión:",
+          "options": [
+            "Confirmar que el archivo pesa lo mismo que el original en el servidor.",
+            "Solo comprobar que el archivo se reproduce en el reproductor del ordenador del editor.",
+            "Comprobar únicamente la resolución y el bitrate visual a ojo en el reproductor de la sala de edición.",
+            "Verificar formato de contenedor y códec, niveles de luminancia y crominancia, sincronía audio‑vídeo, orden de campos y metadatos requeridos por emisión."
+          ],
+          "correctIndex": 3,
+          "explanation": "La opción correcta incluye las comprobaciones técnicas exigidas: contenedor, códec, niveles, sincronía, fields y metadatos; los demás criterios son insuficientes o irrelevantes.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 18,
+          "conceptId": "measure_gamut_legalizer",
+          "difficulty": "difícil",
+          "questionType": "aplicación",
+          "prompt": "Aplicación técnica: ¿qué efecto tiene un legalizer aplicado en la cadena de emisión en comparación con una operación de gamut mapping en color grading?",
+          "options": [
+            "Ambos procedimientos son idénticos: recortan luminancia y saturación de forma indistinta.",
+            "El legalizer amplifica saturación para cumplir gamut Rec.2020; el gamut mapping recorta luminancia por hardware.",
+            "El legalizer actúa principalmente sobre niveles legales (luminancia y croma) recortando o limitando picos que exceden normas de emisión, mientras que el gamut mapping reinterpreta saturaciones y matices para ajustarlos al espacio de color objetivo conservando relaciones tonales.",
+            "El legalizer convierte el material SDR en HDR aplicando curva de expansión; el gamut mapping solo cambia códec."
+          ],
+          "correctIndex": 2,
+          "explanation": "El legalizer limita niveles para cumplir normas de emisión; el gamut mapping actúa sobre el color para adaptarlo al espacio objetivo. Los distractores confunden funciones o afirman identidad/operaciones incorrectas.",
+          "category": "Equipos de medida y control"
+        },
+        {
+          "planIndex": 19,
+          "conceptId": "prl_pvd_pausas",
+          "difficulty": "difícil",
+          "questionType": "interpretación",
+          "prompt": "Interpretación preventiva: organización óptima de tareas para reducir fatiga visual y postural en jornadas de edición prolongadas:",
+          "options": [
+            "Incrementar jornada continua reduciendo pausas para aprovechar el tiempo efectivo de montaje.",
+            "Mantener concentración continua en una única pantalla con pausas largas solo al mediodía para no romper el flujo creativo.",
+            "Alternancia de tareas: bloques de trabajo visual intenso con descansos micro‑pausa cada 20–30 min y rotación de tareas que implique interrupciones posturales, ajuste de pantalla y cambios de actividad manual; además fomentar pausas activas y ventilación adecuada.",
+            "Evitar cualquier descanso breve para que el trabajador mantenga ritmo y no pierda tiempo en reengancharse."
+          ],
+          "correctIndex": 2,
+          "explanation": "La opción correcta detalla alternancia de tareas, micro‑pausas frecuentes y rotación postural; los distractores recomiendan prácticas que aumentan fatiga y riesgo musculosquelético.",
+          "category": "Prevención de riesgos laborales"
+        },
+        {
+          "planIndex": 20,
+          "conceptId": "measure_vectorscope",
+          "difficulty": "difícil",
+          "questionType": "diagnóstico",
+          "prompt": "Diagnóstico: en vectorscopio aparece un clúster de crominancia muy desplazado hacia el ángulo correspondiente a magenta y alejado del centro; ¿qué interpretación técnica es la más plausible?",
+          "options": [
+            "Baja saturación general y tono neutro; correcto equilibrio de croma.",
+            "Elevada saturación con dominante magenta; posible balance de blancos o corrección de cámara errónea que desplaza el tono de la piel fuera de la línea de referencia.",
+            "Desplazamiento que indica únicamente pérdida de sincronismo horizontal en la señal SDI.",
+            "Lectura normal que no aporta información sobre tono ni saturación."
+          ],
+          "correctIndex": 1,
+          "explanation": "El desplazamiento angular indica matiz (magentizado) y la distancia al centro indica nivel de saturación; por tanto sugiere exceso de magenta o balance incorrecto; los otros distractores niegan o confunden la interpretación del vectorscopio.",
+          "category": "Equipos de medida y control"
+        }
+      ]
+    },
+    {
       "id": "001",
       "title": "Examen 001",
       "date": "2026-12-02",
