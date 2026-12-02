@@ -1,16 +1,16 @@
-const CACHE_NAME = "rtve-exams-shell-v2";
+const CACHE_NAME = "rtve-exams-shell-v3";
 const SHELL = [
   "./",
   "index.html",
   "styles.css",
   "app.js",
-  "manifest.webmanifest",
-  "icons/icon-192.png",
-  "icons/icon-512.png"
+  "manifest.webmanifest"
 ];
 
 self.addEventListener("install", event => {
-  event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(SHELL)));
+  event.waitUntil(
+    caches.open(CACHE_NAME).then(cache => cache.addAll(SHELL)).catch(() => {})
+  );
   self.skipWaiting();
 });
 
@@ -29,8 +29,10 @@ self.addEventListener("fetch", event => {
   event.respondWith(
     fetch(event.request)
       .then(response => {
-        const clone = response.clone();
-        caches.open(CACHE_NAME).then(cache => cache.put(event.request, clone));
+        if (response && response.status === 200) {
+          const clone = response.clone();
+          caches.open(CACHE_NAME).then(cache => cache.put(event.request, clone));
+        }
         return response;
       })
       .catch(() => caches.match(event.request))
