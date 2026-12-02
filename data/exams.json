@@ -3,6 +3,345 @@
   "updatedAt": "2026-12-02",
   "exams": [
     {
+      "id": "003",
+      "title": "Examen 003",
+      "date": "2026-12-02",
+      "level": "Alto",
+      "timeMinutes": 45,
+      "blocks": [
+        "Temario general y normativa RTVE",
+        "Conocimientos básicos",
+        "Tratamiento digital de la señal de televisión",
+        "Equipos de medida y control",
+        "Grabación y reproducción de vídeo",
+        "Edición de vídeo",
+        "Lenguaje audiovisual y teoría del montaje",
+        "Prevención de riesgos laborales"
+      ],
+      "questions": [
+        {
+          "planIndex": 1,
+          "conceptId": "norm_convenio_jornada",
+          "difficulty": "fácil",
+          "questionType": "excepción",
+          "prompt": "Indique la situación que constituye una excepción al régimen de jornada y descansos previsto en el convenio:",
+          "options": [
+            "Supresión de descansos mínimos semanales por necesidad productiva sin acuerdo ni compensación prevista.",
+            "Realización puntual de trabajo fuera de horario para cubrir una sustitución autorizada por la dirección.",
+            "Ampliación temporal de la jornada por cobertura de una retransmisión extraordinaria con recuperación posterior pactada.",
+            "Jornada partida en un turno rotativo con compensación horaria establecida en el convenio."
+          ],
+          "correctIndex": 0,
+          "explanation": "La opción 4 es excepción porque el convenio no permite eliminar los descansos mínimos sin acuerdo ni compensación; las otras describen situaciones que, salvo incumplimiento, se regulan por el convenio (turnicidad, sustituciones autorizadas y recuperaciones por eventos).",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 2,
+          "conceptId": "edit_evs_exchange",
+          "difficulty": "difícil",
+          "questionType": "comparación",
+          "prompt": "Compare estas afirmaciones sobre el intercambio EVS→sistema de edición durante retransmisión:",
+          "options": [
+            "Transcodificar en EVS antes de transferir asegura preservación obligatoria del códec nativo y de todos los handles originales.",
+            "Consolidar en el sistema de edición crea siempre archivos que preservan handles originales independientemente del códec usado en EVS.",
+            "Exportar una playlist completa desde EVS garantiza que el editor reciba automáticamente handles ampliados para todos los clips sin necesidad de transcodificar.",
+            "Exportar clips desde EVS como archivos por clip (OP-Atom) conserva el códec original y permite handles completos siempre que el clip esté finalizado y no en grabación activa."
+          ],
+          "correctIndex": 3,
+          "explanation": "La 1 es correcta: la exportación por clip (OP‑Atom) mantiene la esencia y los handles si el clip está finalizado; la 2 es falsa porque consolidation puede cambiar códec/handles; la 3 es incorrecta: las playlists referencian clips y los handles dependen de la exportación; la 4 es falsa: transcodificar altera el códec y puede reducir handles.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 3,
+          "conceptId": "prl_derechos_obligaciones",
+          "difficulty": "media",
+          "questionType": "interpretación",
+          "prompt": "Indique la afirmación que mejor interpreta las obligaciones del trabajador en materia de prevención:",
+          "options": [
+            "Podrá negarse a cumplir medidas preventivas comunicadas por la empresa cuando entienda que no son eficaces.",
+            "Buscar de forma autónoma la formación que considere necesaria sin depender de la empresa.",
+            "Seguir la formación recibida, utilizar correctamente los equipos de protección y cooperar con las medidas preventivas adoptadas por la empresa.",
+            "La obligación se limita a informar al superior inmediato; no está obligado a usar los medios facilitados."
+          ],
+          "correctIndex": 2,
+          "explanation": "La 1 interpreta adecuadamente obligaciones: recibir/seguir formación, usar medios y cooperar; las otras minimizan o falsean obligaciones reales (autoformación exclusiva, posibilidad de negarse o no usar medios).",
+          "category": "Prevención de riesgos laborales"
+        },
+        {
+          "planIndex": 4,
+          "conceptId": "record_evs_playlist",
+          "difficulty": "difícil",
+          "questionType": "excepción",
+          "prompt": "Indique la situación que constituye una excepción al uso operativo de playlists en EVS/IPDirector:",
+          "options": [
+            "Una playlist puede reordenarse y se pueden insertar transiciones antes de su publicación en playout.",
+            "Es posible recuperar automáticamente en la playlist clips físicamente sobrescritos en un grabador circular sin intervención manual.",
+            "Una vez publicada una playlist en el playout, cualquier cambio de orden requiere republicación para aplicarse en emisión.",
+            "Las playlists permiten ensamblar highlights con maniobras de handles y cortes para continuidad visual."
+          ],
+          "correctIndex": 1,
+          "explanation": "La 4 es excepción: si un clip ha sido sobrescrito en grabación circular no se recupera automáticamente en la playlist; las otras son operaciones habituales (reordenar, usar handles, republicar para cambiar emisión).",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 5,
+          "conceptId": "measure_sdi_ancillary",
+          "difficulty": "media",
+          "questionType": "directa",
+          "prompt": "En una interfaz SDI, ¿qué elementos se transportan típicamente y dónde se localizan audio embebido y datos auxiliares?",
+          "options": [
+            "SDI encapsula vídeo y metadatos en un contenedor IP; el audio embebido no existe en SDI.",
+            "Vídeo y audio se envían por cables distintos; ANC sólo se usa para control de equipos externos.",
+            "SDI transporta sólo vídeo; el audio embebido se transmite por AES/EBU externo y ANC es sólo para sincronismo.",
+            "Vídeo (muestras de imagen) en el payload, audio embebido como canales PCM en el flujo y datos auxiliares en paquetes ANC (VANC/HANC)."
+          ],
+          "correctIndex": 3,
+          "explanation": "La 1 es correcta: SDI transporta la imagen en su payload, incorpora audio embebido y utiliza paquetes ANC para datos auxiliares (VANC/HANC); las demás opciones describen esquemas incorrectos o inexistentes para SDI serie.",
+          "category": "Equipos de medida y control"
+        },
+        {
+          "planIndex": 6,
+          "conceptId": "digital_mxf_op1a_opatom",
+          "difficulty": "difícil",
+          "questionType": "excepción",
+          "prompt": "Señale la afirmación que constituye una excepción sobre la diferencia estructural entre MXF OP1a y OP-Atom y su idoneidad para entrega o edición:",
+          "options": [
+            "OP1a siempre preserva handles y referencias a nivel de clip de forma que no afecta el conformado offline/online.",
+            "OP1a agrupa múltiples essences en un único archivo, siendo ventajoso para entrega y transmisión como paquete único.",
+            "OP-Atom almacena ficheros separados por clip/essence, lo que facilita relink y edición por clip en NLEs.",
+            "Para entornos de edición multicámara con frecuentes relinks, OP-Atom suele ser más adecuado que OP1a."
+          ],
+          "correctIndex": 0,
+          "explanation": "La 3 es la excepción: OP1a no garantiza preservación clip‑level de handles de manera transparente y puede complicar relinks; las otras 1,2 y 4 reflejan diferencias estructurales y de idoneidad conocidas.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 7,
+          "conceptId": "basic_dbfs",
+          "difficulty": "media",
+          "questionType": "procedimiento",
+          "prompt": "Procedimiento correcto para evitar distorsión al exportar una mezcla que registra picos en 0 dBFS:",
+          "options": [
+            "Incrementar el bitrate del códec para acomodar picos a 0 dBFS sin modificar niveles de señal.",
+            "Normalizar a 0 dBFS y confiar en el sample peak, ya que 0 dBFS no provoca distorsión entre muestras.",
+            "Aplicar un limitador de true peak ajustado (p. ej. -1 dBTP) o reducir la ganancia de la mezcla antes de exportar.",
+            "Convertir a 16 bits y utilizar dithering para eliminar picos que superen 0 dBFS."
+          ],
+          "correctIndex": 2,
+          "explanation": "La 1 es el procedimiento apropiado: un limitador de true peak o reducción de ganancia evita clipping inter‑muestra; normalizar a 0 dBFS no controla picos entre muestras y las otras opciones no corrigen el problema realmente.",
+          "category": "Conocimientos básicos"
+        },
+        {
+          "planIndex": 8,
+          "conceptId": "norm_ley8_financiacion",
+          "difficulty": "fácil",
+          "questionType": "comparación",
+          "prompt": "Compare estas afirmaciones sobre el sistema de financiación de RTVE según la Ley 8/2009:",
+          "options": [
+            "La ley establece fuentes públicas y privadas, principios de suficiencia y estabilidad, y limita la publicidad según el marco legal aplicable.",
+            "Prohíbe totalmente cualquier financiación pública y obliga a RTVE a financiarse exclusivamente con ingresos comerciales.",
+            "Autoriza publicidad ilimitada para cubrir costes sin restricciones específicas.",
+            "Obliga a financiarse únicamente mediante suscripciones de usuarios."
+          ],
+          "correctIndex": 0,
+          "explanation": "La 1 recoge los principios generales: combinación de fuentes, principios de suficiencia y restricciones publicitarias; las demás opciones contradicen el marco legal real o lo simplifican erróneamente.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 9,
+          "conceptId": "language_news",
+          "difficulty": "difícil",
+          "questionType": "diagnóstico",
+          "prompt": "Ante una noticia de 30 s con prioridad informativa, locución obligatoria y solo dos planos disponibles, ¿qué decisión de edición es la más adecuada?",
+          "options": [
+            "Priorizar la información esencial en la locución, usar uno de los planos como total de contexto y cortar a un detalle final para cierre, ajustando locución a los 30 s.",
+            "Aplicar ritmo acelerado con múltiples cortinillas y efectos para rellenar tiempos y mantener dinamismo.",
+            "Alargar los planos mediante cámara lenta para cubrir la duración sin modificar la locución.",
+            "Eliminar la locución y dejar únicamente imagen de archivo para que el espectador deduzca la información."
+          ],
+          "correctIndex": 0,
+          "explanation": "La 1 es la decisión profesional: adaptar la locución y emplear los planos disponibles para priorizar el mensaje y respetar el tiempo; las otras opciones distorsionan la prioridad informativa o introducen soluciones técnicas inadecuadas.",
+          "category": "Lenguaje audiovisual y teoría del montaje"
+        },
+        {
+          "planIndex": 10,
+          "conceptId": "edit_color_primaries",
+          "difficulty": "fácil",
+          "questionType": "directa",
+          "prompt": "Seleccione la afirmación que diferencia corrección primaria de secundaria:",
+          "options": [
+            "Primaria: aplica a una sola capa; secundaria: uso exclusivo de LUTs predefinidas.",
+            "Primaria: ajustes globales de balance, exposición y contraste; secundaria: ajustes selectivos mediante máscaras o keys.",
+            "Primaria: corrección de tonos de piel exclusivamente; secundaria: corrección global del resto.",
+            "Primaria: se usa solo en HDR; secundaria: solo en SDR."
+          ],
+          "correctIndex": 1,
+          "explanation": "La 1 describe correctamente la distinción: la primaria actúa globalmente; la secundaria actúa de forma selectiva con máscaras/keys. Las otras opciones son incorrectas o imprecisas.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 11,
+          "conceptId": "measure_true_peak",
+          "difficulty": "media",
+          "questionType": "interpretación",
+          "prompt": "Qué interpretación refleja mejor la diferencia operativa entre True Peak y sample peak para control de entregas:",
+          "options": [
+            "Sample peak es siempre mayor que True Peak y por tanto más conservador para entregas.",
+            "Sample peak mide los valores almacenados en las muestras; True Peak estima picos entre muestras tras la reconstrucción, siendo más relevante para evitar clipping en DAC y emisiones.",
+            "True Peak sólo aplica a audio comprimido con pérdidas; sample peak sólo a PCM sin compresión.",
+            "Ambos miden lo mismo; la diferencia es solo la unidad empleada."
+          ],
+          "correctIndex": 1,
+          "explanation": "La 1 es la interpretación correcta: True Peak estima picos inter‑muestra tras reconstrucción, por eso es crítico en entregas; las demás afirmaciones son incorrectas técnicamente.",
+          "category": "Equipos de medida y control"
+        },
+        {
+          "planIndex": 12,
+          "conceptId": "digital_codec_avc_hevc",
+          "difficulty": "media",
+          "questionType": "compatibilidad",
+          "prompt": "Indique la afirmación que mejor describe la compatibilidad operativa entre AVC (H.264) y HEVC (H.265):",
+          "options": [
+            "HEVC y AVC son equivalentes en complejidad de licencia y soporte en dispositivos antiguos.",
+            "AVC es siempre más eficiente que HEVC a igual complejidad de decodificación.",
+            "HEVC ofrece mayor eficiencia por bitrate pero requiere hardware/software más moderno y puede limitar compatibilidad en reproductores heredados.",
+            "AVC no es adecuado para HD y sólo HEVC debe usarse en transmisión actual."
+          ],
+          "correctIndex": 2,
+          "explanation": "La 1 describe la diferencia real: HEVC es más eficiente pero menos compatible en equipos antiguos; las otras opciones son falsas o exageradas.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 13,
+          "conceptId": "prl_in_itinere",
+          "difficulty": "media",
+          "questionType": "aplicación",
+          "prompt": "Se produce un accidente en el trayecto habitual casa→trabajo, en jornada usual, sin desviaciones. ¿Se considera accidente in itinere?",
+          "options": [
+            "Sólo si el desplazamiento contó con autorización expresa previa del empleador.",
+            "No; si ocurrió fuera del horario de trabajo no puede ser in itinere.",
+            "No; los desplazamientos nunca se consideran in itinere por definición.",
+            "Sí; porque fue en el trayecto habitual, directo y en tiempo razonable entre domicilio y centro de trabajo."
+          ],
+          "correctIndex": 3,
+          "explanation": "La 1 aplica los elementos característicos del accidente in itinere: desplazamiento habitual, directo y en tiempo razonable; las otras opciones niegan o condicionan indebidamente la calificación.",
+          "category": "Prevención de riesgos laborales"
+        },
+        {
+          "planIndex": 14,
+          "conceptId": "record_backup_321",
+          "difficulty": "media",
+          "questionType": "directa",
+          "prompt": "Seleccione la afirmación que describe correctamente la política 3-2-1 de copias de seguridad:",
+          "options": [
+            "RAID local sustituye la copia remota y cumple por sí mismo la política 3-2-1.",
+            "Tener al menos 3 copias de los datos, en 2 tipos de soportes diferentes y 1 copia almacenada fuera del sitio principal.",
+            "Es suficiente mantener las tres copias en la misma ubicación si los soportes son distintos.",
+            "La política obliga a usar exclusivamente cintas LTO como soporte remoto."
+          ],
+          "correctIndex": 1,
+          "explanation": "La 1 es la definición operativa de 3‑2‑1: tres copias, dos tipos de soporte y al menos una copia offsite; las demás opciones confunden o limitan erróneamente la política.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 15,
+          "conceptId": "norm_ley13_menores",
+          "difficulty": "fácil",
+          "questionType": "interpretación",
+          "prompt": "Indique la afirmación que interpreta correctamente una obligación de la Ley 13/2022 respecto a menores:",
+          "options": [
+            "Autoriza acceso sin límites a contenidos fuera del horario nocturno.",
+            "Exime a los prestadores audiovisuales de clasificación si el contenido es de carácter informativo.",
+            "Obliga a adoptar medidas técnicas y organizativas para proteger a menores, incluida clasificación y control de acceso a contenidos.",
+            "Solo exige advertencias textuales sin implementar controles técnicos."
+          ],
+          "correctIndex": 2,
+          "explanation": "La 1 refleja la obligación de protección de menores mediante medidas técnicas y organizativas y clasificación; las otras opciones contradicen los requisitos de protección y control.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 16,
+          "conceptId": "edit_trim_modes",
+          "difficulty": "media",
+          "questionType": "diagnóstico",
+          "prompt": "En un montaje multicámara, ¿qué modo de trim permite variar el punto de corte entre dos clips sin alterar la duración total de la secuencia ni desincronizar el contenido adjunto?",
+          "options": [
+            "Ripple",
+            "Slide",
+            "Slip",
+            "Roll"
+          ],
+          "correctIndex": 3,
+          "explanation": "El modo Roll (2) mueve el punto de corte entre dos clips ajustando ambos extremos y manteniendo la duración total; Ripple cambia la duración de la secuencia, Slip desplaza el contenido dentro de un clip sin mover el corte entre clips y Slide desplaza un clip afectando cortes adyacentes.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 17,
+          "conceptId": "basic_cpu_gpu_ram",
+          "difficulty": "media",
+          "questionType": "compatibilidad",
+          "prompt": "Indique la afirmación que mejor caracteriza funciones y cuellos de botella entre CPU, GPU y RAM en postproducción:",
+          "options": [
+            "Renderización y efectos paralelos se benefician de GPU y VRAM; exportación por códec intensivo en serialidad depende de CPU (núcleos/IPC); RAM insuficiente provoca swapping y ralentiza todo el sistema.",
+            "La GPU es irrelevante en edición moderna; todo depende exclusivamente de la CPU.",
+            "Aumentar sólo la VRAM siempre resuelve problemas de reproducción de timelines complejos sin tocar CPU ni RAM.",
+            "La RAM sólo afecta al número de aplicaciones abiertas y no influye en reproducción ni render."
+          ],
+          "correctIndex": 0,
+          "explanation": "La 1 expone correctamente funciones y cuellos de botella: GPU para tareas paralelas, CPU para procesos seriales y RAM para evitar intercambio de disco; las demás simplifican o niegan roles críticos.",
+          "category": "Conocimientos básicos"
+        },
+        {
+          "planIndex": 18,
+          "conceptId": "digital_intra_longgop",
+          "difficulty": "difícil",
+          "questionType": "aplicación",
+          "prompt": "Para un proyecto multicámara con numerosos cortes y necesidad frecuente de acceso aleatorio y relink, ¿qué estrategia de compresión es más adecuada:",
+          "options": [
+            "Uso de Long‑GOP con GOP largo para máxima eficiencia y menor carga de almacenamiento.",
+            "Uso de compresión intraframe (Intra) por clip para facilitar edición y relink frame‑accurate.",
+            "Mezclar clips intraframe y Long‑GOP aleatoriamente sin criterio para balancear rendimiento y tamaño.",
+            "Reducir resolución y mantener Long‑GOP para compensar la necesidad de acceso aleatorio."
+          ],
+          "correctIndex": 1,
+          "explanation": "La 1 es la opción adecuada porque la compresión intraframe facilita acceso aleatorio y relink en edición; Long‑GOP es más eficiente en bitrate pero complica la decodificación y el frame‑accurate editing.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 19,
+          "conceptId": "record_ingest_capture_import",
+          "difficulty": "fácil",
+          "questionType": "compatibilidad",
+          "prompt": "Seleccione la afirmación que distingue correctamente ingest de importación, captura y enlace:",
+          "options": [
+            "Link crea una copia física del medio en el sistema de edición; importación solo genera referencias.",
+            "Importación implica siempre captura en tiempo real de la señal y nunca copia de ficheros.",
+            "Ingest abarca el proceso global de registro y registro de metadatos desde la fuente al sistema (puede incluir captura en tiempo real, importación de archivos y enlace sin copia).",
+            "Captura es término exclusivo de cámaras de cinta y no se usa con archivos digitales."
+          ],
+          "correctIndex": 2,
+          "explanation": "La 1 distingue correctamente los términos: ingest es proceso global que puede incluir captura, import y link; las otras opciones confunden o limitan incorrectamente los conceptos.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 20,
+          "conceptId": "language_transition_motivation",
+          "difficulty": "media",
+          "questionType": "procedimiento",
+          "prompt": "Indique la transición más motivada para sugerir simultaneidad temporal y continuidad de acción entre dos planos de distinta localización:",
+          "options": [
+            "Barrido (wipe)",
+            "Fundido a negro",
+            "Encadenado/dissolve",
+            "Corte directo"
+          ],
+          "correctIndex": 3,
+          "explanation": "El corte (1) mantiene inmediatez y sugiere simultaneidad y continuidad de acción; el encadenado indica solapamiento o paso temporal, el fundido a negro sugiere cierre/pausa y el wipe es una convención gráfica menos motivada narrativamente para simultaneidad.",
+          "category": "Lenguaje audiovisual y teoría del montaje"
+        }
+      ]
+    },
+    {
       "id": "002",
       "title": "Examen 002",
       "date": "2026-12-02",
