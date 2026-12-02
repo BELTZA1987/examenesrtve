@@ -1,7 +1,346 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-02",
   "exams": [
+    {
+      "id": "125",
+      "title": "Examen 125",
+      "date": "2026-12-02",
+      "level": "Muy alto",
+      "timeMinutes": 30,
+      "blocks": [
+        "Temario general y normativa RTVE",
+        "Conocimientos básicos",
+        "Tratamiento digital de la señal de televisión",
+        "Equipos de medida y control",
+        "Grabación y reproducción de vídeo",
+        "Edición de vídeo",
+        "Lenguaje audiovisual y teoría del montaje",
+        "Prevención de riesgos laborales"
+      ],
+      "questions": [
+        {
+          "planIndex": 1,
+          "conceptId": "norm_constitucion_igualdad",
+          "difficulty": "media",
+          "questionType": "compatibilidad",
+          "prompt": "Indique la afirmación compatible con el principio constitucional de igualdad y prohibición de discriminación respecto al tratamiento informativo de personas:",
+          "options": [
+            "Está permitido aplicar medidas positivas (por ejemplo, mayor visibilidad) para corregir situaciones de desigualdad histórica en determinados colectivos cuando sean proporcionadas y justificadas.",
+            "Un medio debe garantizar idéntica presencia mediática para todas las personas independientemente de la relevancia informativa para evitar discriminación.",
+            "Queda prohibido difundir cualquier tratamiento diferencial aunque responda a criterios profesionales objetivos, como la especialización temática.",
+            "La redacción puede excluir sistemáticamente a determinados grupos si ello mejora la audiencia, sin necesidad de justificación."
+          ],
+          "correctIndex": 0,
+          "explanation": "La opción correcta reconoce las medidas de acción positiva compatibles con el principio de igualdad; permite un trato diferenciado justificado y proporcionado. El distractor más cercano (la 1) confunde igualdad formal con igualdad material: exigir idéntica presencia ignore la exigencia de proporcionalidad y relevancia informativa y no responde a la corrección de desigualdades.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 2,
+          "conceptId": "digital_xavc",
+          "difficulty": "media",
+          "questionType": "procedimiento",
+          "prompt": "Para un flujo de postproducción que requiere cortes frame‑a‑frame y correcciones de color con máxima robustez en edición, ¿qué variante de XAVC es la más adecuada?",
+          "options": [
+            "XAVC Long‑GOP 4:2:0 8‑bit por su alta eficiencia de almacenamiento.",
+            "XAVC Long‑GOP 4:2:2 10‑bit porque Long‑GOP siempre mejora la latencia en edición.",
+            "XAVC Intra 4:2:2 10‑bit por su compresión intra‑frame y mayor facilidad de acceso aleatorio y calidad de color.",
+            "XAVC Intra 4:2:0 8‑bit ya que reduce peso y mantiene calidad de color profesional."
+          ],
+          "correctIndex": 2,
+          "explanation": "XAVC Intra 4:2:2 10‑bit usa compresión intra‑frame y mayor muestreo cromático, facilitando acceso frame‑accurate y correcciones de color. El distractor más cercano (Long‑GOP 4:2:0) ofrece mejor eficiencia pero penaliza acceso aleatorio y robustez en edición por dependencias entre frames.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 3,
+          "conceptId": "edit_edl_aaf",
+          "difficulty": "fácil",
+          "questionType": "compatibilidad",
+          "prompt": "Indique la afirmación que mejor resume la diferencia operativa entre un EDL y un AAF para intercambio de proyecto:",
+          "options": [
+            "Un AAF puede transferir referencias a media, múltiples pistas y ciertos metadatos y efectos; un EDL se limita a decisiones básicas de corte y timecodes.",
+            "Un EDL transporta múltiples pistas, efectos complejos y metadatos descriptivos para reconstruir el proyecto exactamente.",
+            "Un EDL y un AAF son equivalentes: ambos incluyen automáticamente todos los assets, efectos y keyframes del proyecto.",
+            "Un AAF solo contiene audio y un EDL solo contiene vídeo; ninguno importa metadatos."
+          ],
+          "correctIndex": 0,
+          "explanation": "La opción correcta señala que AAF permite transferir más pistas, referencias y metadatos mientras que EDL ofrece solo instrucciones básicas de montaje. El distractor más próximo (la 0) es incorrecto porque asigna erróneamente a EDL capacidades que no posee.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 4,
+          "conceptId": "prl_en_mision",
+          "difficulty": "media",
+          "questionType": "directa",
+          "prompt": "Medida prioritaria que debe adoptar la empresa para prevenir riesgos durante una misión profesional fuera del centro de trabajo:",
+          "options": [
+            "Permitir que el trabajador gestione por su cuenta las condiciones de desplazamiento sin evaluación previa.",
+            "Limitarse a contratar un seguro de viaje sin informar al trabajador sobre riesgos y procedimientos.",
+            "Exigir al trabajador que desconozca las condiciones locales para agilizar la tarea.",
+            "Realizar una evaluación de riesgos específica de la misión, informar y facilitar medidas de protección y medios adecuados."
+          ],
+          "correctIndex": 3,
+          "explanation": "La evaluación de riesgos específica, junto con información y medidas preventivas, es la acción prioritaria. El distractor más próximo (contratar solo un seguro) es insuficiente, pues no sustituye a la identificación y prevención de riesgos.",
+          "category": "Prevención de riesgos laborales"
+        },
+        {
+          "planIndex": 5,
+          "conceptId": "digital_mov_mp4_mxf",
+          "difficulty": "media",
+          "questionType": "directa",
+          "prompt": "Seleccione la afirmación correcta sobre MOV, MP4 y MXF:",
+          "options": [
+            "MOV y MP4 son códecs; MXF es un códec distinto más moderno.",
+            "MXF comprime el vídeo en frames intrínsecos mientras MOV y MP4 no permiten compresión.",
+            "MOV y MP4 son contenedores orientados a consumo general; MXF es un contenedor profesional diseñado para esencia y metadatos en entornos de emisión.",
+            "MP4 es exclusivo de audio y MOV exclusivo de vídeo."
+          ],
+          "correctIndex": 2,
+          "explanation": "La opción correcta distingue contenedores: MOV/MP4 alojan diversos códecs en entornos generales; MXF es un contenedor profesional con estructura para esencia y metadatos. El distractor más cercano equivoca contenedor con códec.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 6,
+          "conceptId": "basic_filesystem_archivos",
+          "difficulty": "difícil",
+          "questionType": "diagnóstico",
+          "prompt": "Al intentar copiar un fichero único de 10 GB a un disco externo formateado en FAT32 la operación falla con mensaje de archivo demasiado grande. Diagnóstico:",
+          "options": [
+            "FAT32 impone un tamaño máximo de fichero (4 GB‑1 byte), por lo que no admite archivos de 10 GB.",
+            "El disco está corrupto y necesita reparación.",
+            "El sistema operativo bloquea copias mayores de 8 GB por limitación de usuario.",
+            "El disco está en modo solo lectura por políticas de seguridad."
+          ],
+          "correctIndex": 0,
+          "explanation": "FAT32 limita el tamaño máximo de fichero a 4 GB‑1 byte; por eso un archivo de 10 GB no se copia. El distractor más próximo (disco corrupto) es plausible pero no explica el mensaje específico de 'archivo demasiado grande'.",
+          "category": "Conocimientos básicos"
+        },
+        {
+          "planIndex": 7,
+          "conceptId": "edit_matchframe",
+          "difficulty": "media",
+          "questionType": "diagnóstico",
+          "prompt": "Al ejecutar Match Frame sobre un plano en la secuencia el NLE no localiza la fuente original; el clip en la secuencia es un subclip creado sin conservar metadatos de origen. Causa más probable:",
+          "options": [
+            "Match Frame falla habitualmente cuando la GPU está saturada.",
+            "El comando Match Frame solo puede ejecutarse en sistemas con almacenamiento compartido tipo SAN.",
+            "Match Frame solo funciona con material ProRes y no con otros códecs.",
+            "Match Frame requiere que el clip de la secuencia conserve referencia de timecode/reel; si el subclip se creó sin esa metadata no puede localizar la fuente exacta."
+          ],
+          "correctIndex": 3,
+          "explanation": "Match Frame necesita referencias de origen (timecode/reel) para localizar el fichero fuente; un subclip sin esos metadatos impide su funcionamiento. El distractor más cercano (solo ProRes) es incorrecto: el requisito es metadata, no códec.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 8,
+          "conceptId": "norm_ley13_menores",
+          "difficulty": "fácil",
+          "questionType": "interpretación",
+          "prompt": "Según la Ley 13/2022, obligación operativa que deben cumplir los prestadores en relación con la protección de menores:",
+          "options": [
+            "Sustituir la clasificación por edades por avisos genéricos sin medidas técnicas de control.",
+            "Eliminar todos los contenidos que puedan resultar sensibles para cualquier menor, independientemente del contexto.",
+            "Clasificar contenidos por edades y aplicar medidas de protección y control de acceso cuando proceda.",
+            "Permitir acceso libre y sin restricciones para favorecer la libertad de expresión."
+          ],
+          "correctIndex": 2,
+          "explanation": "La ley exige clasificación por edades y medidas de protección (p. ej. controles de acceso) cuando procede. El distractor más cercano (avisos genéricos sin medidas técnicas) no satisface la obligación de protección efectiva.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 9,
+          "conceptId": "record_ingest_capture_import",
+          "difficulty": "media",
+          "questionType": "excepción",
+          "prompt": "Indique la operación que crea únicamente una referencia al archivo original en el proyecto sin duplicar su contenido en el almacenamiento gestionado:",
+          "options": [
+            "Capture",
+            "Link (enlace)",
+            "Import",
+            "Ingest (ingesta verificada)"
+          ],
+          "correctIndex": 1,
+          "explanation": "'Link' crea una referencia al archivo original sin copiarlo. 'Import' o 'ingesta' suelen implicar copia o consolidación al almacenamiento del proyecto; 'capture' registra directamente desde fuente.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 10,
+          "conceptId": "measure_genlock_timing",
+          "difficulty": "fácil",
+          "questionType": "procedimiento",
+          "prompt": "Con fuentes de vídeo no sincronizadas, ¿qué efecto operativo corrige un frame‑sync y a qué coste?",
+          "options": [
+            "Corrige diferencias de tiempo entre fuentes reencuadrando y recolocando campos o frames para alinear la temporización con la referencia; introduce latencia de procesamiento.",
+            "Elimina ruido digital en la señal sin afectar la temporización.",
+            "Acelera las señales lentas para que coincidan con la velocidad del playout.",
+            "Duplica los frames faltantes rellenando con interpolación temporal sin añadir latencia."
+          ],
+          "correctIndex": 0,
+          "explanation": "El frame‑sync realinea la temporización de una fuente con la referencia mediante buffering y re‑clocking, corrigiendo desincronizaciones a costa de latencia. El distractor más cercano (interpolación sin latencia) no describe la latencia inherente al buffering.",
+          "category": "Equipos de medida y control"
+        },
+        {
+          "planIndex": 11,
+          "conceptId": "record_migracion_archivo",
+          "difficulty": "media",
+          "questionType": "comparación",
+          "prompt": "Cuál de estas políticas es la más adecuada frente a obsolescencia para preservar archivos audiovisuales:",
+          "options": [
+            "Mantener los soportes originales sin migración y confiar en que el hardware futuro leerá los formatos antiguos.",
+            "Almacenar todo en un único RAID y considerar eso como archivo definitivo.",
+            "Realizar migraciones periódicas a soportes y formatos actuales, verificar integridad mediante checksums y mantener copias sobre diferentes tecnologías.",
+            "Conservar únicamente proxies para ahorrar espacio, eliminando las essencias cuando caduquen los soportes."
+          ],
+          "correctIndex": 2,
+          "explanation": "La práctica correcta es migración periódica, verificación (checksums) y copias en distintas tecnologías. El distractor más cercano (confiar en hardware futuro) no mitiga riesgo de obsolescencia ni asegura integridad.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 12,
+          "conceptId": "digital_frame_rate",
+          "difficulty": "fácil",
+          "questionType": "diagnóstico",
+          "prompt": "Si se inserta material rodado a 24 fps en una secuencia de 25 fps sin conversión de cadencia, efecto más probable:",
+          "options": [
+            "El material se reproduce ralentizado aproximadamente un 4,167% respecto al original.",
+            "El material se reproduce acelerado aproximadamente un 4,167% respecto al original.",
+            "El material conserva la duración original y solo aparecen saltos de frames.",
+            "Se produce un desfase de audio continuo que obliga a reclockear el timecode."
+          ],
+          "correctIndex": 1,
+          "explanation": "Al colocarse 24 fps en timeline a 25 fps sin conversión, el material se acelera ~4,167% (24→25), cambiando duración y pitch si no se corrige. El distractor más cercano (ralentizado) invierte la dirección del cambio.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 13,
+          "conceptId": "basic_audio_muestreo",
+          "difficulty": "fácil",
+          "questionType": "aplicación",
+          "prompt": "Para registrar la banda audible hasta 20 kHz sin riesgo de aliasing, cuál es una frecuencia de muestreo mínima práctica:",
+          "options": [
+            "44,1 kHz",
+            "40 kHz exactos",
+            "20 kHz",
+            "16 kHz"
+          ],
+          "correctIndex": 0,
+          "explanation": "El teorema de Nyquist exige >2×20 kHz (>40 kHz) para evitar aliasing; 44,1 kHz es la frecuencia práctica mínima habitual. 40 kHz justo es límite teórico y 20/16 kHz son insuficientes.",
+          "category": "Conocimientos básicos"
+        },
+        {
+          "planIndex": 14,
+          "conceptId": "record_evs_loop",
+          "difficulty": "media",
+          "questionType": "aplicación",
+          "prompt": "En un servidor EVS con grabación en bucle, la operación correcta para conservar un momento clave antes de que se sobrescriba es:",
+          "options": [
+            "Reiniciar el servidor para asegurar que el buffer se fije.",
+            "Configurar el clip como 'save' o 'extract' para crear un fichero permanente desde el buffer en bucle.",
+            "Esperar a que el sistema archive automáticamente sin intervención.",
+            "Copiar manualmente el fichero temporal del buffer que está en uso por otra tarea."
+          ],
+          "correctIndex": 1,
+          "explanation": "La operación estándar es 'save'/'extract' desde el buffer en bucle para crear un clip persistente. El distractor más cercano (copiar manualmente un fichero temporal) es operativo inválido y puede no preservar metadatos ni integridad.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 15,
+          "conceptId": "norm_ley8_financiacion",
+          "difficulty": "media",
+          "questionType": "procedimiento",
+          "prompt": "Según la lógica general de la Ley 8/2009, cuál de estas fuentes se ajusta mejor al sistema de financiación de RTVE:",
+          "options": [
+            "Ingresos publicitarios sin límite como principal fuente.",
+            "Cobro obligatorio de una tasa directa a cada espectador.",
+            "Asignación presupuestaria del Estado complementada por recursos propios y con restricciones sobre actividades comerciales.",
+            "Financiación exclusiva por suscripción privada del público."
+          ],
+          "correctIndex": 2,
+          "explanation": "La Ley 8/2009 articula financiación pública con recursos propios sujetos a límites y principios; no promueve ingresos publicitarios ilimitados ni modelos exclusivos de suscripción o tasa directa por espectador. El distractor más cercano (publicidad sin límite) contradice las restricciones previstas.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 16,
+          "conceptId": "language_target",
+          "difficulty": "media",
+          "questionType": "directa",
+          "prompt": "Para un programa dirigido a público juvenil, cuál de estas adaptaciones del estilo de edición es coherente con el target:",
+          "options": [
+            "Reducción de contenido visual y aumento de voz en off extensa.",
+            "Largos planos secuencia y ritmo contemplativo para favorecer reflexión lenta.",
+            "Uso exclusivo de planos estáticos y ausencia de recursos gráficos.",
+            "Ritmo más rápido, cortes más frecuentes y empleo de recursos gráficos dinámicos."
+          ],
+          "correctIndex": 3,
+          "explanation": "Target juvenil suele requerir ritmo más ágil, cortes más frecuentes y gráficos dinámicos. El distractor más cercano (plano secuencia contemplativo) responde a un estilo contrario a las expectativas de ese público.",
+          "category": "Lenguaje audiovisual y teoría del montaje"
+        },
+        {
+          "planIndex": 17,
+          "conceptId": "edit_multicam_waveform",
+          "difficulty": "difícil",
+          "questionType": "interpretación",
+          "prompt": "Condición que reduce de forma más directa la fiabilidad de sincronización multicámara por comparación de forma de onda de audio:",
+          "options": [
+            "Microfonía cercana a la fuente con relación señal/ruido alta.",
+            "Pistas con contenido monótono y sin transitorios (voz continua sin picos) y baja relación señal/ruido.",
+            "Grabaciones con golpes, aplausos o transitorios claramente definidos.",
+            "Uso de un timecode común sincronizado entre cámaras."
+          ],
+          "correctIndex": 1,
+          "explanation": "La falta de transitorios y una baja relación señal/ruido dificultan la coincidencia de formas de onda; los algoritmos dependen de picos y patrones reconocibles. El distractor más cercano (microfonía cercana con alta SNR) es todo lo contrario: aumenta la fiabilidad.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 18,
+          "conceptId": "prl_incendio",
+          "difficulty": "difícil",
+          "questionType": "interpretación",
+          "prompt": "Conato de incendio en un equipo eléctrico con tensión presente: actuación operativa prioritaria:",
+          "options": [
+            "Aplicar agua con cubos para apagar el fuego cuanto antes.",
+            "Si es posible y seguro, interrumpir la alimentación eléctrica y usar un extintor apropiado (CO2 o polvo) manteniendo la distancia.",
+            "Abrir inmediatamente puertas y ventanas para ventilar y expulsar humo.",
+            "Intentar desmontar el equipo en caliente para localizar el origen del chispazo."
+          ],
+          "correctIndex": 1,
+          "explanation": "Ante incendio en equipo eléctrico, la prioridad es cortar la alimentación si es seguro y luego emplear extintor adecuado (CO2/polvo) para evitar riesgos eléctricos. El distractor más cercano (abrir ventanas) puede agravar la ventilación de humo y no sustituye la intervención segura y específica.",
+          "category": "Prevención de riesgos laborales"
+        },
+        {
+          "planIndex": 19,
+          "conceptId": "measure_correlacion_fase",
+          "difficulty": "difícil",
+          "questionType": "comparación",
+          "prompt": "En un medidor de correlación de fase, ¿qué lectura indica mayor compatibilidad al sumarse a mono y estabilidad de la relación estéreo?",
+          "options": [
+            "Valor cercano a +0,2: indica perfecta mono‑compatibilidad y ausencia de fase.",
+            "Valor cercano a 0: máxima correlación y total compatibilidad mono.",
+            "Valor cercano a -1: indica que las señales son idénticas y suman sin problemas.",
+            "Valor cercano a +1: alta correlación, segura al sumarse a mono pero menor sensación de anchura estéreo."
+          ],
+          "correctIndex": 3,
+          "explanation": "Un valor cercano a +1 indica alta correlación entre canales, buena compatibilidad al sumarse a mono y estabilidad; reduce sensación de anchura. El distractor más cercano (valor 0) confunde correlación nula (0) con compatibilidad; 0 indica señales no correlacionadas (más anchura) y puede comportarse peor al sumarse a mono.",
+          "category": "Equipos de medida y control"
+        },
+        {
+          "planIndex": 20,
+          "conceptId": "language_paralelo_alterno",
+          "difficulty": "difícil",
+          "questionType": "comparación",
+          "prompt": "Indique la afirmación que mejor diferencia montaje paralelo y montaje alterno respecto a simultaneidad y asociación temática:",
+          "options": [
+            "El montaje alterno yuxtapone planos sin sugerir simultaneidad ni convergencia temática; el paralelo alterna acciones para marcar simultaneidad.",
+            "El montaje paralelo siempre indica flashback; el alterno siempre indica sueño.",
+            "Ambos términos son sinónimos y se usan indistintamente en montaje profesional.",
+            "El montaje paralelo organiza secuencias para crear asociaciones temáticas sin necesidad de simultaneidad; el alterno intercala acciones distintas para sugerir simultaneidad o convergencia narrativa."
+          ],
+          "correctIndex": 3,
+          "explanation": "La opción correcta distingue que el montaje paralelo prioriza la asociación temática (no necesariamente simultánea) y el alterno intercala acciones para sugerir simultaneidad y posible convergencia. El distractor más cercano (sinonimia) es incorrecto porque los dos recursos operan con motivaciones distintas.",
+          "category": "Lenguaje audiovisual y teoría del montaje"
+        }
+      ]
+    },
     {
       "id": "124",
       "title": "Examen 124",
