@@ -3,6 +3,266 @@
   "updatedAt": "2026-12-02",
   "exams": [
     {
+      "id": "004",
+      "title": "Examen 004",
+      "date": "2026-12-02",
+      "generation": 2,
+      "level": "ALTA / OPOSICIÓN REAL",
+      "timeMinutes": 28,
+      "blocks": [
+        "Señal, Color y Medida",
+        "Avid Media Composer + Interplay",
+        "EVS LSM/XT e IPDirector",
+        "Códecs, MXF y XDCAM",
+        "Adobe After Effects y Photoshop",
+        "Teoría del Montaje y Lenguaje Audiovisual",
+        "Audio Broadcast, Redes IP y Almacenamiento",
+        "Marco normativo CRTVE y audiovisual"
+      ],
+      "questions": [
+        {
+          "category": "Señal, Color y Medida",
+          "prompt": "En BT.2020 (NCL), la señal de luma Y' se define por la combinación correcta de coeficientes aplicada a R'G'B':",
+          "options": [
+            "Y' = 0.2627·R' + 0.6780·G' + 0.0593·B'",
+            "Y' = 0.2126·R' + 0.7152·G' + 0.0722·B'",
+            "Y' = 0.2700·R' + 0.6300·G' + 0.1000·B'",
+            "Y' = 0.2990·R' + 0.5870·G' + 0.1140·B'"
+          ],
+          "correctIndex": 0,
+          "explanation": "Para BT.2020 no-constant luminance (NCL) la luma se define con 0.2627/0.6780/0.0593 sobre R'G'B'. Los valores 0.2126/0.7152/0.0722 son de BT.709 y 0.299/0.587/0.114 de BT.601."
+        },
+        {
+          "category": "Señal, Color y Medida",
+          "prompt": "Respecto a niveles digitales legales y códigos reservados en SDI, señala la opción incorrecta:",
+          "options": [
+            "En SDI, los códigos 0–3 y 1020–1023 están reservados para las palabras de sincronismo TRS.",
+            "En 10 bits, la luma legal ocupa 64–940 y el croma legal 64–960 con 512 como nivel neutro.",
+            "En 8 bits, la luma legal ocupa 16–235 y el croma legal 16–240 con 128 como nivel neutro.",
+            "En 10 bits, el rango extendido de luma en producción puede usar 0–1023 sin restricciones en SDI."
+          ],
+          "correctIndex": 3,
+          "explanation": "En interfaz SDI los rangos legales son 16–235/16–240 (8 bits) y 64–940/64–960 (10 bits) y los códigos 0–3 y 1020–1023 se reservan para TRS. No se deben usar 0–1023 en SDI como luma sin restricciones."
+        },
+        {
+          "category": "Señal, Color y Medida",
+          "prompt": "En un flujo IP de producción con ST 2110 para 1080i/50, identifique la asociación correcta entre esencia y su estándar de transporte/sincronización:",
+          "options": [
+            "Vídeo ST 2110-20, Audio ST 2110-30, Datos auxiliares ST 2110-40, sincronización PTP ST 2059-2.",
+            "Vídeo ST 2110-40, Audio ST 2110-30, Datos auxiliares ST 2110-20, sincronización PTP ST 2110-10.",
+            "Vídeo ST 2110-20, Audio ST 2110-40, Datos auxiliares ST 2110-30, sincronización PTP IEEE 1588v1 sin perfil broadcast.",
+            "Vídeo ST 2110-30, Audio ST 2110-20, Datos auxiliares ST 2110-40, sincronización PTP ST 2022-7."
+          ],
+          "correctIndex": 0,
+          "explanation": "ST 2110-20 transporta vídeo no comprimido, -30 audio PCM (RTP), -40 datos auxiliares; la sincronización se basa en PTP con perfil broadcast ST 2059-2."
+        },
+        {
+          "category": "Señal, Color y Medida",
+          "prompt": "Sobre PQ (ST 2084) y HLG (ARIB STD-B67), señala la opción incorrecta:",
+          "options": [
+            "PQ (ST 2084) es display-referred absoluto y codifica luminancia en nits con un tope teórico de 10 000 nits.",
+            "HLG (ARIB STD-B67) es scene-referred y no requiere metadatos para un mapeo básico compatible.",
+            "HLG codifica luminancia como función absoluta en nits con 10 000 nits de referencia para la cadena completa.",
+            "PQ suele emplearse en HDR10 con metadatos estáticos y en Dolby Vision con metadatos dinámicos."
+          ],
+          "correctIndex": 2,
+          "explanation": "HLG es scene-referred y no fija luminancia absoluta en nits; la función absoluta (hasta 10 000 nits) es propia de PQ (ST 2084)."
+        },
+        {
+          "category": "Avid Media Composer + Interplay",
+          "prompt": "En Avid Media Composer, al activar Command Palette en modo Active Palette:",
+          "options": [
+            "Se abre la ventana de Settings correspondiente a cada comando sin ejecutarlo en Timeline.",
+            "Los botones solo se pueden asignar a la interfaz; no ejecutan funciones hasta cerrar el diálogo.",
+            "Únicamente funciona en modo Trim; en Source/Record los comandos no se activan.",
+            "Los botones de la paleta ejecutan directamente la función al hacer clic, sin reasignar teclas."
+          ],
+          "correctIndex": 3,
+          "explanation": "Active Palette convierte la Command Palette en botones activos que ejecutan los comandos al clic, sin necesidad de reasignarlos. La reasignación se hace en Button to Button Reassignment."
+        },
+        {
+          "category": "Avid Media Composer + Interplay",
+          "prompt": "En Media Composer, el modo de keyframe Shelf se caracteriza por:",
+          "options": [
+            "Interpolar de forma lineal entre claves manteniendo velocidad constante.",
+            "Suavizar automáticamente entrada/salida de claves con ajuste de tensión global (Spline).",
+            "Mantener el valor constante entre claves y saltar al nuevo valor en la propia clave.",
+            "Aplicar una curva continua con tangentes manipulables en cada clave (Bezier)."
+          ],
+          "correctIndex": 2,
+          "explanation": "Shelf mantiene el valor constante entre keyframes y cambia bruscamente en la clave. Linear interpola a velocidad constante; Bezier y Spline son curvas continuas con tangentes/ajustes."
+        },
+        {
+          "category": "Avid Media Composer + Interplay",
+          "prompt": "Al arrastrar un efecto desde Effect Palette sobre un segmento que ya tiene otro efecto, manteniendo Alt (Option) pulsado:",
+          "options": [
+            "El nuevo efecto reemplaza al anterior manteniendo sus keyframes si coinciden las propiedades.",
+            "Solo se abre el Effect Editor del efecto existente; el nuevo no se aplica hasta confirmar.",
+            "Se realiza Auto-nest y el nuevo efecto se añade por encima del existente en la pila del segmento.",
+            "Se anida el nuevo efecto por debajo del existente, desactivando temporalmente el superior."
+          ],
+          "correctIndex": 2,
+          "explanation": "Con Alt/Option se fuerza el Auto-nest: el nuevo efecto se añade a la pila (por encima). Sin Alt, arrastrar sobre el segmento reemplaza el efecto existente."
+        },
+        {
+          "category": "Avid Media Composer + Interplay",
+          "prompt": "En Audio Tool -> Create Tone Media, el clip generado por defecto es:",
+          "options": [
+            "Un clip estéreo con tono de 1 kHz a -12 dBFS cuya duración coincide con la del sequence activo.",
+            "Un master clip con tono de 1 kHz a -20 dBFS y la duración indicada en el cuadro de diálogo.",
+            "Un clip de ruido rosa a -18 LUFS con duración fija de 20 s por pista.",
+            "Un evento de referencia sin media que solo activa el medidor en reproducción."
+          ],
+          "correctIndex": 1,
+          "explanation": "Create Tone Media genera media real con tono de 1 kHz a -20 dBFS y permite definir su duración. No genera ruido rosa ni valores en LUFS."
+        },
+        {
+          "category": "EVS LSM/XT e IPDirector",
+          "prompt": "En el remoto LSM Legacy de un servidor XT3, la jerarquía correcta de navegación/selección es:",
+          "options": [
+            "Banco -> Página -> Cámara -> Clip.",
+            "Clip -> Banco -> Página -> Cámara.",
+            "Página -> Clip -> Banco -> Cámara.",
+            "Página -> Banco -> Clip -> Cámara."
+          ],
+          "correctIndex": 3,
+          "explanation": "La jerarquía operativa en LSM es Página → Banco → Clip → Cámara."
+        },
+        {
+          "category": "EVS LSM/XT e IPDirector",
+          "prompt": "En un sistema EVS en modo PGM+PRV, al activar Split Audio desde el remoto LSM:",
+          "options": [
+            "Se enruta el audio a un bus auxiliar independiente y se desvincula del control Jog/Shuttle.",
+            "Se silencian las pistas de audio del PRV dejando solo el audio embebido del PGM.",
+            "El vídeo procede del tren PGM y el audio del tren PRV hasta desactivar o realizar TAKE que intercambia fuentes.",
+            "El vídeo y el audio salen ambos del PGM pero se habilita una monitorización previa en PRV."
+          ],
+          "correctIndex": 2,
+          "explanation": "Split Audio separa la procedencia: vídeo del tren activo en PGM y audio del otro tren (PRV), facilitando combinaciones antes del TAKE."
+        },
+        {
+          "category": "Códecs, MXF y XDCAM / Cine Digital",
+          "prompt": "En el ecosistema de edición con Avid y entrega XDCAM HD422, ¿cuál de las siguientes afirmaciones es correcta?",
+          "options": [
+            "XDCAM HD422 utiliza OP-Atom en cámara y requiere reempaquetado a OP1b para emisión.",
+            "Avid guarda media nativa en MXF OP-Atom por pista y para la entrega XDCAM se exporta un MXF OP1a con audio y vídeo intercalados.",
+            "OP-Atom permite un único archivo MXF con todas las pistas de audio y vídeo multiplexadas.",
+            "OP1a no admite audio PCM de 24 bits en 8 canales y obliga a compresión AAC."
+          ],
+          "correctIndex": 1,
+          "explanation": "Avid gestiona medios como OP-Atom (pistas separadas). XDCAM HD422 de entrega es OP1a con A/V intercalados y admite PCM 24-bit multicanal."
+        },
+        {
+          "category": "Códecs, MXF y XDCAM / Cine Digital",
+          "prompt": "Sobre los soportes Sony Professional Disc, indique la opción correcta:",
+          "options": [
+            "PFD-100TLA es de 100 GB y regrabable, orientado a uso diario.",
+            "PFD-128QLW es de 128 GB regrabable y permite borrados ilimitados.",
+            "PFD-23A es triple capa de 23 GB tipo WORM.",
+            "PFD-50DLA es de doble capa regrabable con 50 GB."
+          ],
+          "correctIndex": 3,
+          "explanation": "PFD-50DLA es doble capa regrabable (RW) de 50 GB. PFD-23A es 23 GB (una capa, RW), PFD-100TLA suele ser triple capa WORM, y PFD-128QLW es cuádruple capa WORM (no regrabable)."
+        },
+        {
+          "category": "Adobe After Effects y Photoshop",
+          "prompt": "En Adobe After Effects, el atajo predeterminado que aplica Easy Ease a los fotogramas clave seleccionados es:",
+          "options": [
+            "Shift+F9.",
+            "F10.",
+            "F9.",
+            "Ctrl+E (Cmd+E en macOS)."
+          ],
+          "correctIndex": 2,
+          "explanation": "Easy Ease se aplica con F9. Shift+F9 y F10 no son el atajo por defecto para Easy Ease; Ctrl/Cmd+E no aplica easing."
+        },
+        {
+          "category": "Adobe After Effects y Photoshop",
+          "prompt": "¿Qué conjunto agrupa únicamente formatos de imagen/imagen secuencial válidos y excluye formatos de audio?",
+          "options": [
+            "EXR, PNG, TGA, BMP, OGG.",
+            "PNG, BMP, OGG, TGA, DPX.",
+            "DPX, OGG, PNG, EXR, TGA.",
+            "DPX, EXR, TGA, PNG, BMP."
+          ],
+          "correctIndex": 3,
+          "explanation": "DPX, EXR, TGA, PNG y BMP son formatos gráficos; OGG es un contenedor de audio (y a veces video), no un formato de imagen fija/sequence."
+        },
+        {
+          "category": "Teoría del Montaje y Lenguaje Audiovisual",
+          "prompt": "Según Walter Murch, la 'regla de seis' ordenada de mayor a menor peso es:",
+          "options": [
+            "Emoción (51%), Historia (23%), Ritmo (10%), Eye-trace (7%), Plano 2D (5%), Espacio 3D (4%).",
+            "Historia (51%), Emoción (23%), Ritmo (10%), Eye-trace (7%), Plano 2D (5%), Espacio 3D (4%).",
+            "Emoción (51%), Historia (23%), Eye-trace (10%), Ritmo (7%), Plano 2D (5%), Espacio 3D (4%).",
+            "Emoción (51%), Ritmo (23%), Historia (10%), Eye-trace (7%), Espacio 3D (5%), Plano 2D (4%)."
+          ],
+          "correctIndex": 0,
+          "explanation": "El orden propuesto por Murch es 51/23/10/7/5/4: Emoción, Historia, Ritmo, Eye-trace, Plano 2D, Espacio 3D."
+        },
+        {
+          "category": "Audio Broadcast, Redes IP y Almacenamiento",
+          "prompt": "Respecto a EBU R128, señala la opción incorrecta:",
+          "options": [
+            "El nivel objetivo de programa es -23.0 LUFS medido en integración completa (I).",
+            "La medida se basa en picos de muestra (sample peak) sin necesidad de ponderación K (K-weighting).",
+            "El máximo recomendado de pico verdadero para TV general es -1 dBTP.",
+            "El rango de sonoridad LRA es estadístico y suele acotarse editorialmente entre 5 y 20 LU en TV."
+          ],
+          "correctIndex": 1,
+          "explanation": "R128 usa ponderación K (K-weighting) para LUFS y mide pico verdadero (True Peak), no se basa en sample peak sin filtro."
+        },
+        {
+          "category": "Marco normativo CRTVE y audiovisual",
+          "prompt": "Según el artículo 50 del III Convenio Colectivo de CRTVE, si una jornada finaliza a las 00:30 y la siguiente está planificada a las 08:00, la actuación correcta es:",
+          "options": [
+            "Mantener el inicio a las 08:00 y compensar con horas o descanso otro día.",
+            "Aplicar un descanso mínimo de 8 horas por tratarse de planificación cerrada.",
+            "Retrasar la hora de entrada para garantizar 12 horas de descanso, manteniendo la hora de salida publicada.",
+            "Retrasar tanto la entrada como la salida el mismo número de horas para conservar la duración."
+          ],
+          "correctIndex": 2,
+          "explanation": "El art. 50 fija un descanso mínimo de 12 horas entre jornadas, retrasando la entrada necesaria y manteniendo la salida planificada."
+        },
+        {
+          "category": "Marco normativo CRTVE y audiovisual",
+          "prompt": "Conforme a la Ley 13/2022, la información sobre la representación de mujeres en los contenidos debe publicarse con periodicidad:",
+          "options": [
+            "Bienal.",
+            "Trienal.",
+            "Anual.",
+            "Semestral."
+          ],
+          "correctIndex": 2,
+          "explanation": "La Ley 13/2022 establece periodicidad anual para los informes sobre representación de mujeres."
+        },
+        {
+          "category": "Marco normativo CRTVE y audiovisual",
+          "prompt": "Sobre los criterios de tratamiento informativo de la violencia contra las mujeres en RTVE, señala la opción incorrecta:",
+          "options": [
+            "Contrastar fuentes y contextualizar datos para no trivializar ni justificar la violencia.",
+            "Incluir especulaciones sobre la vida privada de la víctima cuando ayuden a contextualizar el suceso.",
+            "Proteger la identidad de víctimas y menores y evitar detalles morbosos sin valor informativo.",
+            "Evitar términos como “crimen pasional” y emplear denominaciones correctas como “violencia machista”."
+          ],
+          "correctIndex": 1,
+          "explanation": "La Guía de RTVE proscribe el sensacionalismo y la especulación sobre la vida privada de la víctima; debe evitarse y no “contextualiza” el suceso."
+        },
+        {
+          "category": "EVS LSM/XT e IPDirector",
+          "prompt": "En IPDirector, al habilitar Gang entre dos canales de un XT-VIA:",
+          "options": [
+            "Las operaciones de Jog/Shuttle/Play se aplican de forma sincronizada por timecode a ambos canales manteniendo su desfase inicial.",
+            "Únicamente se sincroniza la carga de clips; la reproducción no queda acoplada.",
+            "Se bloquea la edición de metadatos en ambos canales hasta desactivar Gang.",
+            "Se crea una copia física del clip en el segundo canal para reproducción independiente."
+          ],
+          "correctIndex": 0,
+          "explanation": "Gang sincroniza el transporte (Play/Stop/Jog/Shuttle) entre canales por referencia temporal, manteniendo offsets; no duplica media ni bloquea metadatos."
+        }
+      ]
+    },
+    {
       "id": "003",
       "title": "Examen 003",
       "date": "2026-12-02",
