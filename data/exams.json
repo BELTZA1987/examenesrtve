@@ -3,6 +3,345 @@
   "updatedAt": "2026-12-02",
   "exams": [
     {
+      "id": "127",
+      "title": "Examen 127",
+      "date": "2026-12-02",
+      "level": "Alto",
+      "timeMinutes": 30,
+      "blocks": [
+        "Temario general y normativa RTVE",
+        "Conocimientos básicos",
+        "Tratamiento digital de la señal de televisión",
+        "Equipos de medida y control",
+        "Grabación y reproducción de vídeo",
+        "Edición de vídeo",
+        "Lenguaje audiovisual y teoría del montaje",
+        "Prevención de riesgos laborales"
+      ],
+      "questions": [
+        {
+          "planIndex": 1,
+          "conceptId": "norm_ley13_accesibilidad",
+          "difficulty": "fácil",
+          "questionType": "diagnóstico",
+          "prompt": "Indique la obligación concreta que establece la normativa de accesibilidad audiovisual respecto a la programación de interés general:",
+          "options": [
+            "Publicar en la web del prestador un listado exhaustivo de personas discapacitadas beneficiarias del servicio.",
+            "Facilitar, en la programación de interés general y según los supuestos legales, servicios de accesibilidad técnica como subtitulado, lengua de signos y audiodescripción.",
+            "Sustituir íntegramente la emisión original por una versión accesible exclusiva para usuarios con discapacidad.",
+            "Limitar la accesibilidad a los propósitos de archivo y no a la emisión en directo."
+          ],
+          "correctIndex": 1,
+          "explanation": "La ley obliga a ofrecer medidas técnicas de accesibilidad (subtítulos, lengua de signos, audiodescripción) en programas de interés general; las otras opciones son imposiciones erróneas o incompatibles con el principio de accesibilidad integrada.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 2,
+          "conceptId": "prl_in_itinere",
+          "difficulty": "media",
+          "questionType": "excepción",
+          "prompt": "¿Cuál de las siguientes situaciones, por sí sola, suele excluir que un accidente se considere 'in itinere' (desplazamiento habitual domicilio‑trabajo)?",
+          "options": [
+            "El trabajador inicia el trayecto en su domicilio y lo finaliza en el centro de trabajo habitual.",
+            "El desplazamiento se efectúa por los medios y el itinerario habituales del trabajador.",
+            "El accidente ocurre dentro del horario habitual en que el trabajador realiza el desplazamiento entre domicilio y trabajo.",
+            "Durante el trayecto el trabajador realiza una desviación voluntaria con finalidad personal (p. ej. hacer compras o dejar a un familiar)."
+          ],
+          "correctIndex": 3,
+          "explanation": "La desviación voluntaria por motivos personales rompe la continuidad y el nexo directo del trayecto laboral y, por tanto, suele excluir la calificación de accidente 'in itinere'. Las otras opciones describen elementos que caracterizan un desplazamiento habitual (inicio/final en domicilio/centro, uso de medios/itinerario habituales, coincidencia horaria) y, en general, no excluyen por sí mismas la consideración como in itinere.",
+          "category": "Prevención de riesgos laborales"
+        },
+        {
+          "planIndex": 3,
+          "conceptId": "measure_true_peak",
+          "difficulty": "media",
+          "questionType": "aplicación",
+          "prompt": "Para asegurar que la entrega cumple un límite de True Peak y evitar picos entre muestras, ¿qué medida técnica es la más adecuada?",
+          "options": [
+            "Aplicar un limitador de sample peak sin sobremuestreo.",
+            "Reducir la ganancia digital global sin emplear limitación específica.",
+            "Normalizar por sample peak a un valor inferior sin limitador adicional.",
+            "Usar un limitador de True Peak con sobremuestreo/algoritmo inter‑muestra antes del render final."
+          ],
+          "correctIndex": 3,
+          "explanation": "El True Peak puede superar el sample peak por picos entre muestras; la práctica correcta es usar un limitador de True Peak con sobremuestreo para controlar esos picos; las otras opciones no garantizan control inter‑muestra.",
+          "category": "Equipos de medida y control"
+        },
+        {
+          "planIndex": 4,
+          "conceptId": "language_eje_180",
+          "difficulty": "fácil",
+          "questionType": "compatibilidad",
+          "prompt": "¿Cuál de estas opciones respeta la regla de los 180 grados al cambiar el plano entre dos interlocutores?",
+          "options": [
+            "Alternar libremente ambos lados del eje sin referencia espacial previa.",
+            "Cruzar la cámara al otro lado del eje para obtener una perspectiva opuesta y dramática.",
+            "Situar la cámara en el eje exacto para asegurar continuidad absoluta.",
+            "Colocar la cámara siempre en el mismo lado del eje imaginario que une a los personajes."
+          ],
+          "correctIndex": 3,
+          "explanation": "Respetar la regla de 180 grados implica mantener la cámara en el mismo lado del eje de acción; cruzarlo rompe la continuidad espacial, situarse en el eje genera ambigüedad y alternar sin regla provoca incoherencia espacial.",
+          "category": "Lenguaje audiovisual y teoría del montaje"
+        },
+        {
+          "planIndex": 5,
+          "conceptId": "record_evs_playlist",
+          "difficulty": "media",
+          "questionType": "procedimiento",
+          "prompt": "En IPDirector/EVS, al preparar una playlist con transiciones entre clips antes de su publicación para emisión, ¿qué práctica operativa reduce el riesgo de que una transición falle por falta de 'handles' y, al mismo tiempo, preserve la posibilidad de reconformado posterior en un NLE?",
+          "options": [
+            "Recortar cada clip en la playlist al punto exacto de emisión (eliminar handles) y configurar allí las transiciones de salida/entrada para que la playlist quede final y no requiera reconformado.",
+            "Conservar en los clips los 'handles' originales (pre‑ y post‑roll) y verificar en la vista de media que cada transición sólo necesite esos frames; para cambios complejos, documentar la playlist y reconformar sobre las essences originales en el NLE.",
+            "No incluir transiciones en la playlist y delegar todas las transiciones al mezclador/mezcla en directo en realización, usando la playlist únicamente para cortes secos.",
+            "Renderizar y sustituir en la playlist los clips con las transiciones 'bakeadas' en nuevos archivos MXF; publicar esa playlist final sin conservar referencias a los essences originales."
+          ],
+          "correctIndex": 1,
+          "explanation": "La opción correcta es la primera: conservar los handles (pre/post‑roll) evita que las transiciones por solapamiento no puedan ejecutarse por falta de frames y permite, además, reconformar o ajustar las transiciones posteriormente sobre los essences originales en el NLE. El distractor más próximo (opción 3) es una práctica válida en retransmisión en directo pero falla el requisito de preservar el reconformado: si las transiciones se realizan sólo en el mezclador, no quedan registradas en la playlist ni en los archivos de essence para un reconformado automático posterior. La opción 2 es contraproducente: eliminar handles impide transiciones por solapamiento y reduce la flexibilidad editorial. La opción 4 resuelve el problema 'bakeando' las transiciones pero rompe la trazabilidad y la posibilidad de reconformar sobre las essences originales, por eso no es la práctica preferible cuando se necesita conservar capacidad de edición posterior.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 6,
+          "conceptId": "edit_color_order",
+          "difficulty": "media",
+          "questionType": "interpretación",
+          "prompt": "Seleccione el orden de operaciones en una sesión de corrección de color que favorezca consistencia y control:.",
+          "options": [
+            "Normalización técnica de la señal → balance de blancos → ajuste de contraste/negros → matching entre planos → aplicación del 'look' creativo.",
+            "Aplicar look final → balance de blancos → normalización de niveles → matching entre planos.",
+            "Realizar matching entre planos → aplicar LUT creativa → corregir balance de blancos → normalizar niveles.",
+            "Ajustar contraste y saturación → normalizar niveles → aplicar corrección secundaria → balance de blancos."
+          ],
+          "correctIndex": 0,
+          "explanation": "La secuencia adecuada comienza por la normalización técnica y balance, luego ajustes tonales y matching entre planos, y finalmente aplicar el look creativo; las otras secuencias alteran el orden lógico y dificultan el equalizado entre tomas.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 7,
+          "conceptId": "basic_red_ip",
+          "difficulty": "media",
+          "questionType": "procedimiento",
+          "prompt": "Equipo A con IP 192.168.10.5/24 gateway 192.168.11.1 no puede salir a Internet; equipo B en la misma LAN sí. Primer paso diagnóstico más relevante:",
+          "options": [
+            "Cambiar el cable de red por otro sin verificar parámetros IP.",
+            "Reiniciar el switch de red del rack sin más comprobaciones.",
+            "Comprobar máscara de subred y puerta de enlace configuradas en el equipo A por posible desajuste con la LAN.",
+            "Desactivar el firewall del sistema operativo y volver a probar."
+          ],
+          "correctIndex": 2,
+          "explanation": "Una puerta de enlace en distinta subred indica configuración IP/máscara incorrecta; verificar máscara y gateway es el primer paso. Reiniciar cable o firewall son medidas posteriores si la configuración IP es correcta.",
+          "category": "Conocimientos básicos"
+        },
+        {
+          "planIndex": 8,
+          "conceptId": "norm_constitucion_derechos",
+          "difficulty": "fácil",
+          "questionType": "excepción",
+          "prompt": "Indique la afirmación que constituye una excepción respecto a las garantías constitucionales sobre libertad de expresión e información:",
+          "options": [
+            "La libertad de expresión se reconoce con el límite de los derechos al honor, intimidad y propia imagen.",
+            "La Constitución protege el derecho a recibir una información veraz y plural dentro de los límites legales.",
+            "Las leyes pueden establecer responsabilidades por manifestaciones injuriosas o difamatorias.",
+            "La Constitución autoriza la censura previa por motivos políticos u editoriales."
+          ],
+          "correctIndex": 3,
+          "explanation": "La censura previa por motivos políticos u editoriales no es una garantía constitucional; las demás afirmaciones describen límites y responsabilidades compatibles con la regulación constitucional.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 9,
+          "conceptId": "basic_masa_bucle",
+          "difficulty": "media",
+          "questionType": "diagnóstico",
+          "prompt": "Un zumbido de baja frecuencia (50 Hz) aparece cuando se conecta un mezclador a un monitor mediante cables XLR y desaparece al desconectar la carcasa del monitor. Diagnóstico más probable:",
+          "options": [
+            "Existencia de un bucle de masa entre equipos con diferencias de potencial en las tierras, que genera corriente de hum.",
+            "Saturación de la entrada de micro del mezclador por ganancia excesiva.",
+            "Fallo digital en el conversor AD del monitor.",
+            "Interferencia RF proveniente de emisoras cercanas."
+          ],
+          "correctIndex": 0,
+          "explanation": "El hum a 50 Hz que varía con conexión a tierra y desaparece al aislar la carcasa es característico de un bucle de masa; las otras causas no explican la relación con la puesta a tierra.",
+          "category": "Conocimientos básicos"
+        },
+        {
+          "planIndex": 10,
+          "conceptId": "digital_checksum",
+          "difficulty": "difícil",
+          "questionType": "comparación",
+          "prompt": "Seleccione la afirmación que mejor describe las capacidades y límites de usar checksums antes y después de una copia de ficheros:",
+          "options": [
+            "Un checksum detecta cualquier fallo de formato interno del fichero y corrige automáticamente errores de estructura.",
+            "Un checksum ofrece autenticación legal y prueba de autoría del archivo sin requerir registros adicionales.",
+            "Un checksum comparado antes y después confirma la identidad bit a bit de la copia; no garantiza la validez lógica del contenido ni detecta corrupción idéntica previa en origen y destino.",
+            "Si los checksums coinciden, no es necesario realizar más comprobaciones de estructura ni de metadatos."
+          ],
+          "correctIndex": 2,
+          "explanation": "Un checksum confirma igualdad bit a bit tras la copia, pero no valida la coherencia lógica del contenido ni detecta corrupción que ya existiera idéntica en ambos extremos; las otras opciones atribuyen a los checksums capacidades que no poseen.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 11,
+          "conceptId": "edit_chromakey",
+          "difficulty": "media",
+          "questionType": "procedimiento",
+          "prompt": "Orden de operaciones adecuado para una incrustación por chromakey con problemas de spill y bordes:",
+          "options": [
+            "Aplicar despill → generar matte (key) → refinar bordes → corrección de color del primer plano.",
+            "Aplicar corrección de color al fondo → generar matte → insertar primer plano sin desspill.",
+            "Generar matte (key) → refinar bordes y desenfocar contorno → aplicar despill en primer plano → matching de color final.",
+            "Insertar primero el fondo, luego cortar los bordes del primer plano y finalmente generar la matte."
+          ],
+          "correctIndex": 2,
+          "explanation": "El proceso correcto es extraer la matte, luego refinar los bordes y tratar el spill sobre el primer plano antes del matching final; aplicar despill antes de obtener una matte limpia o corregir color sin despill genera artefactos.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 12,
+          "conceptId": "prl_derechos_obligaciones",
+          "difficulty": "difícil",
+          "questionType": "compatibilidad",
+          "prompt": "Indique la pareja de derechos y obligaciones del trabajador en materia de prevención que resulta compatible y operativa:",
+          "options": [
+            "Derecho a eliminar por sí mismo cualquier riesgo detectado; obligación de no comunicar incidencias menores.",
+            "Derecho a recibir información y formación sobre riesgos; obligación de colaborar en medidas preventivas y usar correctamente los equipos puestos a su disposición.",
+            "Derecho a negarse a seguir instrucciones de seguridad por motivos de productividad; obligación de sustituir al responsable de prevención cuando esté ausente.",
+            "Derecho a definir por sí mismo los equipos de protección; obligación de renunciar a formación si tiene experiencia previa."
+          ],
+          "correctIndex": 1,
+          "explanation": "La compatibilidad correcta es el derecho a información/formación y la obligación de colaborar y usar los medios de protección; las demás opciones presentan derechos u obligaciones incompatibles con la normativa de PRL.",
+          "category": "Prevención de riesgos laborales"
+        },
+        {
+          "planIndex": 13,
+          "conceptId": "language_transition_motivation",
+          "difficulty": "difícil",
+          "questionType": "interpretación",
+          "prompt": "Para indicar en montaje un salto temporal (paso del presente a un recuerdo parcial) y conservar continuidad emotiva, ¿qué transición es narrativamente la más motivada?",
+          "options": [
+            "Corte directo entre planos consecutivos.",
+            "Corte abrupto con montaje rítmico rápido.",
+            "Fundido encadenado (dissolve) breve que diluye el límite temporal.",
+            "Wipe geométrico tradicional con línea visible."
+          ],
+          "correctIndex": 2,
+          "explanation": "El fundido encadenado sugiere una disolución temporal y es el recurso habitual para transiciones hacia recuerdos parciales; el corte mantiene continuidad inmediata, el wipe o cortes abruptos transmiten otros valores narrativos.",
+          "category": "Lenguaje audiovisual y teoría del montaje"
+        },
+        {
+          "planIndex": 14,
+          "conceptId": "digital_codec_prores_dnx",
+          "difficulty": "difícil",
+          "questionType": "diagnóstico",
+          "prompt": "Comparación operativa: respecto al uso como códecs intermedios en postproducción, indique la afirmación más acertada:",
+          "options": [
+            "ProRes es un códec sin pérdida absoluto y DNxHR es siempre inadecuado para color grading en 4K.",
+            "Tanto ProRes como DNxHR son códecs mezzanine aptos para postproducción; ProRes tiene integración nativa más fuerte en entornos Apple y DNxHR ofrece mayor interoperabilidad con flujos Avid.",
+            "DNxHR solo se puede utilizar en sistemas Windows y ProRes solo en Linux.",
+            "Ambos códecs están concebidos exclusivamente para entrega final y no para conformado intermedio."
+          ],
+          "correctIndex": 1,
+          "explanation": "Ambos son códecs intermedios adecuados; ProRes suele integrarse mejor en macOS y DNxHR en entornos Avid/cross‑platform. Las demás opciones hacen afirmaciones incorrectas sobre pérdidas, plataformas o uso.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 15,
+          "conceptId": "norm_prl_principios",
+          "difficulty": "fácil",
+          "questionType": "directa",
+          "prompt": "Indique uno de los principios básicos de la acción preventiva según la Ley de Prevención de Riesgos Laborales:",
+          "options": [
+            "Evaluación de riesgos y adopción de medidas preventivas proporcionales al riesgo detectado.",
+            "Delegación total de la prevención en el trabajador sin responsabilidades empresariales.",
+            "Aplicación de medidas reactivas solo tras la aparición de accidentes.",
+            "Conservación de la prevención como una actividad marginal y no integrada en la gestión."
+          ],
+          "correctIndex": 0,
+          "explanation": "La ley establece la evaluación de riesgos y la implementación de medidas preventivas; las otras opciones contradicen los principios de integración y proactividad de la prevención.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 16,
+          "conceptId": "record_lto_ltfs",
+          "difficulty": "media",
+          "questionType": "aplicación",
+          "prompt": "En un archivo en LTO gestionado con LTFS, se requiere garantizar la integridad verificable de los ficheros a largo plazo y permitir búsquedas rápidas sin montar y leer físicamente cada cinta para cada consulta. ¿Qué conjunto de medidas operativas es el más adecuado para ese objetivo?",
+          "options": [
+            "Mantener un catálogo/índice centralizado accesible en línea que registre cinta y posición lógica de cada fichero; almacenar checksums por fichero (fixity) replicados junto al catálogo; ejecutar verificaciones periódicas de fixity y programar migraciones a nuevas generaciones de cinta.",
+            "Confiar en las etiquetas físicas y en la tabla de contenidos (TOC) que LTFS guarda en cada cinta, montando y leyendo la cinta bajo demanda para localizar ficheros; realizar verificaciones de integridad solo cuando se recupera el fichero.",
+            "Hacer copias redundantes de cada cinta y almacenarlas en dos ubicaciones distintas siguiendo política 3‑2‑1, y omitir verificaciones de checksums regulares asumiendo que la redundancia física basta para preservar la integridad.",
+            "Convertir y agrupar los ficheros en contenedores monolíticos almacenados en LTFS para reducir el número de objetos a localizar; confiar en la redundancia del servidor que aloja el catálogo local (RAID) para la disponibilidad del índice. "
+          ],
+          "correctIndex": 0,
+          "explanation": "La práctica correcta combina un índice central accesible (evita montar cintas para búsquedas frecuentes) con checksums por fichero y verificaciones periódicas (detectan bit‑rot o corrupciones silenciosas) y migraciones planificadas a nuevas generaciones de LTO. El distractor más próximo (opción B) confía solo en el TOC y lecturas bajo demanda: aunque LTFS mantiene TOC en cada cinta, localizar muchos ficheros exigirá montar y buscar físicamente las cintas y no detectará corrupciones silenciosas sin checksums; por tanto es menos eficiente y menos seguro. Las otras opciones fallan en detectar o verificar integridad (C) o proponen una agrupación y dependencia del propio LTFS/RAID que no elimina la necesidad de un índice y de mecanismos de fixity (D).",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 17,
+          "conceptId": "measure_waveform_luma",
+          "difficulty": "media",
+          "questionType": "aplicación",
+          "prompt": "Si el monitor de forma de onda indica picos de luminancia por encima del nivel legal en el master de emisión, la acción operativa correcta es:",
+          "options": [
+            "Aplicar un legalizador/limitador de luminancia o reducir la ganancia del master para asegurar cumplimiento antes del playout.",
+            "Aumentar la saturación para compensar los picos de luminancia.",
+            "Ignorar la lectura porque el vectorscopio es el único equipo normativo.",
+            "Reconvertir el master a un códec con mayor bit‑depth sin ajustar niveles."
+          ],
+          "correctIndex": 0,
+          "explanation": "Cuando la forma de onda muestra luminancia fuera de normativa, debe aplicarse un legalizador o reducir la ganancia para cumplir los límites; aumentar saturación, ignorar la lectura o solo recodificar no corrigen el exceso de luminancia.",
+          "category": "Equipos de medida y control"
+        },
+        {
+          "planIndex": 18,
+          "conceptId": "digital_umid",
+          "difficulty": "difícil",
+          "questionType": "comparación",
+          "prompt": "Comparación operativa: respecto al uso de identificadores persistentes, cuál afirmación describe mejor la función del UMID en material audiovisual:",
+          "options": [
+            "El UMID es un identificador público que revela datos personales del operador del rodaje.",
+            "El UMID se genera a partir del checksum del archivo y cambia si se renombra el fichero.",
+            "El UMID sustituye a los metadatos técnicos y elimina la necesidad de catálogos externos.",
+            "El UMID es un identificador único embebido en metadatos que permite rastrear y distinguir material incluso cuando cambia el nombre de archivo; no es un checksum."
+          ],
+          "correctIndex": 3,
+          "explanation": "El UMID es un identificador único persistente en los metadatos útil para rastrear material aunque se renombre; no es un checksum ni sustituye a catálogos ni contiene datos personales por defecto.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 19,
+          "conceptId": "record_ingest_verificacion",
+          "difficulty": "fácil",
+          "questionType": "interpretación",
+          "prompt": "Seleccione la secuencia mínima correcta en una ingesta verificada y control de calidad de ficheros:",
+          "options": [
+            "Publicación inmediata en servidor editorial → cálculo de checksum → corrección posterior si procede.",
+            "Registro en catálogo → copia → publicación sin comprobación → checksum opcional.",
+            "Copia controlada del archivo → cálculo y comparación de checksum → validación de la estructura/formatos → registro en catálogo con metadatos.",
+            "Conversión del códec → cálculo de checksum → copia de seguridad → registro."
+          ],
+          "correctIndex": 2,
+          "explanation": "La ingesta verificada requiere copiar, calcular y comparar checksums, validar la estructura/formatos y registrar metadatos; las otras secuencias omiten pasos de verificación o alteran el orden correcto.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 20,
+          "conceptId": "edit_offline_online",
+          "difficulty": "media",
+          "questionType": "directa",
+          "prompt": "Relación correcta entre montaje offline con proxies y el proceso de conformado online:",
+          "options": [
+            "En offline se trabaja sobre las originales y en online se usan proxies para acelerar el render final.",
+            "El montaje offline genera una lista de decisiones (EDL/AAF/ADL) basada en proxies; el reconformado online aplica esa lista a las originales para obtener el master final.",
+            "El offline y el online son procesos idénticos sin intercambio de listas de corte.",
+            "El reconformado online sólo cambia códecs y no necesita la lista de decisiones del offline."
+          ],
+          "correctIndex": 1,
+          "explanation": "El flujo offline/online consiste en montar con proxies y exportar una lista de decisiones que se aplica a los originales en el reconformado online; las otras afirmaciones confunden los roles o omiten la necesidad de la lista de decisiones.",
+          "category": "Edición de vídeo"
+        }
+      ]
+    },
+    {
       "id": "126",
       "title": "Examen 126",
       "date": "2026-12-02",
