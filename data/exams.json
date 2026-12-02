@@ -1,5 +1,345 @@
 {
   "version": 1,
   "updatedAt": "2026-12-02",
-  "exams": []
+  "exams": [
+    {
+      "id": "001",
+      "title": "Examen 001",
+      "date": "2026-12-02",
+      "level": "Muy alto",
+      "timeMinutes": 30,
+      "blocks": [
+        "Temario general y normativa RTVE",
+        "Conocimientos básicos",
+        "Tratamiento digital de la señal de televisión",
+        "Equipos de medida y control",
+        "Grabación y reproducción de vídeo",
+        "Edición de vídeo",
+        "Lenguaje audiovisual y teoría del montaje",
+        "Prevención de riesgos laborales"
+      ],
+      "questions": [
+        {
+          "planIndex": 1,
+          "conceptId": "norm_ley17_organizacion",
+          "difficulty": "media",
+          "questionType": "comparación",
+          "prompt": "Compare las siguientes aseveraciones sobre los órganos de RTVE: ¿Cuál refleja correctamente la diferencia estructural entre el Consejo de Administración y la Presidencia?",
+          "options": [
+            "La Presidencia actúa solo en materias de control parlamentario; el Consejo solo en gestión económica.",
+            "El Consejo es un órgano unipersonal que nombra a la Presidencia colegiada para funciones ejecutivas.",
+            "La Presidencia y el Consejo son órganos colegiados que comparten representatividad parlamentaria.",
+            "El Consejo es órgano colegiado que establece políticas; la Presidencia es órgano unipersonal con representación ejecutiva."
+          ],
+          "correctIndex": 3,
+          "explanation": "La diferencia esencial es que el Consejo es colegiado y define políticas, mientras la Presidencia es un órgano unipersonal con funciones de representación y ejecución; los distractores confunden la naturaleza colegiada/unipersonal o atribuyen funciones inexactas.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 2,
+          "conceptId": "basic_submuestreo",
+          "difficulty": "media",
+          "questionType": "diagnóstico",
+          "prompt": "Se ha importado material grabado con submuestreo 4:2:0 y al tratar croma fina aparecen bordes con tonos difuminados y fallos en chroma key. Diagnóstico más probable:",
+          "options": [
+            "Sólo pérdida de resolución de crominancia horizontal; la vertical se mantiene intacta.",
+            "Pérdida de resolución de crominancia en horizontal y vertical, reduciendo detalle de color y dificultando el key.",
+            "Reducción exclusiva de resolución de luminancia que genera aliasing en texturas.",
+            "Incremento de bit-depth virtual que provoca banding en degradados de color."
+          ],
+          "correctIndex": 1,
+          "explanation": "4:2:0 submuestrea la crominancia en ambas direcciones; ello reduce el detalle de color y complica el recorte por chroma. El distractor más cercano asume sólo pérdida horizontal, que corresponde a otros esquemas, no a 4:2:0.",
+          "category": "Conocimientos básicos"
+        },
+        {
+          "planIndex": 3,
+          "conceptId": "prl_incendio",
+          "difficulty": "media",
+          "questionType": "directa",
+          "prompt": "Para un incendio en equipo eléctrico energizado en una sala técnica, ¿qué tipo de extintor es preferible por seguridad y por no dejar residuos conductores?",
+          "options": [
+            "Extintor de agua a presión.",
+            "Extintor de dióxido de carbono (CO2).",
+            "Extintor de espuma acuosa.",
+            "Extintor de agua pulverizada con sal."
+          ],
+          "correctIndex": 1,
+          "explanation": "El CO2 es no conductor y no deja residuos que afecten la electrónica; el agua o la espuma son conductores o dejan residuos perjudiciales para equipos eléctricos.",
+          "category": "Prevención de riesgos laborales"
+        },
+        {
+          "planIndex": 4,
+          "conceptId": "measure_blackburst_trilevel",
+          "difficulty": "media",
+          "questionType": "compatibilidad",
+          "prompt": "Indique la correspondencia correcta entre señal de referencia y su uso habitual en flujo de producción:",
+          "options": [
+            "Black burst → señal de referencia para audio; tri-level → señal de referencia para luminancia únicamente.",
+            "Black burst → sincronismo específico para HD; tri-level → solo para SD analógico.",
+            "Tri-level → señal de referencia obsoleta para vídeo; black burst → señal exclusiva para audio.",
+            "Black burst → sincronismo habitual en SD; tri-level → sincronismo en señales HD y formatos digitales de alta frecuencia."
+          ],
+          "correctIndex": 3,
+          "explanation": "Black burst es la referencia tradicional para entornos SD; tri-level se utiliza en HD y sistemas digitales por su mayor frecuencia y ausencia de componente DC. Los distractores invierten usos o afirman falsedades sobre su función.",
+          "category": "Equipos de medida y control"
+        },
+        {
+          "planIndex": 5,
+          "conceptId": "edit_multicam_waveform",
+          "difficulty": "fácil",
+          "questionType": "interpretación",
+          "prompt": "¿En qué condición la sincronización multicámara mediante forma de onda de audio resulta poco fiable?",
+          "options": [
+            "Cuando todas las cámaras registran el mismo micrófono de ambiente con buena relación señal/ruido.",
+            "Cuando cada cámara graba fuentes de audio débiles y no correlacionadas entre sí.",
+            "Cuando existe un clapper o disparo sonoro visible en todas las pistas.",
+            "Cuando hay picos transitorios claros y comunes en las pistas de audio."
+          ],
+          "correctIndex": 1,
+          "explanation": "Si las pistas tienen señales débiles y no correlacionadas la coincidencia por forma de onda falla. Los otros casos ofrecen señales correlacionables (misma fuente, clapper o picos) que permiten una sincronización fiable.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 6,
+          "conceptId": "language_match_action",
+          "difficulty": "media",
+          "questionType": "excepción",
+          "prompt": "Seleccione la situación que constituye una excepción: es decir, donde un raccord de movimiento (match on action) no garantiza continuidad perceptiva:",
+          "options": [
+            "Cambio de intérprete en mitad del movimiento entre planos.",
+            "Corte coincidiendo con la trayectoria principal del movimiento manteniendo la continuidad direccional.",
+            "Corte que continúa la acción iniciada en el plano anterior manteniendo velocidad aparente.",
+            "Empalme que respeta la posición inicial y final del desplazamiento del sujeto."
+          ],
+          "correctIndex": 0,
+          "explanation": "Cambiar el intérprete en medio de la acción rompe la percepción de continuidad pese a la coincidencia de movimiento; los demás casos mantienen continuidad perceptiva porque preservan dirección, velocidad o posiciones clave.",
+          "category": "Lenguaje audiovisual y teoría del montaje"
+        },
+        {
+          "planIndex": 7,
+          "conceptId": "record_evs_loop",
+          "difficulty": "difícil",
+          "questionType": "interpretación",
+          "prompt": "En un servidor EVS configurado en grabación en bucle con espacio limitado, ¿cuál es la práctica operativa más eficaz para asegurar la recuperación de una jugada concreta antes de que se sobrescriba?",
+          "options": [
+            "Marcar inmediatamente la acción y copiarla a una lista/almacenamiento protegido o reservar un canal para almacenado persistente.",
+            "Confiar en la función de deshacer del servidor para revertir sobrescrituras.",
+            "Detener la grabación general y reiniciar el bucle para preservar los últimos segundos.",
+            "Incrementar el tamaño del bucle dinámicamente desde la consola en tiempo real."
+          ],
+          "correctIndex": 0,
+          "explanation": "La práctica habitual es marcar y transferir la sección a almacenamiento protegido o reservar canales persistentes; confiar en undo o detener el bucle no garantiza preservación inmediata, y cambiar dinámicamente el tamaño del bucle no es una operación de recuperación inmediata.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 8,
+          "conceptId": "norm_igualdad_plan",
+          "difficulty": "fácil",
+          "questionType": "aplicación",
+          "prompt": "Indique qué medida forma parte específicamente del II Plan de Igualdad y de la Guía de Igualdad de RTVE:",
+          "options": [
+            "Creación de un departamento dedicado exclusivamente a programación comercial.",
+            "Protocolo de actuación frente al acoso sexual y por razón de sexo, y formación obligatoria al personal.",
+            "Externalizar los procesos de selección sin control interno.",
+            "Establecer criterios de audience share como principal indicador de igualdad."
+          ],
+          "correctIndex": 1,
+          "explanation": "Los planes de igualdad incluyen protocolos contra el acoso y formación en igualdad; las otras opciones no corresponden a medidas de igualdad ni a lo previsto en una guía institucional.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 9,
+          "conceptId": "prl_en_mision",
+          "difficulty": "fácil",
+          "questionType": "procedimiento",
+          "prompt": "Antes de realizar un desplazamiento profesional ('en misión'), la medida preventiva esencial exigible por PRL es:",
+          "options": [
+            "Obligar al trabajador a llevar únicamente equipo de trabajo sin información previa.",
+            "Permitir salida sin evaluación si el trabajador firma una declaración de conformidad.",
+            "Limitar la prevención a la contratación de un seguro de viaje únicamente.",
+            "Evaluación de riesgos del desplazamiento y comunicación al trabajador de las medidas preventivas."
+          ],
+          "correctIndex": 3,
+          "explanation": "La norma exige evaluar riesgos y ofrecer instrucciones y medios preventivos antes del desplazamiento; las alternativas omiten la evaluación o delegan exclusivamente en seguros o consentimiento del trabajador.",
+          "category": "Prevención de riesgos laborales"
+        },
+        {
+          "planIndex": 10,
+          "conceptId": "digital_bitrate_cbr_vbr",
+          "difficulty": "media",
+          "questionType": "procedimiento",
+          "prompt": "En un canal de emisión con capacidad de multiplex constante y necesidad de garantizar continuidad de salida, ¿qué estrategia de bitrate es la más apropiada y por qué?",
+          "options": [
+            "Uso alterno de CBR y VBR por escena para equilibrar calidad y ocupación de canal.",
+            "VBR, porque maximiza calidad en pasajes complejos sin variaciones de ancho de banda.",
+            "CBR, porque mantiene ocupado el ancho de banda previsto y evita fluctuaciones en la tasa de bits.",
+            "Reducir el bitrate global por debajo de CBR para evitar picos de uso."
+          ],
+          "correctIndex": 2,
+          "explanation": "CBR es apropiado cuando la capacidad del multiplex es fija y se debe garantizar una tasa estable; VBR ofrece mejor eficiencia calidad/bit pero introduce variaciones que pueden desbordar la capacidad asignada.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 11,
+          "conceptId": "edit_nexis_bandwidth",
+          "difficulty": "difícil",
+          "questionType": "directa",
+          "prompt": "En un sistema NEXIS/SAN compartido por varios editores, ¿qué factor tiene mayor impacto en el rendimiento concurrente y debe gestionarse mediante reservas?",
+          "options": [
+            "Capacidad de la GPU de los puestos de edición sin relación con la red.",
+            "Número total de archivos almacenados independientemente de accesos simultáneos.",
+            "Ancho de banda efectivo disponible por cliente y las reservas concurrentes en el almacenamiento.",
+            "Resolución de los monitores de visualización en la sala de edición."
+          ],
+          "correctIndex": 2,
+          "explanation": "El rendimiento concurrente depende directamente del ancho de banda disponible por cliente y de cómo el sistema reserva o prioriza tráfico; los demás factores son secundarios o no condicionan la concurrencia de E/S en SAN.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 12,
+          "conceptId": "digital_metadatos",
+          "difficulty": "difícil",
+          "questionType": "directa",
+          "prompt": "Respecto al papel de metadatos técnicos y descriptivos en los flujos de producción, señale la afirmación correcta:",
+          "options": [
+            "Sirven únicamente para verificar integridad de archivo y no ayudan en la localización de contenidos.",
+            "Facilitan la catalogación, la búsqueda eficiente y el intercambio automatizado de activos entre sistemas.",
+            "Son irrelevantes para interoperabilidad entre sistemas si se usan contenedores estándar.",
+            "Sustituyen la necesidad de políticas de archivado y backups."
+          ],
+          "correctIndex": 1,
+          "explanation": "Los metadatos permiten catalogar, localizar y automatizar intercambio entre sistemas; no se limitan a verificación, no son irrelevantes para interoperabilidad y no sustituyen las políticas de archivado.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 13,
+          "conceptId": "record_soportes_estado_solido",
+          "difficulty": "media",
+          "questionType": "diagnóstico",
+          "prompt": "Un SSD utilizado intensamente en ingest muestra aumento de errores de escritura tras numerosos ciclos de borrado y formateos frecuentes. Diagnóstico técnico más probable:",
+          "options": [
+            "Incompatibilidad de formato con el software de ingest que provoca error de montaje.",
+            "Corrupción lógica del sistema de archivos que se corrige con un formateo rápido.",
+            "Desgaste de las celdas por límite de ciclos de escritura (endurance) y agotamiento de la reserva de bloques.",
+            "Problema de la red que evita la correcta identificación del dispositivo."
+          ],
+          "correctIndex": 2,
+          "explanation": "Los SSD tienen un límite de ciclos de escritura y la repetición de borra/graba reduce su reserva de bloques y fiabilidad; los otros distractores aluden a problemas lógicos o de red, menos probables ante errores físicos repetitivos.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 14,
+          "conceptId": "language_ritmo",
+          "difficulty": "difícil",
+          "questionType": "compatibilidad",
+          "prompt": "En una secuencia con ritmo musical externo marcado, ¿qué operación mantiene el ritmo interno del montaje (coherencia de duración y movimiento de planos) pero resulta incompatible con el ritmo externo?",
+          "options": [
+            "Cortar siguiendo exactamente la acción y el movimiento del intérprete sin alinear los cortes con los acentos musicales.",
+            "Alinear todos los cortes con los acentos de la música asegurando coincidencia externa e interna.",
+            "Mantener planos de duración fija sincronizados con el compás musical.",
+            "Aplicar fundidos lentos que suavizan tanto ritmo interno como externo."
+          ],
+          "correctIndex": 0,
+          "explanation": "Cortar según la acción preserva ritmo interno (movimiento y continuidad) pero puede romper la coincidencia con los acentos musicales (ritmo externo); los demás procedimientos buscan o mantienen la alineación con la música.",
+          "category": "Lenguaje audiovisual y teoría del montaje"
+        },
+        {
+          "planIndex": 15,
+          "conceptId": "norm_convenio_clasificacion",
+          "difficulty": "media",
+          "questionType": "excepción",
+          "prompt": "Respecto a los criterios de clasificación profesional en el III Convenio Colectivo, ¿cuál de las siguientes no es un criterio habitual para clasificar un puesto?",
+          "options": [
+            "Competencias técnicas y formación requerida.",
+            "Funciones y responsabilidades del puesto.",
+            "Nivel de autonomía y toma de decisiones.",
+            "Edad del trabajador."
+          ],
+          "correctIndex": 3,
+          "explanation": "La edad del trabajador no es criterio de clasificación profesional; los criterios reales incluyen funciones, autonomía y competencias. Los distractores enumeran criterios típicos del convenio.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 16,
+          "conceptId": "record_servidor_concurrencia",
+          "difficulty": "fácil",
+          "questionType": "excepción",
+          "prompt": "Elija la afirmación que no describe una limitación real de servidores de vídeo con acceso concurrente:",
+          "options": [
+            "Las licencias o límites de sesión por cliente pueden restringir el número de usuarios concurrentes.",
+            "La concurrencia está limitada por el ancho de banda agregado del almacenamiento.",
+            "La base de metadatos o locking puede convertirse en cuello de botella en accesos simultáneos.",
+            "Un servidor de vídeo permite concurrencia ilimitada sin degradación del servicio."
+          ],
+          "correctIndex": 3,
+          "explanation": "No existe concurrencia ilimitada sin degradación: el rendimiento siempre está limitado por ancho de banda, metadatos o licenciamiento. Los otros enunciados describen limitaciones reales.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 17,
+          "conceptId": "measure_correlacion_fase",
+          "difficulty": "media",
+          "questionType": "compatibilidad",
+          "prompt": "En un medidor de correlación de fase para señal estéreo, ¿qué valor indica la mejor compatibilidad mono y por qué?",
+          "options": [
+            "Valores próximos a +1, porque indican señales en fase y mínima cancelación al mezclar a mono.",
+            "Valores próximos a 0, por ser indicativos de separación estéreo ideal.",
+            "Valores próximos a -1, porque implican máxima separación y fidelidad sonora.",
+            "Cualquier valor es igual de compatible si el nivel de cada canal es similar."
+          ],
+          "correctIndex": 0,
+          "explanation": "Valores cercanos a +1 significan que las señales de ambos canales están en fase, minimizando cancelaciones en mono; 0 indica no correlación y -1 inversión de fase que causaría cancelación.",
+          "category": "Equipos de medida y control"
+        },
+        {
+          "planIndex": 18,
+          "conceptId": "edit_timecode_aux",
+          "difficulty": "media",
+          "questionType": "comparación",
+          "prompt": "Compare usos de códigos de tiempo: ¿Cuál describe adecuadamente la función del timecode auxiliar frente al source y al record timecode?",
+          "options": [
+            "El source timecode y el auxiliary timecode son intercambiables y siempre reflejan la misma muestra temporal.",
+            "El timecode auxiliar es sinónimo de record timecode y no aporta información adicional.",
+            "El timecode auxiliar se usa para llevar una pista de tiempo alternativa (por ejemplo para gráficos o dispositivos externos) distinta del timecode source o record.",
+            "El record timecode se usa únicamente en cámaras y no en sistemas de edición."
+          ],
+          "correctIndex": 2,
+          "explanation": "El TC auxiliar permite portar una referencia temporal adicional para equipos externos (gráficos, teleprompter, etc.), distinta del source (material original) y del record (línea de tiempo). Los demás enunciados confunden o simplifican incorrectamente sus roles.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 19,
+          "conceptId": "basic_audio_balanceado",
+          "difficulty": "difícil",
+          "questionType": "aplicación",
+          "prompt": "En una conexión analógica balanceada (XLR) entre una mesa y un preamplificador, ¿qué principio técnico explica el rechazo de interferencias electrostáticas e inductivas?",
+          "options": [
+            "La necesidad de cable de mayor sección para disminuir resistencia y eliminar ruido.",
+            "El empleo exclusivo de apantallamiento sin diferencia entre polos reduce toda interferencia.",
+            "El uso de una señal diferencial y amplificador diferencial que cancela la componente común (modo común).",
+            "La conversión inmediata a digital en la propia salida del micrófono."
+          ],
+          "correctIndex": 2,
+          "explanation": "La señal balanceada transmite diferencialmente y el amplificador de entrada cancela las componentes de modo común inducidas; el apantallamiento y sección ayudan pero no sustituyen la cancelación diferencial.",
+          "category": "Conocimientos básicos"
+        },
+        {
+          "planIndex": 20,
+          "conceptId": "digital_entrelazado_progresivo",
+          "difficulty": "fácil",
+          "questionType": "comparación",
+          "prompt": "¿Qué artefacto es característico de mostrar material entrelazado en un monitor progresivo sin aplicar deinterlazado adecuado?",
+          "options": [
+            "Efecto de dientes o 'combing' en bordes en movimiento.",
+            "Banding de color en degradados estáticos exclusivamente.",
+            "Pérdida total de color RGB en toda la imagen.",
+            "Aumento de la resolución vertical real."
+          ],
+          "correctIndex": 0,
+          "explanation": "El 'combing' aparece cuando los campos entrelazados se muestran como cuadros completos sin deinterlazado: bordes en movimiento muestran líneas desplazadas. Los demás distractores no describen ese artefacto específico.",
+          "category": "Tratamiento digital de la señal de televisión"
+        }
+      ]
+    }
+  ]
 }
