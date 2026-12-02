@@ -3,6 +3,345 @@
   "updatedAt": "2026-12-02",
   "exams": [
     {
+      "id": "128",
+      "title": "Examen 128",
+      "date": "2026-12-02",
+      "level": "Alto",
+      "timeMinutes": 39,
+      "blocks": [
+        "Temario general y normativa RTVE",
+        "Conocimientos básicos",
+        "Tratamiento digital de la señal de televisión",
+        "Equipos de medida y control",
+        "Grabación y reproducción de vídeo",
+        "Edición de vídeo",
+        "Lenguaje audiovisual y teoría del montaje",
+        "Prevención de riesgos laborales"
+      ],
+      "questions": [
+        {
+          "planIndex": 1,
+          "conceptId": "norm_convenio_jornada",
+          "difficulty": "fácil",
+          "questionType": "aplicación",
+          "prompt": "En la gestión de turnos prevista por el III Convenio Colectivo de RTVE, ¿qué medida es propia para proteger el descanso del trabajador?",
+          "options": [
+            "Pago de plus salarial sin modificar los descansos previstos",
+            "Eliminación del descanso semanal al acumular jornada",
+            "Autorización general para renunciar a descansos por acuerdo verbal",
+            "Asignación de periodos de descanso compensatorios tras turnos rotativos"
+          ],
+          "correctIndex": 3,
+          "explanation": "El convenio recoge la previsión de descansos compensatorios para gestionar turnicidad. La diferencia decisiva frente al distractor más cercano (pago extra) es que éste remunera, pero no sustituye la obligación de garantizar tiempos de descanso efectivos.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 2,
+          "conceptId": "digital_entrelazado_progresivo",
+          "difficulty": "media",
+          "questionType": "comparación",
+          "prompt": "Respecto a la diferencia temporal entre entrelazado y progresivo, ¿qué artefacto de movimiento es característico del entrelazado?",
+          "options": [
+            "Saltos regulares (judder) por conversión de cadencia entera",
+            "Desenfoque de movimiento homogéneo por baja velocidad de obturación",
+            "Efecto 'combing' por desalineación temporal de campos",
+            "Estroboscopia por muestreo de fotogramas completos"
+          ],
+          "correctIndex": 2,
+          "explanation": "El 'combing' aparece cuando los dos campos que constituyen un fotograma muestran posiciones diferentes de objetos en movimiento; es la consecuencia temporal directa del entrelazado. Los otros distractores describen problemas distintos (judder o desenfoque) no específicos de la separación por campos.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 3,
+          "conceptId": "edit_timecode_dropframe",
+          "difficulty": "fácil",
+          "questionType": "procedimiento",
+          "prompt": "¿Cuál es la función correcta del código de tiempo drop‑frame frente al non‑drop‑frame?",
+          "options": [
+            "Eliminar fotogramas para corregir la duración real de la toma",
+            "Ajustar la numeración del timecode para que coincida con el tiempo real sin eliminar cuadros",
+            "Reducir la velocidad de reproducción para compensar discrepancias de reloj",
+            "Introducir frames de referencia adicionales para edición multicámara"
+          ],
+          "correctIndex": 1,
+          "explanation": "El drop‑frame renumera (salta números de timecode) para mantener la correspondencia con el tiempo real en sistemas a 29,97 fps; no elimina fotogramas físicos ni altera la reproducción. Frente al distractor más cercano (eliminar fotogramas), la diferencia es que sólo se ajusta la numeración.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 4,
+          "conceptId": "record_soportes_estado_solido",
+          "difficulty": "media",
+          "questionType": "diagnóstico",
+          "prompt": "Tras finalizar una jornada de rodaje con copias en SSD, ¿qué práctica es la más adecuada para gestionar esos soportes antes de volver a utilizarlos?",
+          "options": [
+            "Confiar en una única copia en el SSD si éste proviene de cámara profesional",
+            "Formatear inmediatamente el SSD para recuperar rendimiento y reutilizarlo",
+            "Verificar integridad mediante checksums y conservar las copias verificadas antes de formatear",
+            "Ejecutar un comando TRIM y reescribir datos sobre la copia existente sin verificación"
+          ],
+          "correctIndex": 2,
+          "explanation": "La práctica recomendada es verificar integridad (checksums) y conservar las copias verificadas antes de formatear. Esto protege frente a pérdidas y respeta la trazabilidad; los distractores más próximos proponen acciones inseguras: formatear o sobrescribir sin verificar elimina la garantía de integridad.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 5,
+          "conceptId": "language_intelectual",
+          "difficulty": "fácil",
+          "questionType": "comparación",
+          "prompt": "En el montaje intelectual, ¿qué recurso formal se utiliza para crear significado por yuxtaposición?",
+          "options": [
+            "Match on action para continuidad física del movimiento",
+            "Contraposición de planos que generan asociación de ideas",
+            "Montaje alterno para simultaneidad narrativa explícita",
+            "Uso de raccord sonoro para continuidad temporal"
+          ],
+          "correctIndex": 1,
+          "explanation": "El montaje intelectual explota la contraposición o yuxtaposición de planos para generar asociaciones de significado. Los otros distractores son recursos de continuidad o de simultaneidad, no de asociación intelectual por choque de imágenes.",
+          "category": "Lenguaje audiovisual y teoría del montaje"
+        },
+        {
+          "planIndex": 6,
+          "conceptId": "record_xdcam_proxy_essence",
+          "difficulty": "difícil",
+          "questionType": "diagnóstico",
+          "prompt": "En un flujo XDCAM que genera proxies y archivos de esencia de alta resolución, ¿qué práctica mantiene trazabilidad y eficiencia durante visionado y selección?",
+          "options": [
+            "Usar los proxies como masters definitivos en postproducción para ahorrar tiempo",
+            "Eliminar la esencia después de generar proxies para liberar espacio y trabajar solo con proxies",
+            "Visualizar y seleccionar con proxies mientras se conservan UMID/metadata y se deja la esencia intacta para el conformado",
+            "Reconformar y editar directamente sobre proxies sin mantener referencias a la esencia"
+          ],
+          "correctIndex": 2,
+          "explanation": "La práctica correcta es usar proxies para visionado/selección y conservar la esencia y sus metadatos (UMID, timecode) para reconformado. La diferencia clave respecto al distractor más próximo (usar proxies como masters) es que hacer esto rompe la trazabilidad y la calidad del conformado final.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 7,
+          "conceptId": "prl_pvd_pausas",
+          "difficulty": "difícil",
+          "questionType": "interpretación",
+          "prompt": "Para reducir fatiga visual y postural en tareas prolongadas ante pantallas, indique la organización de tareas más adecuada:",
+          "options": [
+            "Concentrar el trabajo visual en bloques largos y compensar con una pausa larga al final del día",
+            "Alternar periodos de trabajo en pantalla con tareas no visuales y programar pausas cortas frecuentes",
+            "Eliminar pausas y rotar exclusivamente entre puestos similares sin variar la tarea visual",
+            "Aumentar el brillo de la pantalla para reducir esfuerzo ocular y evitar pausas"
+          ],
+          "correctIndex": 1,
+          "explanation": "Alternar tareas con distinto esfuerzo visual/postural y programar micro‑pausas es la medida que reduce tanto la fatiga ocular como la muscular. Los distractores más próximos proponen concentrar esfuerzo o medidas contraproducentes (aumentar brillo), que no abordan la alternancia y recuperación necesarias.",
+          "category": "Prevención de riesgos laborales"
+        },
+        {
+          "planIndex": 8,
+          "conceptId": "norm_ley8_financiacion",
+          "difficulty": "media",
+          "questionType": "excepción",
+          "prompt": "Indique la afirmación que constituye una excepción respecto a fuentes, restricciones y principios del sistema de financiación previsto por la Ley 8/2009:",
+          "options": [
+            "La financiación puede combinar asignaciones públicas, aportaciones por explotación y fondos propios",
+            "La Ley autoriza la financiación exclusiva mediante ingresos publicitarios sin otras restricciones",
+            "La Ley prevé mecanismos para asegurar estabilidad presupuestaria y control de gasto",
+            "Existen limitaciones sobre la dependencia exclusiva de ingresos publicitarios para garantizar pluralidad"
+          ],
+          "correctIndex": 1,
+          "explanation": "La afirmación que constituye excepción es la que afirma financiación exclusiva por publicidad: la Ley establece principios y límites para evitar dependencia total de la publicidad. La diferencia decisiva frente al distractor más cercano es que los demás reflejan combinaciones y controles previstos por la norma.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 9,
+          "conceptId": "edit_shared_bins",
+          "difficulty": "difícil",
+          "questionType": "aplicación",
+          "prompt": "Para prevenir sobrescrituras en bins compartidos y permitir trabajo concurrente, ¿qué medida operativa debe implementarse?",
+          "options": [
+            "Eliminar permisos y dejar edición abierta para agilizar flujos",
+            "Confiar en que los usuarios no abran el mismo bin simultáneamente",
+            "Permitir ediciones locales sin registrar cambios hasta concluir el proyecto",
+            "Habilitar bloqueo de bins (check‑out) y control de versiones antes de editar entradas compartidas"
+          ],
+          "correctIndex": 3,
+          "explanation": "El bloqueo de bins y control de versiones es la medida que evita sobrescrituras y gestiona concurrencia. Frente al distractor próximo (confiar en no abrir simultáneamente), el bloqueo ofrece una solución técnica que impide pérdidas por edición simultánea.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 10,
+          "conceptId": "prl_musculoesqueletico",
+          "difficulty": "fácil",
+          "questionType": "interpretación",
+          "prompt": "Indique la medida preventiva más directa para reducir riesgo de trastornos musculoesqueléticos en tareas continuadas con teclado, ratón y tableta:",
+          "options": [
+            "Mantener muñecas en posición neutra y proporcionar apoyo antebraquial y ajuste ergonómico del asiento",
+            "Aumentar la velocidad de trabajo para reducir tiempo de exposición",
+            "Usar únicamente atajos de teclado sin apoyo físico",
+            "Evitar ajustar la altura del asiento para preservar estabilidad postural"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mantener muñecas neutras con apoyo de antebrazo y una postura ergonómica del asiento reduce tensión en extremidad superior; los distractores son medidas inadecuadas o contraproducentes.",
+          "category": "Prevención de riesgos laborales"
+        },
+        {
+          "planIndex": 11,
+          "conceptId": "basic_cpu_gpu_ram",
+          "difficulty": "difícil",
+          "questionType": "procedimiento",
+          "prompt": "En postproducción, ¿qué asignación de funciones y cuello de botella es correcta para mejorar rendimiento en edición y efectos en tiempo real?",
+          "options": [
+            "RAM ejecuta el render de cada frame; CPU y GPU sólo controlan la interfaz; añadir GPU no mejora efectos",
+            "GPU es responsable de la gestión de archivos y I/O; CPU sólo renderiza efectos; poca RAM mejora la latencia",
+            "CPU gestiona decodificación y tareas secuenciales; GPU acelera operaciones masivamente paralelas (efectos/pixels); falta de RAM provoca 'disk thrash' por swapping",
+            "La CPU siempre es el componente limitante; aumentar GPU nunca reduce tiempos de render en NLEs modernos"
+          ],
+          "correctIndex": 2,
+          "explanation": "La distribución correcta es CPU para tareas secuenciales/decodificación, GPU para operaciones paralelizables y RAM para mantener datos en memoria; sin suficiente RAM aparece swapping a disco. Los distractores fallan en asignaciones o niegan el efecto real de GPU/RAM en rendimiento.",
+          "category": "Conocimientos básicos"
+        },
+        {
+          "planIndex": 12,
+          "conceptId": "measure_blackburst_trilevel",
+          "difficulty": "media",
+          "questionType": "compatibilidad",
+          "prompt": "En una instalación mixta SD/HD dispone de un generador de sincronismo central. Para asegurar compatibilidad y estabilidad de sincronización con equipos SD que esperan black‑burst y con equipos HD/progresivo que requieren tri‑level, ¿qué práctica es la más adecuada?",
+          "options": [
+            "Seleccionar black‑burst como referencia única para toda la instalación y usarla como referencia primaria también para fuentes HD.",
+            "Configurar el generador para entregar salidas separadas y simultáneas: tri‑level para las rutas HD y black‑burst dedicadas para las rutas SD.",
+            "Emitir únicamente tri‑level desde el generador y conectar directamente los equipos SD a esa señal, confiando en que se sincronicen sin conversión.",
+            "Generar tri‑level como referencia principal y convertirlo a black‑burst mediante un convertidor activo en la unidad de distribución central antes de alimentar los equipos SD."
+          ],
+          "correctIndex": 1,
+          "explanation": "La práctica recomendada es disponer de salidas dedicadas: tri‑level para HD (necesario por la definición temporal de muestras progresivas) y black‑burst para equipos SD que esperan sincronismo por línea/campo. Usar salidas separadas evita conversiones que introducen retrasos, jitter o problemas de fase. El distractor más próximo (convertir tri‑level a black‑burst en la distribución) es técnicamente viable pero inferior: la conversión añade etapas electrónicas que pueden degradar la calidad del sincronismo y complicar la trazabilidad de fases entre equipos; por eso es preferible disponer de salidas nativas para cada formato. Las otras opciones (usar sólo black‑burst o conectar SD directamente a tri‑level) no garantizan que los equipos HD/SD se bloqueen correctamente ni mantienen la estabilidad temporal requerida.",
+          "category": "Equipos de medida y control"
+        },
+        {
+          "planIndex": 13,
+          "conceptId": "edit_export_qc",
+          "difficulty": "media",
+          "questionType": "directa",
+          "prompt": "En el control de calidad técnico previo a emisión, ¿cuál de las siguientes comprobaciones es específicamente técnica y debe verificarse?",
+          "options": [
+            "Que el contenido tiene la entonación preferida por el presentador",
+            "Que la valoración estética del montaje corresponda a la línea editorial",
+            "Que el fichero cumple el contenedor y códec solicitados y los parámetros técnicos exigidos",
+            "Que el equipo de plató haya seguido el guion al pie de la letra"
+          ],
+          "correctIndex": 2,
+          "explanation": "La verificación de contenedor y códec es una comprobación técnica imprescindible en QC. Los demás distractores son cuestiones editoriales o de producción no pertenecientes al control técnico de exportación.",
+          "category": "Edición de vídeo"
+        },
+        {
+          "planIndex": 14,
+          "conceptId": "digital_mxf_op1a_opatom",
+          "difficulty": "media",
+          "questionType": "excepción",
+          "prompt": "Indique la afirmación que constituye una excepción respecto a la diferencia estructural y adecuación a entrega o edición entre MXF OP1a y OP‑Atom:",
+          "options": [
+            "OP1a es preferible para edición frame‑a‑frame porque mantiene cada pista de esencia como archivos independientes",
+            "OP1a empaqueta todas las pistas en un único archivo, siendo frecuente en entregas master",
+            "OP‑Atom guarda cada pista de esencia en MXF separados, facilitando reconformado y edición de pistas independientes",
+            "Ambos formatos incluyen metadatos que permiten relink y trazabilidad si se usan correctamente"
+          ],
+          "correctIndex": 0,
+          "explanation": "La afirmación excepcional (incorrecta) es que OP1a mantiene pistas como archivos independientes: al contrario, OP1a empaqueta en un solo fichero, lo que lo hace menos flexible para edición directa que OP‑Atom. Los otros enunciados describen características correctas.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 15,
+          "conceptId": "norm_igualdad_plan",
+          "difficulty": "media",
+          "questionType": "compatibilidad",
+          "prompt": "Seleccione la medida operativa compatible con el II Plan de Igualdad y la Guía de Igualdad de RTVE:",
+          "options": [
+            "Eliminar los canales de atención de denuncias para agilizar trámites",
+            "Prohibir por norma la contratación de personas de un sexo concreto",
+            "Evitar cualquier política de representación equilibrada en contenidos",
+            "Formación obligatoria en igualdad y protocolos para prevención del acoso laboral"
+          ],
+          "correctIndex": 3,
+          "explanation": "La formación y los protocolos de prevención del acoso son medidas compatibles con el Plan de Igualdad. Los distractores son medidas contrarias a la guía: prohibiciones discriminatorias o eliminación de canales de denuncia.",
+          "category": "Temario general y normativa RTVE"
+        },
+        {
+          "planIndex": 16,
+          "conceptId": "basic_dbfs",
+          "difficulty": "media",
+          "questionType": "procedimiento",
+          "prompt": "Respecto a la escala dBFS, ¿cuál es la consecuencia operativa habitual de mantener picos frecuentes en 0 dBFS?",
+          "options": [
+            "Ausencia de margen por encima de 0 dBFS que aumenta riesgo de distorsión por 'intersample peaks' en conversión y transmisión",
+            "Mejora automática del rango dinámico y reducción de ruido de fondo",
+            "Reducción de la potencia RMS general sin efecto sobre clipping",
+            "Aumento de la cabeza de grabación analógica, evitando saturación digital"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mantener picos en 0 dBFS elimina margen y aumenta la probabilidad de clipping por intersample peaks en conversiones analógicas/digitales. Los distractores confunden efectos o proponen consecuencias incorrectas.",
+          "category": "Conocimientos básicos"
+        },
+        {
+          "planIndex": 17,
+          "conceptId": "digital_lut_log",
+          "difficulty": "media",
+          "questionType": "interpretación",
+          "prompt": "¿Cuál diferencia operativa distingue una LUT de visualización para señales logarítmicas de una LUT creativa de corrección?",
+          "options": [
+            "La LUT de visualización aumenta la saturación permanentemente en el archivo fuente",
+            "Ambas LUT son indistinguibles y deben aplicarse siempre simultáneamente",
+            "La LUT creativa convierte log a display y la de visualización modifica color para el máster final",
+            "La LUT de visualización transforma log a contraste/display para monitorizar sin alterar el material fuente; la creativa aplica una corrección estética para el look final"
+          ],
+          "correctIndex": 3,
+          "explanation": "La LUT de visualización modifica la apariencia para monitorizar señales log sin alterar el archivo original; la LUT creativa introduce una corrección estética. El distractor más cercano confunde roles y sugiere efectos permanentes sobre el material fuente.",
+          "category": "Tratamiento digital de la señal de televisión"
+        },
+        {
+          "planIndex": 18,
+          "conceptId": "measure_vectorscope",
+          "difficulty": "difícil",
+          "questionType": "aplicación",
+          "prompt": "En un vectorscopio, ¿qué indican el ángulo y la distancia al centro de una muestra de color?",
+          "options": [
+            "Ángulo → tono (hue); distancia al centro → saturación (chroma)",
+            "Ángulo → luminancia; distancia → fase de audio",
+            "Ángulo → tiempo de exposición; distancia → nivel de negro",
+            "Ángulo → formato de crominancia; distancia → bit depth"
+          ],
+          "correctIndex": 0,
+          "explanation": "En vectorscopio el ángulo representa el tono (hue) y la distancia al centro la saturación (chroma). Los distractores confunden parámetros de color con luminancia, audio o características de fichero.",
+          "category": "Equipos de medida y control"
+        },
+        {
+          "planIndex": 19,
+          "conceptId": "record_backup_321",
+          "difficulty": "fácil",
+          "questionType": "directa",
+          "prompt": "¿Cuál de las siguientes prácticas corresponde al principio 3‑2‑1 de copia de seguridad?",
+          "options": [
+            "Tres copias de los datos, en al menos dos tipos de soporte diferentes y una copia almacenada fuera del sitio",
+            "Un único RAID de disco en el mismo rack con monitorización constante",
+            "Copia única en la nube sin copias locales",
+            "Hacer backups incrementales sin copias adicionales ni replicación"
+          ],
+          "correctIndex": 0,
+          "explanation": "El principio 3‑2‑1 exige tres copias, dos soportes distintos y una copia fuera del lugar principal. Los otros distractores describen soluciones insuficientes o que no cumplen la separación física y de soporte requerida.",
+          "category": "Grabación y reproducción de vídeo"
+        },
+        {
+          "planIndex": 20,
+          "conceptId": "language_news",
+          "difficulty": "media",
+          "questionType": "compatibilidad",
+          "prompt": "Al editar una noticia destinada a emisión inmediata, ¿qué prioridad operativa debe primar en la coordinación con redacción?",
+          "options": [
+            "Extender la duración del bloque aunque suponga reducir verificación editorial",
+            "Modificar el contenido informativo para ajustar exclusivamente al criterio del editor",
+            "Priorizar efectos gráficos y estilización por encima de la verificación de hechos",
+            "Prioridad informativa: asegurar precisión de locución, totales y recursos dentro del tiempo disponible"
+          ],
+          "correctIndex": 3,
+          "explanation": "En edición de noticias la prioridad es la informativa: coordinar con redacción para garantizar la precisión de la locución, totales y recursos dentro del tiempo disponible. Los distractores anteponen estética o decisiones editoriales no acordadas que pueden comprometer veracidad o tiempos.",
+          "category": "Lenguaje audiovisual y teoría del montaje"
+        }
+      ]
+    },
+    {
       "id": "127",
       "title": "Examen 127",
       "date": "2026-12-02",
