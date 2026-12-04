@@ -1,7 +1,267 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-04",
   "exams": [
+    {
+      "id": "005",
+      "title": "Examen 005",
+      "date": "2026-12-04",
+      "generation": 2,
+      "level": "ALTA / OPOSICIÓN REAL",
+      "timeMinutes": 35,
+      "blocks": [
+        "Señal, Color y Medida",
+        "Avid Media Composer + Interplay / MediaCentral",
+        "EVS LSM Legacy / XT3 / XT-VIA e IPDirector",
+        "Códecs, MXF y XDCAM / Cine Digital",
+        "Adobe After Effects y Photoshop",
+        "Teoría del Montaje y Lenguaje Audiovisual",
+        "Audio Broadcast, Redes IP y Almacenamiento",
+        "Normativa CRTVE, Ley 13/2022, PRL e Igualdad"
+      ],
+      "questions": [
+        {
+          "category": "Señal, Color y Medida",
+          "prompt": "Respecto a SMPTE 274M y SMPTE 296M, señala la opción incorrecta:",
+          "options": [
+            "SMPTE 274M define los formatos de 1920×1080, incluyendo variantes progresivas y entrelazadas.",
+            "SMPTE 296M define 1280×720 con exploración exclusivamente progresiva a distintas tasas.",
+            "SMPTE 296M contempla el formato 720/50i junto a 720/50p para compatibilidad con SDI.",
+            "SMPTE 274M incluye perfiles como 1080/25p y 1080/50i en su catálogo de formatos."
+          ],
+          "correctIndex": 2,
+          "explanation": "SMPTE 274M especifica 1920×1080 (progresivo y entrelazado). SMPTE 296M especifica 1280×720 exclusivamente progresivo. No existe 720 entrelazado; por tanto, afirmar 720/50i en 296M es incorrecto."
+        },
+        {
+          "category": "Señal, Color y Medida",
+          "prompt": "En una interfaz SDI de 10 bits (YCbCr), los niveles legales de vídeo y los códigos de sincronismo TRS se sitúan en:",
+          "options": [
+            "Vídeo legal 64–960; footroom 0–63; headroom 961–1023; TRS en 4–7 y 1016–1019.",
+            "Vídeo legal 16–940; footroom 4–15; headroom 941–1019; TRS en 0–3 y 1020–1023.",
+            "Vídeo legal 16–235; footroom 0–15; headroom 236–255; TRS en 0–3 y 1020–1023.",
+            "Vídeo legal 64–940; footroom 4–63; headroom 941–1019; TRS en 0–3 y 1020–1023."
+          ],
+          "correctIndex": 3,
+          "explanation": "En 10 bits SDI el rango legal es 64–940. Los códigos 0–3 y 1020–1023 están reservados para TRS (EAV/SAV). Los códigos 4–63 (footroom) y 941–1019 (headroom) permiten sobrepasar puntualmente sin invadir TRS."
+        },
+        {
+          "category": "Señal, Color y Medida",
+          "prompt": "Asocie cada norma SDI con su tasa nominal por enlace:",
+          "options": [
+            "SMPTE 259M → 143 Mb/s; SMPTE 292M → 1.483 Gb/s; SMPTE 424M → 2.976 Gb/s; SMPTE ST 2082-1 → 11.4 Gb/s.",
+            "SMPTE 259M → 360 Mb/s; SMPTE 292M → 1.001 Gb/s; SMPTE 424M → 3.000 Gb/s; SMPTE ST 2082-1 → 12.00 Gb/s.",
+            "SMPTE 259M → 270 Mb/s; SMPTE 292M → 1.001 Gb/s; SMPTE 424M → 2.970 Gb/s; SMPTE ST 2082-1 → 11.4 Gb/s.",
+            "SMPTE 259M → 270 Mb/s; SMPTE 292M → 1.485 Gb/s; SMPTE 424M → 2.970 Gb/s; SMPTE ST 2082-1 → 11.88 Gb/s."
+          ],
+          "correctIndex": 3,
+          "explanation": "Las tasas nominales por enlace: 259M (SD-SDI) 270 Mb/s; 292M (HD-SDI) 1.485 Gb/s; 424M (3G-SDI) 2.970 Gb/s; ST 2082-1 (12G-SDI) 11.88 Gb/s."
+        },
+        {
+          "category": "Señal, Color y Medida",
+          "prompt": "En relación con los colores no espectrales, el púrpura/magenta en el diagrama CIE 1931 xy se caracteriza porque:",
+          "options": [
+            "Se identifica en el vectorscopio como una saturación imposible de representar en Rec.709, por definirse fuera del triángulo de gamut.",
+            "Se ubica sobre el locus espectral entre 520 nm y 560 nm y corresponde a una longitud de onda única.",
+            "Se sitúa en la línea de púrpuras que cierra el diagrama entre los extremos rojo y azul, y no corresponde a una única longitud de onda.",
+            "Coincide con el punto blanco de referencia D65 al ser resultado de una mezcla equilibrada de RGB lineal."
+          ],
+          "correctIndex": 2,
+          "explanation": "Los púrpuras/magentas no son colores espectrales; están en la línea de púrpuras que conecta los extremos del locus espectral (rojo y azul). No corresponden a una única longitud de onda."
+        },
+        {
+          "category": "Avid Media Composer + Interplay / MediaCentral",
+          "prompt": "En Avid Media Composer, al pulsar Set Level In/Out en el Audio Mixer con un rango IN–OUT marcado en la secuencia:",
+          "options": [
+            "Ajusta de forma permanente el clip gain de todos los clips de esas pistas en la secuencia completa (GLOBAL).",
+            "Inserta keyframes al inicio y fin del rango en las pistas seleccionadas y aplica un nivel constante dentro del tramo.",
+            "Modifica únicamente el pan de las pistas seleccionadas en el tramo marcado, sin crear keyframes de nivel.",
+            "Aplica un cambio de nivel temporal que solo afecta durante la reproducción y se descarta al parar."
+          ],
+          "correctIndex": 1,
+          "explanation": "Set Level In/Out genera keyframes a la entrada y salida del rango marcado y aplica un nivel constante dentro de ese tramo en las pistas seleccionadas. Global afectaría a toda la secuencia; no es temporal ni modifica solo el pan."
+        },
+        {
+          "category": "Avid Media Composer + Interplay / MediaCentral",
+          "prompt": "En un entorno conectado a Interplay/MediaCentral, al activar Interplay -> Enable Dynamic Relink y reproducir una secuencia inicialmente online a baja resolución:",
+          "options": [
+            "Es obligatorio cerrar y reabrir el proyecto para que la secuencia adopte la media de mayor resolución.",
+            "No tiene efecto si los clips proceden de ingest AMA (Link), siendo necesario consolidar o transcodificar para re-vincular.",
+            "El sistema re-vincula en reproducción a la mejor media disponible según Relink Settings, priorizando la alta resolución si está online, sin alterar los bins.",
+            "Realiza un relink permanente de los clips en los bins, sustituyendo los másters a la mayor resolución disponible."
+          ],
+          "correctIndex": 2,
+          "explanation": "Dynamic Relink actúa en tiempo de reproducción escogiendo el mejor media disponible según la política configurada, sin modificar de forma permanente los enlaces en los bins. No requiere cerrar ni reabrir."
+        },
+        {
+          "category": "Avid Media Composer + Interplay / MediaCentral",
+          "prompt": "En Avid, ¿qué operación es exclusiva de Script view frente a Text y Frame view en los bins?",
+          "options": [
+            "Asignar colores de clip y comentar metadatos descriptivos en columnas personalizadas del bin.",
+            "Anclar líneas de guion a código de tiempo y realizar script-based editing con coincidencia recíproca entre texto y vídeo.",
+            "Ordenar por múltiples columnas y reordenar encabezados personalizados creados por el usuario.",
+            "Mostrar miniaturas con tamaño variable y reproducir en hover directo sobre cada clip del bin."
+          ],
+          "correctIndex": 1,
+          "explanation": "Script view permite vincular texto a TC e interactuar con el vídeo desde el guion (script-based editing). El resto de acciones no son exclusivas de Script view o pertenecen a Frame/Text view."
+        },
+        {
+          "category": "Avid Media Composer + Interplay / MediaCentral",
+          "prompt": "En Media Composer, al definir la interpolación de keyframes de un efecto a Bezier frente a Linear y Spline:",
+          "options": [
+            "Bezier genera transiciones a velocidad constante; Linear crea ease-in y ease-out automáticos; Spline exige ajustar manualmente tangentes por punto.",
+            "Bezier y Spline son equivalentes en suavizado automático; Linear añade control de tangentes independientemente de los keyframes.",
+            "Bezier permite controlar tangentes por keyframe para ajustar la aceleración de entrada/salida; Linear mantiene velocidad constante; Spline suaviza automáticamente sin tangentes editables.",
+            "Bezier solo afecta a propiedades de posición; Linear y Spline se reservan para propiedades de escala y opacidad."
+          ],
+          "correctIndex": 2,
+          "explanation": "Bezier ofrece control de tangentes por keyframe; Linear interpola a velocidad constante; Spline (smoothing automático) suaviza la curva sin control de tangentes explícito por punto."
+        },
+        {
+          "category": "EVS LSM Legacy / XT3 / XT-VIA e IPDirector",
+          "prompt": "En un servidor EVS XT3, al pulsar TAKE en modo PGM+PRV:",
+          "options": [
+            "Se realiza un corte desde el contenido cargado en PRV hacia PGM y se permutan los roles de salida entre PGM y PRV.",
+            "Se realiza un corte de PGM a negro y PRV pasa a previsualización en pausa sin intercambio de roles.",
+            "Se arma el siguiente clip en PRV sin afectar a la salida de PGM, a la espera de una segunda pulsación.",
+            "Se ejecuta una transición MIX de 1 segundo entre PGM y PRV manteniendo los roles de salida."
+          ],
+          "correctIndex": 0,
+          "explanation": "En PGM+PRV, TAKE efectúa CUT del preview a programa y conmuta roles entre PGM y PRV. No aplica MIX ni deja PGM en negro."
+        },
+        {
+          "category": "EVS LSM Legacy / XT3 / XT-VIA e IPDirector",
+          "prompt": "En un XT3 configurado para SuperMotion 3x a 1080i/50, ¿cuántos canales de grabación consume cada cámara de alta velocidad?",
+          "options": [
+            "4 canales de grabación por cámara.",
+            "1 canal de grabación por cámara con buffer ampliado.",
+            "3 canales de grabación por cámara.",
+            "2 canales de grabación por cámara."
+          ],
+          "correctIndex": 2,
+          "explanation": "El modo SuperMotion 3x emplea tres canales de grabación por cámara para gestionar las tres fases de muestreo temporal."
+        },
+        {
+          "category": "EVS LSM Legacy / XT3 / XT-VIA e IPDirector",
+          "prompt": "Durante la reproducción de un clip multicámara con un remoto LSM Legacy, al pulsar una tecla CAM (p. ej., CAM2):",
+          "options": [
+            "Se detiene la reproducción y se carga un clip distinto en el banco asociado a la cámara pulsada.",
+            "Se alterna la reproducción entre avance y retroceso a velocidad un paso por pulsación.",
+            "Se cambia el ángulo solo si el clip está en pausa; en reproducción no tiene efecto por seguridad.",
+            "Se conmuta el ángulo de cámara dentro del mismo Clip ID manteniendo la continuidad temporal y los puntos de marca."
+          ],
+          "correctIndex": 3,
+          "explanation": "En multicámara, las teclas CAM conmutan el ángulo dentro del mismo Clip ID conservando TC y marcas. No carga un clip diferente ni requiere pausa."
+        },
+        {
+          "category": "Códecs, MXF y Equipos XDCAM / Cine Digital",
+          "prompt": "Sobre los soportes Sony Professional Disc, señala la opción incorrecta:",
+          "options": [
+            "PFD-100TLA es un disco de 100 GB de triple capa de escritura única (WORM).",
+            "PFD-128QLW es un disco de 128 GB de cuádruple capa regrabable.",
+            "PFD-23A es un disco de 23 GB de una capa regrabable.",
+            "PFD-50DLA es un disco de 50 GB de doble capa regrabable."
+          ],
+          "correctIndex": 1,
+          "explanation": "PFD-23A (23 GB RE), PFD-50DLA (50 GB RE) y PFD-100TLA (100 GB WORM) son correctos. PFD-128QLW es quad-layer WORM (escritura única), no regrabable."
+        },
+        {
+          "category": "Códecs, MXF y Equipos XDCAM / Cine Digital",
+          "prompt": "Indique la correspondencia correcta entre perfiles Avid DNx y sus características:",
+          "options": [
+            "DNxHD 185x: 8 bits 4:2:2; DNxHR HQX: 12 bits 4:2:2; DNxHR 444: 10 bits 4:4:4.",
+            "DNxHD 185x: 8 bits 4:2:0; DNxHR HQX: 12 bits 4:4:4; DNxHR 444: 10 bits 4:2:2.",
+            "DNxHD 185x: 10 bits 4:2:2; DNxHR HQX: 10 bits 4:2:2; DNxHR 444: 12 bits 4:4:4.",
+            "DNxHD 185x: 10 bits 4:2:0; DNxHR HQX: 10 bits 4:4:4; DNxHR 444: 12 bits 4:2:2."
+          ],
+          "correctIndex": 2,
+          "explanation": "Mapping correcto: DNxHD 185x es la variante 10-bit 4:2:2 de DNxHD 185; DNxHR HQX es 10-bit 4:2:2; DNxHR 444 es 12-bit 4:4:4."
+        },
+        {
+          "category": "Adobe After Effects y Photoshop",
+          "prompt": "En After Effects, al Pre-compose una capa eligiendo “Move all attributes into the new composition”:",
+          "options": [
+            "Se crea una precomp vacía y la capa original mantiene atributos; la opción solo agrupa por organización sin alterar el cálculo.",
+            "Los efectos, máscaras y keyframes (incluidas transformaciones) pasan a la precomp; en la comp actual queda un único layer anidado con transformaciones por defecto.",
+            "Solo se trasladan máscaras y efectos; los keyframes de Transform permanecen en la comp actual para preservar la animación.",
+            "La fuente se anida pero los efectos y keyframes permanecen en la comp actual aplicándose sobre la precomp resultante."
+          ],
+          "correctIndex": 1,
+          "explanation": "“Move all attributes” traslada efectos, máscaras y animación (incluidas Transform) a la nueva comp. La capa resultante en la comp original es un contenedor con transformaciones por defecto."
+        },
+        {
+          "category": "Normativa PRL (Ley 31/1995)",
+          "prompt": "Durante una operación en sala técnica aparece humo y olor a quemado en un rack energizado. El responsable no está localizable. Según la Ley 31/1995, la actuación correcta del trabajador es:",
+          "options": [
+            "Intentar extinguir el fuego con el material disponible y, si no es posible, reanudar la actividad usando mascarilla.",
+            "Interrumpir su actividad y evacuar la zona comunicándolo de inmediato, al existir un riesgo grave e inminente para su seguridad y salud.",
+            "Continuar la tarea hasta recibir autorización expresa del responsable, evitando demoras en la producción.",
+            "Mantener la actividad pero documentar el incidente en el parte diario para su evaluación posterior por el servicio de prevención."
+          ],
+          "correctIndex": 1,
+          "explanation": "La Ley 31/1995 reconoce el derecho de los trabajadores a interrumpir su actividad y abandonar el lugar ante riesgo grave e inminente. No requiere autorización previa ni obliga a intervenir sin formación/equipo."
+        },
+        {
+          "category": "Teoría del Montaje y Lenguaje Audiovisual",
+          "prompt": "Diferencia operativa entre montaje alternado y montaje paralelo en términos de tiempo ficcional y finalidad:",
+          "options": [
+            "El alternado y el paralelo son equivalentes; la denominación depende del soporte (cine vs televisión).",
+            "El alternado hace confluir acciones simultáneas hacia un clímax común; el paralelo yuxtapone acciones de tiempos/espacios distintos para relación temática o conceptual.",
+            "El alternado contrapone líneas temporales no coincidentes para subrayar contraste; el paralelo sincroniza acciones simultáneas que convergen espacialmente.",
+            "Ambos describen acciones no simultáneas; la distinción es solo de ritmo y no de tiempo ficcional."
+          ],
+          "correctIndex": 1,
+          "explanation": "Alternado intercala acciones que convergen simultáneamente; paralelo relaciona acciones no coincidentes en tiempo/espacio para sugerir ideas o temas comunes."
+        },
+        {
+          "category": "Teoría del Montaje y Lenguaje Audiovisual",
+          "prompt": "Respecto al efecto Kuleshov, señala la opción incorrecta:",
+          "options": [
+            "El sentido cambia sin alterar el primer plano, solo variando el plano yuxtapuesto.",
+            "Evidencia que el espectador atribuye significado/emoción al primer plano según el plano de contexto que lo siga o preceda.",
+            "Se considera antecedente y demostración del montaje intelectual desarrollado por Eisenstein.",
+            "Requiere continuidad espacial estricta y raccord de mirada para funcionar adecuadamente."
+          ],
+          "correctIndex": 3,
+          "explanation": "El efecto Kuleshov no depende de la continuidad espacial; su base es la yuxtaposición que modifica la interpretación del mismo rostro/primer plano según el contexto adyacente."
+        },
+        {
+          "category": "Audio Broadcast, Redes IP y Almacenamiento",
+          "prompt": "En contribución de audio por IP, identifique la asignación correcta de funciones entre RTP, RTCP y SIP:",
+          "options": [
+            "RTP y RTCP gestionan señalización; SIP transporta la carga de audio con marcas de tiempo para sincronía.",
+            "RTP transporta el flujo de audio con temporización; RTCP monitoriza/controla estadísticas del flujo; SIP gestiona señalización, establecimiento y liberación de la sesión.",
+            "RTP establece la llamada y negocia códecs; RTCP transporta el audio; SIP realiza control de jitter y latencia.",
+            "RTP encapsula señalización y control; RTCP negocia direcciones; SIP sincroniza reloj entre extremos."
+          ],
+          "correctIndex": 1,
+          "explanation": "RTP lleva la esencia con timestamps; RTCP reporta/controla calidad y participa en sincronía; SIP se ocupa de la señalización de sesión (invitación, negociación, colgado)."
+        },
+        {
+          "category": "Normativa CRTVE (III Convenio)",
+          "prompt": "Según el III Convenio Colectivo de la CRTVE, el tiempo mínimo de permanencia tras un traslado voluntario antes de poder solicitar otro traslado es de:",
+          "options": [
+            "4 años.",
+            "1 año.",
+            "2 años.",
+            "3 años."
+          ],
+          "correctIndex": 2,
+          "explanation": "El Convenio fija en 2 años la permanencia mínima en el nuevo destino antes de poder solicitar un nuevo traslado voluntario."
+        },
+        {
+          "category": "Normativa Igualdad (RTVE / Ley 13/2022)",
+          "prompt": "Sobre el tratamiento informativo de la violencia contra las mujeres en RTVE, señala la opción incorrecta:",
+          "options": [
+            "Evitar el morbo y los detalles que revictimicen; contextualizar con datos contrastados y fuentes especializadas.",
+            "No cuestionar el testimonio con fórmulas insinuantes; emplear lenguaje preciso y respetuoso con perspectiva de género.",
+            "No culpabilizar a la víctima ni relativizar los hechos; no atribuir causas a factores aislados como celos o consumo de alcohol.",
+            "Identificar a menores o familiares víctimas si media autorización de la familia para favorecer la concienciación pública."
+          ],
+          "correctIndex": 3,
+          "explanation": "La identificación de menores está restringida por protección de datos e interés superior del menor; no se justifica por autorizaciones familiares en tratamiento informativo responsable."
+        }
+      ]
+    },
     {
       "id": "004",
       "title": "Examen 004",
