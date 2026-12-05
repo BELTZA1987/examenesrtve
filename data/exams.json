@@ -1,7 +1,265 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "exams": [
+    {
+      "id": "006",
+      "title": "Examen 006",
+      "date": "2026-12-05",
+      "generation": 2,
+      "level": "ALTA / OPOSICIÓN REAL",
+      "timeMinutes": 35,
+      "blocks": [
+        "Examen 006 — Ocupación tipo EMYPA (Edición, Montaje y Procesos Audiovisuales)",
+        "Instrucciones: Lea atentamente cada enunciado. Marque una única opción en cada pregunta.",
+        "Se penalizarán las respuestas incorrectas según las bases. Duración estimada: 35 minutos.",
+        "Este cuadernillo combina preguntas operativas, de diagnóstico y de normativa aplicable a RTVE. Se exige precisión literal en estándares, menús y denominaciones.",
+        "Se han incluido entre 2 y 4 preguntas en las que debe señalar la opción incorrecta. En esas, el enunciado lo indica explícitamente.",
+        "No se permiten dispositivos de consulta ni anotaciones externas."
+      ],
+      "questions": [
+        {
+          "category": "Señal/Color/Medida",
+          "prompt": "Indique, en ese orden, los coeficientes correctos de la señal de luma Y' (NCL) para BT.601 y para BT.709 aplicados sobre R'G'B':",
+          "options": [
+            "BT.601: 0.2125, 0.7154, 0.0721; BT.709: 0.299, 0.587, 0.114",
+            "BT.601: 0.299, 0.590, 0.111; BT.709: 0.2126, 0.7152, 0.0722",
+            "BT.601: 0.2126, 0.7152, 0.0722; BT.709: 0.299, 0.587, 0.114",
+            "BT.601: 0.299, 0.587, 0.114; BT.709: 0.2126, 0.7152, 0.0722"
+          ],
+          "correctIndex": 3,
+          "explanation": "BT.601 (SD) usa 0.299/0.587/0.114; BT.709 (HD) usa 0.2126/0.7152/0.0722. Los redondeos cercanos propuestos no son los valores normalizados."
+        },
+        {
+          "category": "Señal/Color/Medida",
+          "prompt": "En cuantificación componente digital (YCbCr) NCL, señale la opción que describe correctamente los rangos legales y los códigos reservados en 8 y 10 bits:",
+          "options": [
+            "8 bits: Y' 16–240 y Cb/Cr 16–235; 10 bits: Y' 64–960 y Cb/Cr 64–940; códigos TRS: 4–7 y 1016–1019",
+            "8 bits: Y' 0–255 y Cb/Cr 0–255; 10 bits: Y' 0–1023 y Cb/Cr 0–1023; códigos TRS: 0–3 y 1020–1023",
+            "8 bits: Y' 16–235 y Cb/Cr 16–240; 10 bits: Y' 64–960 y Cb/Cr 64–940; códigos TRS: 0–255 y 768–1023",
+            "8 bits: Y' 16–235 y Cb/Cr 16–240; 10 bits: Y' 64–940 y Cb/Cr 64–960; códigos TRS: 0–3 y 1020–1023"
+          ],
+          "correctIndex": 3,
+          "explanation": "En 8 bits: Y' 16–235, Cb/Cr 16–240. En 10 bits: Y' 64–940, Cb/Cr 64–960. Los códigos 0–3 y 1020–1023 están reservados para las palabras de sincronismo TRS."
+        },
+        {
+          "category": "Señal/Color/Medida",
+          "prompt": "En transporte 3G-SDI a 1080p/50 (SMPTE 424M con mapeo 425M), la diferencia operativa entre Level A y Level B es:",
+          "options": [
+            "Level A transmite el cuadro progresivo como un único stream; Level B lo encapsula como dos streams HD-SDI de 1,5 Gb/s multiplexados",
+            "Level A divide la imagen en dos streams 3G gemelos; Level B utiliza un único stream con interleave de muestras",
+            "Level A preserva ANC en ambos enlaces; Level B no transporta ANC en absoluto",
+            "Level A y Level B son idénticos, pero Level B invierte la paridad de línea para compatibilizar con dispositivos antiguos"
+          ],
+          "correctIndex": 0,
+          "explanation": "Level A: un único stream progresivo. Level B: dos streams 1,5G multiplexados (B-DL/DS) que encapsulan el progresivo. No hay inversión de paridad y ambos pueden transportar ANC correctamente."
+        },
+        {
+          "category": "Señal/Color/Medida",
+          "prompt": "En HD-SDI 1,485 Gb/s (SMPTE 292M), un jitter medido de 0,20 UI equivale aproximadamente a:",
+          "options": [
+            "13,5 ns",
+            "1,35 ns",
+            "0,135 ns",
+            "0,90 ns"
+          ],
+          "correctIndex": 2,
+          "explanation": "1 UI es el periodo del bit: 1/1,485e9 ≈ 0,673 ns. El 20% son ≈ 0,135 ns. Confundirlo con 148,5 MHz introduce un error de ×10."
+        },
+        {
+          "category": "Avid Media Composer / Interplay",
+          "prompt": "En Avid Media Composer, las tres señales involucradas en una composición por Key (p. ej., en un Matte Key) se interpretan correctamente como:",
+          "options": [
+            "Fill y Background se combinan por luminancia y el Matte solo atenúa los negros (negro=opaco)",
+            "Fill define la transparencia; Matte/Key aporta el color; Background determina el canal alfa del resultado",
+            "Fill aporta el color de primer plano; Matte/Key define la transparencia (blanco=opaco); Background es la imagen sobre la que se compone",
+            "Background se utiliza como máscara; Matte/Key es el fondo real; Fill es el recorte de luminancia sobrepuesto"
+          ],
+          "correctIndex": 2,
+          "explanation": "Fill es la señal coloreada a componer, el Matte/Key (alfa) define opacidad (blanco=opaco, negro=transparente) y el Background es la capa inferior de la composición."
+        },
+        {
+          "category": "Avid Media Composer / Interplay",
+          "prompt": "En Media Composer, al realizar un Slip sobre un segmento en modo Trim:",
+          "options": [
+            "Se mueve únicamente el punto de salida del segmento dejando fijo el de entrada",
+            "Se desplazan los cortes exteriores adyacentes manteniendo inalterado el contenido del segmento (Slide)",
+            "Se altera la duración de la secuencia aumentando la duración del segmento seleccionado",
+            "Se mueven simultáneamente los puntos de entrada y salida del segmento en sentidos opuestos, quedando fijos los cortes exteriores"
+          ],
+          "correctIndex": 3,
+          "explanation": "Slip cambia el contenido interno (IN/OUT del segmento) sin mover los cortes exteriores ni la duración total. Slide desplaza los cortes exteriores manteniendo el contenido del segmento."
+        },
+        {
+          "category": "Avid Media Composer / Interplay",
+          "prompt": "En Avid, al sincronizar un clip de cámara con un WAV externo mediante Bin -> AutoSync... por Timecode y marcando “Keep Audio on Clip with Video”, el subclip resultante:",
+          "options": [
+            "Descarta el audio del clip de cámara y solo mantiene las pistas mono del WAV",
+            "Duplica todas las pistas de audio (embebidas y WAV) para elección posterior en timeline",
+            "Sustituye el audio del clip de cámara por el del WAV y silencia el audio embebido",
+            "Usa el audio embebido del clip de cámara; el WAV queda referenciado para la sincronía pero no suena en el subclip"
+          ],
+          "correctIndex": 3,
+          "explanation": "“Keep Audio on Clip with Video” mantiene el audio embebido del clip de vídeo en el subclip autosincronizado; el WAV se usa para alinear pero no para reproducir por defecto."
+        },
+        {
+          "category": "EVS LSM / XT",
+          "prompt": "En un control con remoto LSM Legacy, la función AUX CLIP se utiliza para:",
+          "options": [
+            "Operar únicamente en PRV para previsualizar un clip sin afectar al canal PGM",
+            "Convertir una Playlist en un único clip reproducible desde una tecla de usuario",
+            "Reservar un canal de grabación para ingest y protegerlo frente a llamadas desde otros remotos",
+            "Asociar un clip a una tecla auxiliar y lanzarlo directamente al canal PGM activo sin cambiar la selección de banco/página"
+          ],
+          "correctIndex": 3,
+          "explanation": "AUX CLIP asigna un clip a una tecla auxiliar para disparo inmediato en el canal activo, útil en directos sin navegar por bancos/páginas."
+        },
+        {
+          "category": "Códecs / MXF / Cine Digital",
+          "prompt": "En la familia Avid DNxHR, el perfil que permite muestreo 4:4:4 y hasta 12 bits por componente es:",
+          "options": [
+            "DNxHR SQ",
+            "DNxHR 444",
+            "DNxHR HQX",
+            "DNxHD 185x"
+          ],
+          "correctIndex": 1,
+          "explanation": "DNxHR 444 soporta 4:4:4 y hasta 12 bits. HQX es 4:2:2 de 10 bits; DNxHD es familia HD limitada a 4:2:2."
+        },
+        {
+          "category": "Códecs / MXF / Cine Digital",
+          "prompt": "En un paquete DCP estándar para salas de cine, la combinación correcta de espacio/codificación es:",
+          "options": [
+            "Imagen JPEG 2000 intracuadro en CIE XYZ a 12 bits; audio PCM 24 bits 48 kHz/96 kHz",
+            "Imagen JPEG 2000 intracuadro en Rec.709 a 10 bits; audio PCM 24 bits 44,1 kHz",
+            "Imagen ProRes 422 HQ en Rec.2020 a 10 bits; audio PCM 16 bits 44,1 kHz",
+            "Imagen MPEG-2 Long GOP en Rec.709 a 8 bits; audio AC-3 384 kbps"
+          ],
+          "correctIndex": 0,
+          "explanation": "El DCP usa JPEG 2000 intracuadro en CIE XYZ (12 bits). El audio es PCM 24 bits (48/96 kHz). Rec.709, ProRes o MPEG-2 no son correctos para DCP."
+        },
+        {
+          "category": "After Effects / Photoshop",
+          "prompt": "En After Effects, al Pre-compose eligiendo “Leave all attributes in [comp actual]” sobre varias capas seleccionadas:",
+          "options": [
+            "Se traslada todo (efectos y transformaciones) a la nueva precomp y la comp original queda con un layer limpio",
+            "Las capas se anidan sin crear nueva composición y los efectos se convierten en Capas de ajuste",
+            "Se fusionan las capas en un único sólido con los efectos horneados",
+            "Se crea una precomp con las capas dentro, pero los efectos y transformaciones permanecen aplicados en la comp original sobre el nuevo layer precomp"
+          ],
+          "correctIndex": 3,
+          "explanation": "“Leave all attributes” mete las capas en una nueva comp, dejando efectos/transformaciones en la comp padre aplicados al layer precomp resultante."
+        },
+        {
+          "category": "After Effects / Photoshop",
+          "prompt": "En After Effects, una Capa de ajuste y un Objeto nulo se diferencian operativamente en que:",
+          "options": [
+            "La Capa de ajuste solo actúa sobre 3D y el Objeto nulo únicamente sobre 2D",
+            "La Capa de ajuste aplica efectos de forma no destructiva a todas las capas por debajo; el Objeto nulo no afecta píxeles y se usa para jerarquía/parenting",
+            "La Capa de ajuste sirve para parenting y no altera el render; el Objeto nulo aplica gradaciones a capas inferiores",
+            "Ambas afectan directamente a los píxeles subyacentes, pero el nulo no admite máscaras"
+          ],
+          "correctIndex": 1,
+          "explanation": "La Capa de ajuste propaga efectos a lo que tiene debajo; el Objeto nulo es un contenedor sin píxeles útil para controles/parenting."
+        },
+        {
+          "category": "Teoría del Montaje y Lenguaje",
+          "prompt": "En continuidad clásica, ¿qué decisión evita un Jump Cut al cambiar de plano dentro de un mismo eje de acción?",
+          "options": [
+            "Aplicar un Match Cut por semejanza formal sin cambiar la posición de cámara",
+            "Mantener ángulo y escala idénticos para reforzar la continuidad",
+            "Insertar una elipsis mínima sin variar el punto de vista",
+            "Variar el ángulo de cámara al menos 30º o modificar significativamente la escala del plano"
+          ],
+          "correctIndex": 3,
+          "explanation": "La regla de 30º/variación de escala evita microcortes perceptivos (jump cuts) manteniendo continuidad aceptable."
+        },
+        {
+          "category": "Teoría del Montaje y Lenguaje",
+          "prompt": "Relacione el tipo de montaje de Eisenstein con su definición correcta:",
+          "options": [
+            "Intelectual: yuxtaposición que genera una idea abstracta; Armónico: síntesis de métricas/ritmos/tonos; Tonal: basado en la carga emocional del plano",
+            "Intelectual: por continuidad de movimiento; Armónico: suma de efectos sonoros; Tonal: por correspondencias de eje",
+            "Rítmico: por intensidad tonal de luz/color; Tonal: por compases métricos; Armónico: corte al tempo del diálogo",
+            "Métrico: atendiendo solo a la duración objetiva pero según el contenido emocional; Rítmico: estrictamente a un compás musical; Intelectual: sobre cambios de luminosidad"
+          ],
+          "correctIndex": 0,
+          "explanation": "Eisenstein distinguió: Métrico (duración objetiva), Rítmico (duración + movimiento), Tonal (carga emocional), Armónico (síntesis) e Intelectual (idea por yuxtaposición). La opción correcta ubica tres de ellos con precisión."
+        },
+        {
+          "category": "Audio/Redes/Almacenamiento",
+          "prompt": "Respecto a niveles RAID, señale la opción incorrecta:",
+          "options": [
+            "RAID 0 ofrece alta tolerancia a fallos manteniendo bajo el coste de almacenamiento",
+            "RAID 5 tolera la caída de un único disco; RAID 6 tolera la de dos",
+            "RAID 10 combina espejo y striping, ofreciendo buen rendimiento y tolerancia a múltiples fallos no coincidentes por par",
+            "RAID 6 penaliza más la escritura que RAID 5 por doble paridad"
+          ],
+          "correctIndex": 0,
+          "explanation": "RAID 0 no tiene tolerancia a fallos. El resto son afirmaciones correctas: RAID 5 (1 disco), RAID 6 (2 discos), RAID 10 (espejo+striping) y mayor coste en escritura para RAID 6."
+        },
+        {
+          "category": "Prevención de Riesgos Laborales (aplicada al puesto)",
+          "prompt": "En un puesto de edición PVD, ¿qué combinación es adecuada para reducir riesgo musculoesquelético y fatiga visual?",
+          "options": [
+            "Pantalla a 30 cm; borde superior muy por encima de los ojos; silla baja para forzar flexión lumbar",
+            "Silla sin apoyo lumbar; teclado alto para elevar hombros; pausas cada 4 horas",
+            "Distancia >100 cm; pantalla inclinada hacia arriba; muñecas en extensión sostenida",
+            "Distancia a pantalla 50–70 cm; borde superior a la altura de los ojos o ligeramente por debajo; espalda apoyada y codos en ángulo ~90º"
+          ],
+          "correctIndex": 3,
+          "explanation": "Buenas prácticas: 50–70 cm, línea de visión ligeramente descendente, apoyo lumbar, codos ~90º. El resto induce sobrecargas."
+        },
+        {
+          "category": "Ley 13/2022 / Igualdad (criterios RTVE)",
+          "prompt": "Sobre el tratamiento informativo de la violencia contra las mujeres en RTVE, señala la opción incorrecta:",
+          "options": [
+            "Contextualizar con datos y enfoque de derechos, evitando estereotipos y el sensacionalismo",
+            "No difundir datos que permitan identificar a víctimas o menores y evitar imágenes de recurso que revictimicen",
+            "Priorizar el relato del agresor, aunque sea anónimo y sin contraste, para asegurar la “neutralidad” del tratamiento",
+            "Evitar titulares o enfoques que banalicen o romantizen el delito (p. ej., “crimen pasional”)"
+          ],
+          "correctIndex": 2,
+          "explanation": "La guía RTVE desaconseja morbo, estereotipos y relatos sin contraste del agresor. La opción 3 es contraria a los criterios profesionales y deontológicos."
+        },
+        {
+          "category": "Constitución Española (art. 20)",
+          "prompt": "En relación con el artículo 20 de la Constitución Española, identifique la afirmación correcta:",
+          "options": [
+            "La veracidad es exigible a la libertad de expresión, no a la libertad de información",
+            "Se prohíbe la censura previa y el secuestro de publicaciones solo puede acordarse mediante resolución judicial",
+            "La cláusula de conciencia se aplica exclusivamente a funcionarios públicos, no a periodistas",
+            "El secreto profesional de los periodistas no está reconocido en la Constitución"
+          ],
+          "correctIndex": 1,
+          "explanation": "El art. 20 CE prohíbe la censura previa y reserva el secuestro a resolución judicial. Reconoce secreto profesional y cláusula de conciencia de los periodistas; la veracidad se predica de la información."
+        },
+        {
+          "category": "Prevención de Riesgos Laborales (Ley 31/1995)",
+          "prompt": "Ante un riesgo grave e inminente no controlado (p. ej., chisporroteo y olor a quemado en un rack energizado), según la Ley 31/1995 el trabajador:",
+          "options": [
+            "Solo puede cesar la actividad previa autorización escrita del mando intermedio",
+            "Puede interrumpir la actividad y abandonar el lugar, informando lo antes posible, sin perjuicio disciplinario",
+            "Debe continuar la tarea hasta recibir instrucción expresa del responsable de PRL",
+            "Debe intentar sofocar el incidente con medios disponibles antes de abandonar el puesto"
+          ],
+          "correctIndex": 1,
+          "explanation": "Art. 21 LPRL: derecho a interrumpir la actividad y abandonar el lugar ante riesgo grave e inminente, comunicándolo, sin sanción."
+        },
+        {
+          "category": "Señal/Color/Medida (HDR)",
+          "prompt": "En un máster HDR10 basado en PQ (ST 2084), la afirmación correcta es:",
+          "options": [
+            "HLG es una curva de visualización absoluta y PQ una OETF relativa del sistema de cámara",
+            "PQ es una EOTF absoluta en nits; MaxCLL es el pico de luminancia por fotograma del contenido y MaxFALL el promedio máximo por fotograma",
+            "HLG y PQ requieren ambos metadatos estáticos de mastering para funcionar",
+            "PQ es relativa a la escena y no codifica luminancia absoluta; MaxFALL describe el brillo del monitor de referencia"
+          ],
+          "correctIndex": 1,
+          "explanation": "PQ (ST 2084) codifica luminancia absoluta (nits). MaxCLL/MaxFALL son descriptores del contenido. HLG es relativa a la escena y no exige metadatos estáticos."
+        }
+      ]
+    },
     {
       "id": "005",
       "title": "Examen 005",
