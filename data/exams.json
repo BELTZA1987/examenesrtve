@@ -1,7 +1,267 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "exams": [
+    {
+      "id": "007",
+      "title": "Examen 007",
+      "date": "2026-12-06",
+      "generation": 2,
+      "level": "ALTA / OPOSICIÓN REAL (CRTVE – EMYPA)",
+      "timeMinutes": 35,
+      "blocks": [
+        "Señal, Color y Medida",
+        "Avid Media Composer + Interplay/MediaCentral",
+        "EVS LSM/XT3/XT-VIA + IPDirector",
+        "Códecs, MXF y XDCAM/Cine Digital",
+        "Adobe After Effects y Photoshop",
+        "Teoría del Montaje y Lenguaje Audiovisual",
+        "Audio Broadcast, Redes IP y Almacenamiento",
+        "Normativa: III Convenio CRTVE, Ley 13/2022, Igualdad y PRL"
+      ],
+      "questions": [
+        {
+          "category": "Señal, Color y Medida",
+          "prompt": "En 3G‑SDI (SMPTE 424M, 2,970 Gb/s), un jitter medido de 0,25 UI equivale aproximadamente a:",
+          "options": [
+            "673 ps",
+            "168 ps",
+            "84 ps",
+            "34 ps"
+          ],
+          "correctIndex": 2,
+          "explanation": "En 3G‑SDI (2,970 Gb/s) el periodo de bit (1 UI) ≈ 1/2,97e9 ≈ 336,7 ps. Un 25% de UI son ≈ 84,2 ps. 168 ps correspondería a 0,5 UI; 673 ps es 1 UI de 1,485 Gb/s; 34 ps no corresponde a fracciones estándar aquí."
+        },
+        {
+          "category": "Señal, Color y Medida",
+          "prompt": "Para BT.709 (luma NCL sobre R’G’B’), la combinación correcta de coeficientes es:",
+          "options": [
+            "Y’ = 0,2126 R’ + 0,7152 G’ + 0,0722 B’",
+            "Y’ = 0,2627 R’ + 0,6780 G’ + 0,0593 B’",
+            "Y = 0,2126 R + 0,7152 G + 0,0722 B",
+            "Y’ = 0,299 R’ + 0,587 G’ + 0,114 B’"
+          ],
+          "correctIndex": 0,
+          "explanation": "BT.709 (NCL) define Y’ = 0,2126 R’ + 0,7152 G’ + 0,0722 B’. Los coeficientes 0,299/0,587/0,114 son de BT.601; 0,2627/0,6780/0,0593 de BT.2020; la última opción es lineal (RGB sin gamma)."
+        },
+        {
+          "category": "Señal, Color y Medida",
+          "prompt": "Respecto a modulación en sistemas de difusión y cable, señala la opción incorrecta:",
+          "options": [
+            "DVB‑T/T2 emplea COFDM con intervalos de guarda para robustez en multitrayecto.",
+            "DVB‑C emplea esquemas QAM (p. ej., 64/256 QAM) en redes de cable.",
+            "La menor tolerancia de QAM a ecos motivó el uso de COFDM en DVB‑T.",
+            "El sistema PAL analógico difundía la señal de vídeo por RF usando QAM en UHF."
+          ],
+          "correctIndex": 3,
+          "explanation": "En PAL analógico la RF de vídeo se modulaba en AM vestigial (y el audio en FM). La crominancia en banda base sí usa QAM, pero la difusión RF no era QAM. El resto describe correctamente DVB‑C (QAM) y DVB‑T/T2 (COFDM)."
+        },
+        {
+          "category": "Señal, Color y Medida",
+          "prompt": "Sobre PQ (ST 2084) y HLG (ARIB STD‑B67), identifica la afirmación correcta:",
+          "options": [
+            "HLG fija un pico de 1000 nits y PQ no define un pico máximo.",
+            "Ambas son referenciadas a escena y emplean metadatos estáticos de forma obligatoria.",
+            "HLG es referenciado a escena y no requiere metadatos estáticos; PQ es referenciado a pantalla y define luminancia absoluta en nits.",
+            "PQ es referenciado a escena y requiere metadatos estáticos; HLG es referenciado a pantalla con nits absolutos."
+          ],
+          "correctIndex": 2,
+          "explanation": "PQ es display‑referred y define nits absolutos (hasta 10.000 nits); HLG es scene‑referred y puede funcionar sin metadatos estáticos. Las otras opciones invierten o inventan requisitos."
+        },
+        {
+          "category": "Avid Media Composer + Interplay/MediaCentral",
+          "prompt": "En Avid Media Composer, en modo Trim realizando un Slip sobre un segmento (rodillos interiores amarillos), el resultado es:",
+          "options": [
+            "Se extienden simultáneamente cabeza y cola del segmento alterando la duración total de la secuencia.",
+            "Varían los puntos de IN/OUT del contenido del segmento sin alterar su posición ni su duración en la secuencia.",
+            "Se desplaza el segmento completo a izquierda/derecha ajustando los cortes adyacentes sin modificar su contenido.",
+            "Se insertan fotogramas congelados a ambos lados del segmento para mantener la continuidad."
+          ],
+          "correctIndex": 1,
+          "explanation": "Slip cambia el contenido expuesto (IN/OUT internos) manteniendo posición y duración del segmento. Slide mueve el segmento sin cambiar su contenido. Extender cabeza/cola altera duración (no es Slip)."
+        },
+        {
+          "category": "Avid Media Composer + Interplay/MediaCentral",
+          "prompt": "En un bin, al seleccionar cuatro clips de cámara con audio y un archivo WAV externo y ejecutar Bin -> AutoSync... por Waveform Analysis marcando “Create Group Clips”:",
+          "options": [
+            "Se crea un Multichannel Clip sin sufijo y con mezcla automática de todos los audios.",
+            "Se produce un Group Clip pero Avid descarta el WAV, ya que solo agrupa vídeo.",
+            "Se genera un Group Clip con sufijo (Grp) cuyo audio por defecto procede del WAV.",
+            "Se generan cinco Subclips independientes sin agrupación multicámara."
+          ],
+          "correctIndex": 2,
+          "explanation": "AutoSync por forma de onda con múltiples fuentes y la opción “Create Group Clips” crea un Group Clip (sufijo (Grp)); al incluir un WAV externo, por defecto se usa como fuente de audio del grupo."
+        },
+        {
+          "category": "Avid Media Composer + Interplay/MediaCentral",
+          "prompt": "Con Command Palette en modo Active Palette y el foco en el monitor de Grabación, al pulsar el botón Add Edit:",
+          "options": [
+            "Se crea un corte únicamente en el monitor Fuente, sin afectar a la secuencia.",
+            "Se abre directamente el Effect Editor sin insertar cortes.",
+            "Se añade un marcador naranja en el bin activo manteniendo la secuencia intacta.",
+            "Se inserta un punto de edición en todas las pistas activas de la secuencia en el fotograma actual."
+          ],
+          "correctIndex": 3,
+          "explanation": "Active Palette aplica la orden directamente; Add Edit inserta un corte en las pistas activas de la secuencia en la posición del monitor de Grabación."
+        },
+        {
+          "category": "Avid Media Composer + Interplay/MediaCentral",
+          "prompt": "En Avid, la opción Set Bin Display -> Show Reference Clips:",
+          "options": [
+            "Bloquea el bin en modo solo lectura hasta cerrar y volver a abrir.",
+            "Muestra en el bin los master clips utilizados por el elemento seleccionado (p. ej., una secuencia), incluso si no residían en ese bin.",
+            "Oculta de la vista todos los clips que están offline para facilitar el relink.",
+            "Restringe la vista a elementos que comparten el mismo Tape Name del clip seleccionado."
+          ],
+          "correctIndex": 1,
+          "explanation": "Show Reference Clips añade al bin los master clips referenciados por el ítem seleccionado. Show Media Relatives muestra items relacionados por media, no solo por Tape. Las otras opciones no describen esta función."
+        },
+        {
+          "category": "EVS LSM/XT3/XT‑VIA + IPDirector",
+          "prompt": "En un remoto LSM Legacy, el T‑Bar en modo Shuttle controla la velocidad en el rango:",
+          "options": [
+            "De 0% a +100% con punto muerto en +10%.",
+            "De −200% a +200% con punto muerto en 0%.",
+            "De −100% a +100% con punto muerto en 0%.",
+            "De −50% a +200% con punto muerto en +50%."
+          ],
+          "correctIndex": 2,
+          "explanation": "En Shuttle el T‑Bar es bipolar (−100%…+100%) con 0% como punto muerto. Los otros rangos no corresponden al comportamiento estándar del LSM."
+        },
+        {
+          "category": "EVS LSM/XT3/XT‑VIA + IPDirector",
+          "prompt": "Para lanzar desde IPDirector una Timeline con previsualización y programa (operación PGM+PRV) sobre un XT3/XT‑VIA, el número mínimo de canales de salida libres requeridos en el servidor es:",
+          "options": [
+            "Uno: la Timeline conmuta internamente PRV/PGM en el mismo canal.",
+            "Cuatro: dos por cada salida estéreo.",
+            "Tres: dos para vídeo y uno exclusivo para audio.",
+            "Dos: uno asignado a PRV y otro a PGM."
+          ],
+          "correctIndex": 3,
+          "explanation": "La operación PGM+PRV requiere al menos dos salidas (players) distintas en el servidor para previsualizar y lanzar a programa de forma independiente."
+        },
+        {
+          "category": "Códecs, MXF y XDCAM/Cine Digital",
+          "prompt": "En XDCAM HD422 a 50i (25 fps), la longitud de GOP nominal utilizada por MPEG‑2 suele ser:",
+          "options": [
+            "Variable entre 9 y 12 según la escena.",
+            "12 fotogramas (GOP de 12).",
+            "13 fotogramas (GOP de 13).",
+            "15 fotogramas (GOP de 15)."
+          ],
+          "correctIndex": 1,
+          "explanation": "En 25 fps la práctica habitual es GOP de 12; en 29,97 fps es GOP de 15. Las opciones 13 y variable no describen el patrón nominal del perfil 50i."
+        },
+        {
+          "category": "Códecs, MXF y XDCAM/Cine Digital",
+          "prompt": "Para un máster UHD 3840×2160p/50 en Avid a 4:2:2 y 10 bits, el perfil DNxHR apropiado es:",
+          "options": [
+            "DNxHR 444",
+            "DNxHR HQ",
+            "DNxHR SQ",
+            "DNxHR HQX"
+          ],
+          "correctIndex": 3,
+          "explanation": "DNxHR HQX es el perfil 4:2:2 de 10 bits para UHD. HQ/SQ son 8 bits y 4:2:2; 444 es 12 bits y 4:4:4."
+        },
+        {
+          "category": "Adobe After Effects y Photoshop",
+          "prompt": "En relación con plugins habituales:",
+          "options": [
+            "Mocha crea LUTs; Saber crea proxys; Sapphire implementa códecs DNx.",
+            "Mocha es un rotoscopio automático; Saber es un corrector de color; Sapphire es un motor de render externo.",
+            "Mocha realiza tracking planar; Saber genera haces/energía; Sapphire es un paquete de efectos de terceros.",
+            "Mocha es un generador de destellos; Saber es un rastreador 3D; Sapphire es un codificador MXF."
+          ],
+          "correctIndex": 2,
+          "explanation": "Mocha (tracking planar), Saber (generador de haces/energía), Sapphire (colección de efectos). Las demás asociaciones no corresponden a sus funciones."
+        },
+        {
+          "category": "Adobe After Effects y Photoshop",
+          "prompt": "Sobre máscaras de capa en Photoshop, señala la opción incorrecta:",
+          "options": [
+            "Pueden invertirse y vincularse/desvincularse de la capa para mover solo la máscara.",
+            "Una máscara puede ajustarse con niveles/curvas para refinar transiciones sin alterar la imagen base.",
+            "Permiten ocultar/mostrar píxeles de forma no destructiva mediante escala de grises.",
+            "Al borrar con la herramienta Borrador se obtiene el mismo resultado no destructivo que con la máscara."
+          ],
+          "correctIndex": 3,
+          "explanation": "El Borrador elimina píxeles de forma destructiva; la máscara de capa es el método no destructivo. El resto describe usos reales de máscaras."
+        },
+        {
+          "category": "Teoría del Montaje y Lenguaje Audiovisual",
+          "prompt": "El corte en movimiento (match on action) se caracteriza porque:",
+          "options": [
+            "Reduce intencionadamente la continuidad temporal para generar tensión por salto.",
+            "Solo es válido si ambos planos comparten exactamente la misma focal y encuadre.",
+            "Exige que la duración total de la secuencia no varíe tras el corte.",
+            "Oculta la discontinuidad del corte al continuar una misma acción a través de dos planos."
+          ],
+          "correctIndex": 3,
+          "explanation": "Match on action encadena planos distintos haciendo coincidir una acción para suavizar/ocultar el corte. No es un jump cut, no obliga a misma focal/encuadre ni a mantener duración global."
+        },
+        {
+          "category": "Teoría del Montaje y Lenguaje Audiovisual",
+          "prompt": "En el cine de Hitchcock, un MacGuffin es:",
+          "options": [
+            "Un elemento que motiva la acción de los personajes pero carece de relevancia intrínseca para el espectador.",
+            "La resolución inesperada de un conflicto por intervención externa ajena a la lógica interna.",
+            "La repetición de un motivo sonoro o visual asociado a un personaje para reforzar su identidad.",
+            "El punto de mayor tensión dramática inmediatamente antes del desenlace."
+          ],
+          "correctIndex": 0,
+          "explanation": "MacGuffin: motor de la trama relevante para los personajes pero de escasa importancia intrínseca para el espectador. Las otras opciones describen deus ex machina, leitmotiv y clímax."
+        },
+        {
+          "category": "Audio Broadcast, Redes IP y Almacenamiento",
+          "prompt": "Identifica la asociación correcta entre tipo de filtro y su función principal en procesado de audio:",
+          "options": [
+            "Shelving alto atenúa o realza frecuencias por encima de fc; paso banda deja pasar una banda central; notch suprime una banda estrecha.",
+            "Shelving alto crea una campana alrededor de fc; paso banda atenúa la banda central; notch mejora la inteligibilidad amplificando medios.",
+            "Shelving alto deja pasar solo las frecuencias altas; paso banda atenúa todo por encima de fc; notch realza el tono fundamental.",
+            "Shelving bajo suprime completamente las frecuencias graves; paso banda corta dos bandas; notch refuerza los armónicos."
+          ],
+          "correctIndex": 0,
+          "explanation": "Un shelving alto ajusta ganancia por encima de la fc; un paso banda transmite una región central; un notch (band‑stop estrecho) atenúa selectivamente una banda.”},{"
+        },
+        {
+          "category": "Normativa: Igualdad (RTVE)",
+          "prompt": "Sobre los criterios de tratamiento informativo de la violencia contra las mujeres en RTVE, señala la opción incorrecta:",
+          "options": [
+            "Contextualizar los hechos con datos y emplear lenguaje preciso, evitando estereotipos.",
+            "Evitar enfoques justificativos del agresor y eliminar cualquier referencia culpabilizadora hacia la víctima.",
+            "No incurrir en sensacionalismo ni morbo y preservar la intimidad de las víctimas y su entorno.",
+            "Identificar a la víctima con nombre completo y domicilio para reforzar la transparencia informativa."
+          ],
+          "correctIndex": 3,
+          "explanation": "La Guía de RTVE exige preservar la intimidad y no identificar datos personales innecesarios de víctimas. El resto de pautas son correctas (no morbo, no culpabilizar, contextualizar)."
+        },
+        {
+          "category": "Normativa: Ley 13/2022, General de Comunicación Audiovisual",
+          "prompt": "En relación con la Ley 13/2022, General de Comunicación Audiovisual, indica la afirmación correcta:",
+          "options": [
+            "Sustituye la supervisión de la CNMC por un sistema exclusivo de autorregulación sin control externo.",
+            "Refuerza las obligaciones de accesibilidad (subtitulado, audiodescripción y lengua de signos) para prestadores, con seguimiento regulatorio.",
+            "Autoriza a RTVE la emisión de publicidad comercial en sus canales lineales en régimen general.",
+            "Deroga el sistema de financiación de RTVE establecido en la Ley 8/2009."
+          ],
+          "correctIndex": 1,
+          "explanation": "La Ley 13/2022 consolida y desarrolla obligaciones de accesibilidad sujetas a supervisión (CNMC). No deroga la Ley 8/2009, no restablece publicidad comercial general en RTVE, ni elimina el control regulatorio."
+        },
+        {
+          "category": "Normativa: PRL (Ley 31/1995)",
+          "prompt": "Respecto a los principios de la acción preventiva del art. 15 de la Ley 31/1995, señala la opción incorrecta:",
+          "options": [
+            "La aceptación voluntaria del riesgo por el trabajador atenúa la obligación empresarial de prevenir.",
+            "Adaptar el trabajo a la persona, especialmente en la concepción de los puestos.",
+            "Sustituir lo peligroso por lo que entrañe poco o ningún peligro siempre que sea técnicamente posible.",
+            "Combatir los riesgos en su origen y priorizar la protección colectiva sobre la individual."
+          ],
+          "correctIndex": 0,
+          "explanation": "La aceptación del riesgo por el trabajador no exime ni atenúa la obligación preventiva del empresario. Las otras opciones reproducen principios del art. 15 (origen, adaptación, sustitución, protección colectiva)."
+        }
+      ]
+    },
     {
       "id": "006",
       "title": "Examen 006",
