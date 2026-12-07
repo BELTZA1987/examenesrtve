@@ -1,7 +1,267 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "exams": [
+    {
+      "id": "008",
+      "title": "Examen 008",
+      "date": "2026-12-07",
+      "generation": 2,
+      "level": "ALTA / OPOSICIÓN REAL",
+      "timeMinutes": 35,
+      "blocks": [
+        "Señal, Color y Medida (4)",
+        "Avid Media Composer + Interplay/MediaCentral (4)",
+        "EVS LSM Legacy / XT3 / XT-VIA e IPDirector (3)",
+        "Códecs, MXF y XDCAM / Cine Digital (2)",
+        "Adobe After Effects y Photoshop (2)",
+        "Lenguaje audiovisual y teoría del montaje (2)",
+        "Audio Broadcast, Redes IP y Almacenamiento (1)",
+        "III Convenio CRTVE, Ley 13/2022 e Igualdad (2)"
+      ],
+      "questions": [
+        {
+          "category": "Señal, Color y Medida",
+          "prompt": "Según las leyes de Grassmann aplicadas a la mezcla aditiva RGB en sistemas de televisión, identifica la afirmación correcta:",
+          "options": [
+            "La respuesta visual a una mezcla es la suma ponderada de las contribuciones de cada primario, permitiendo metamerismo bajo igual estímulo tricromático.",
+            "Las componentes no se combinan si se solapan espectralmente en parte del visible.",
+            "Las ponderaciones de los primarios no pueden adoptar valores negativos en ninguna formulación.",
+            "El color resultante depende del camino de mezcla y no es lineal con la suma de primarios."
+          ],
+          "correctIndex": 0,
+          "explanation": "Las leyes de Grassmann establecen la aditividad de las sensaciones de color: la respuesta a una mezcla es la suma ponderada de las respuestas a los estímulos componentes. Esto permite metamerismo (distintos espectros que producen la misma tripleta). En formulaciones de igualación de color, pueden aparecer coeficientes negativos (primarios imaginarios); por tanto, negar esta posibilidad es incorrecto."
+        },
+        {
+          "category": "Señal, Color y Medida",
+          "prompt": "En 12G‑SDI (SMPTE ST 2082, 11,88 Gb/s), un jitter aleatorio de 0,10 UI equivale aproximadamente a:",
+          "options": [
+            "1,68 ns",
+            "0,84 ps",
+            "8,4 ps",
+            "84 ps"
+          ],
+          "correctIndex": 2,
+          "explanation": "El periodo de bit en 11,88 Gb/s es ~84,2 ps. Un jitter de 0,10 UI corresponde a 0,10 × 84,2 ps ≈ 8,4 ps."
+        },
+        {
+          "category": "Señal, Color y Medida",
+          "prompt": "Distingue correctamente entre la obtención de luma en sistemas de luma constante (CL) y luminancia no constante (NCL) en BT.709:",
+          "options": [
+            "CL calcula Y a partir de RGB antes de la corrección gamma, y NCL lo hace después de la corrección gamma.",
+            "CL calcula Y antes del submuestreo 4:2:2, y NCL lo hace después del submuestreo.",
+            "CL calcula Y después de la cuantificación a 10 bits, y NCL lo hace antes de la cuantificación.",
+            "CL calcula Y a partir de RGB después de la corrección gamma, y NCL lo hace antes de la corrección gamma."
+          ],
+          "correctIndex": 0,
+          "explanation": "En CL, la luminancia Y se obtiene a partir de RGB lineal (antes de aplicar la curva gamma). En NCL, la luma Y' se obtiene a partir de R'G'B' (tras gamma). BT.709 usa NCL en la cadena digital estándar."
+        },
+        {
+          "category": "Señal, Color y Medida",
+          "prompt": "En un múltiplex DVB‑C, al pasar de 64‑QAM a 256‑QAM manteniendo symbol rate y FEC, la consecuencia técnica es:",
+          "options": [
+            "Mejora el alcance a igual potencia gracias a la mayor separación entre niveles.",
+            "Aumenta la eficiencia espectral pero exige mayor relación C/N en recepción.",
+            "Reduce el número de niveles de amplitud necesarios en el demodulador.",
+            "Disminuye el bitrate útil manteniendo la misma robustez frente a ruido."
+          ],
+          "correctIndex": 1,
+          "explanation": "A mayor orden de QAM (256 frente a 64) se incrementa la eficiencia espectral (más bits/símbolo) pero se reduce la robustez: se requiere mayor C/N para mantener BER/FER."
+        },
+        {
+          "category": "Avid Media Composer e Interplay/MediaCentral",
+          "prompt": "En Avid Media Composer, con un rango IN–OUT marcado en la secuencia y usando el Audio Mixer, ¿cuál es la asignación correcta de funciones?",
+          "options": [
+            "Set Level/Pan In/Out escribe keyframes solo dentro del rango; Set Level/Pan Global ajusta nivel/pan del segmento o pista según el modo activo.",
+            "Ambas funciones siempre escriben keyframes en toda la secuencia y no respetan el rango IN–OUT.",
+            "Set Level/Pan Global escribe keyframes dentro del rango; Set Level/Pan In/Out aplica el cambio a toda la pista sin keyframes.",
+            "Set Level/Pan In/Out solo actúa si la pista está en Solo; Set Level/Pan Global requiere pistas desactivadas para aplicarse."
+          ],
+          "correctIndex": 0,
+          "explanation": "Set Level/Pan In/Out automatiza (keyframes) dentro del rango marcado; Set Level/Pan Global aplica un ajuste directo según se esté en Clip/Track y en Level/Pan, sin escribir keyframes por rango."
+        },
+        {
+          "category": "Avid Media Composer e Interplay/MediaCentral",
+          "prompt": "Con el foco en el monitor de Grabación y el cursor sobre un segmento de la secuencia, al ejecutar Clip -> Find Bin:",
+          "options": [
+            "Se abre el bin activo más reciente y se crean marcadores coincidentes en todos los clips con el mismo timecode.",
+            "Se abre el bin que contiene el master clip fuente y este queda resaltado.",
+            "Se abre el bin de la secuencia y se selecciona el subclip con los puntos de edición actuales.",
+            "No sucede nada si el material está online; solo funciona con clips offline."
+          ],
+          "correctIndex": 1,
+          "explanation": "Find Bin localiza el master clip fuente del segmento y abre/resalta su bin. No crea subclips ni depende del estado online/offline."
+        },
+        {
+          "category": "Avid Media Composer e Interplay/MediaCentral",
+          "prompt": "Al activar Toggle Multicam en el monitor de Grabación sobre una secuencia agrupada multicámara, el comportamiento correcto es:",
+          "options": [
+            "Se crea automáticamente un nuevo bin con subclips por cada ángulo seleccionado en tiempo real.",
+            "La cuadrícula aparece solo en el monitor Fuente y no se registran cambios al conmutar.",
+            "El monitor de Grabación muestra los ángulos en cuadrícula y los cortes quedan registrados al conmutar por clic/teclas CAM.",
+            "Únicamente se alterna el ángulo activo sin visualización en mosaico ni registro de cortes."
+          ],
+          "correctIndex": 2,
+          "explanation": "Toggle Multicam habilita la vista en mosaico en el monitor de Grabación y permite conmutar ángulos grabando los cortes en la secuencia."
+        },
+        {
+          "category": "Avid Media Composer e Interplay/MediaCentral",
+          "prompt": "Se han transcodificado rushes H.264 a DNxHR manteniendo el metadato Source File. Para reconformar la secuencia a los originales H.264 por nombre de archivo, la configuración apropiada en Relink es:",
+          "options": [
+            "Relink by Duration y por tamaño de fotograma; desactivar todos los criterios de nombre.",
+            "Relink by Original Camera Number; activar Ignore extension y desactivar uso de timecode.",
+            "Relink by Source Name con Timecode; mantener coincidencia exacta de nombres y desactivar Ignore extension si coinciden.",
+            "Relink by Tape Name con Start/End; activar Ignore extension para mezclar distintos nombres."
+          ],
+          "correctIndex": 2,
+          "explanation": "En flujos file‑based, Relink by Source Name + Timecode es el criterio consistente si Source File se preservó. Ignorar extensión no es necesario si los nombres coinciden; Tape Name es propio de flujos de cinta."
+        },
+        {
+          "category": "EVS LSM Legacy / XT3 / XT‑VIA e IPDirector",
+          "prompt": "En un remoto LSM Legacy operando en PGM+PRV, al activar Split Audio durante la reproducción multicámara:",
+          "options": [
+            "El vídeo conmuta de ángulo en PGM mientras el audio permanece bloqueado a la fuente fijada hasta desactivar Split Audio.",
+            "Se produce un retardo fijo entre audio y vídeo para evitar clics y ambos quedan desincronizados temporalmente.",
+            "El audio sigue cambiando con cada conmutación de vídeo (audio‑follows‑video) y solo se separa en PRV.",
+            "Se bloquea la conmutación de vídeo en PGM y solo se permite el cambio de audio mientras dure Split Audio."
+          ],
+          "correctIndex": 0,
+          "explanation": "Split Audio separa la conmutación: el vídeo puede cambiar de ángulo en PGM mientras el audio permanece anclado a la fuente establecida, hasta desactivar la función."
+        },
+        {
+          "category": "EVS LSM Legacy / XT3 / XT‑VIA e IPDirector",
+          "prompt": "En el LSM Legacy con el T‑Bar en modo VAR (variable), el rango de velocidades controlado respecto a la velocidad normal es:",
+          "options": [
+            "De −200% a +100% como máximo.",
+            "De −50% a +150% únicamente.",
+            "De 0% a +400% sin reproducción inversa.",
+            "Aproximadamente de −100% a +200%."
+          ],
+          "correctIndex": 3,
+          "explanation": "En modo VAR, el T‑Bar suele abarcar reproducción inversa hasta −100% y avance acelerado hasta alrededor de +200%, según configuración del servidor."
+        },
+        {
+          "category": "EVS LSM Legacy / XT3 / XT‑VIA e IPDirector",
+          "prompt": "Durante una repetición, la función LAST CUE del LSM Legacy:",
+          "options": [
+            "Activa la autosincronía con el PRV para forzar un TAKE simultáneo.",
+            "Lleva al punto IN del último clip reproducido, ignorando el último cue intermedio.",
+            "Crea un marcador global en la playlist con el código de tiempo del último TAKE.",
+            "Recupera el último punto de cue ejecutado en ese canal y sitúa el cabezal exactamente en ese fotograma para relanzar."
+          ],
+          "correctIndex": 3,
+          "explanation": "LAST CUE recuerda el último cue lanzado y reposiciona el canal en ese frame para facilitar relanzar la acción. No modifica playlists ni sincroniza con PRV."
+        },
+        {
+          "category": "Códecs, MXF y XDCAM / Cine Digital",
+          "prompt": "Sobre MXF OP1a y OP‑Atom, señala la opción incorrecta:",
+          "options": [
+            "OP1a agrega en un único archivo vídeo y todas las pistas de audio asociadas, adecuado para másteres de entrega.",
+            "OP‑Atom divide las esencias en archivos separados por pista (p. ej., un .mxf por cada canal de audio y uno por vídeo).",
+            "OP‑Atom es idóneo para entregas broadcast con un único fichero monolítico de vídeo+audio para emisión lineal.",
+            "Ambos pueden transportar esencias PCM o MPEG‑2/AVC, dependiendo de los metadatos y UL correspondientes."
+          ],
+          "correctIndex": 2,
+          "explanation": "OP‑Atom no es un contenedor monolítico para entrega; separa pistas por archivo y se usa típicamente en Avid para edición. OP1a sí es monolítico y habitual en entregas."
+        },
+        {
+          "category": "Códecs, MXF y XDCAM / Cine Digital",
+          "prompt": "Sobre soportes Sony Professional Disc, señala la opción incorrecta:",
+          "options": [
+            "PFD‑50DLA: ~50 GB, regrabable de doble capa.",
+            "PFD‑128QLW: ~128 GB, regrabable de cuádruple capa.",
+            "PFD‑23A: ~23 GB, regrabable de capa simple.",
+            "PFD‑100TLA: ~100 GB, regrabable de triple capa."
+          ],
+          "correctIndex": 1,
+          "explanation": "PFD‑128QLW es quad‑layer write‑once (no regrabable). Los modelos 23A, 50DLA y 100TLA son regrabables de una, dos y tres capas respectivamente."
+        },
+        {
+          "category": "Adobe After Effects y Photoshop",
+          "prompt": "Respecto a máscaras de capa en Photoshop, señala la opción incorrecta:",
+          "options": [
+            "Pueden contener degradados y trazos de pincel para transparencias parciales.",
+            "Permiten ocultar/mostrar contenido de forma no destructiva.",
+            "Cuando se aplica un Filtro Inteligente, la máscara de capa se rasteriza y deja de poder editarse.",
+            "Pueden invertirse seleccionando su miniatura y pulsando Ctrl/Cmd+I."
+          ],
+          "correctIndex": 2,
+          "explanation": "Las máscaras de capa son no destructivas y editables. Los Filtros Inteligentes añaden su propia máscara de filtro al objeto inteligente; no rasterizan ni inutilizan la máscara de capa."
+        },
+        {
+          "category": "Adobe After Effects y Photoshop",
+          "prompt": "En After Effects, al convertir los keyframes de una propiedad a Hold (Mantener):",
+          "options": [
+            "Se redistribuye la duración entre claves para mantener continuidad de velocidad.",
+            "Los valores permanecen constantes entre claves y el cambio ocurre instantáneamente en el fotograma del siguiente keyframe.",
+            "La trayectoria se interpola con curvas Bezier espaciales y temporales por defecto.",
+            "Se aplica un suavizado temporal (ease in/out) entre claves manteniendo la misma velocidad media."
+          ],
+          "correctIndex": 1,
+          "explanation": "Hold elimina la interpolación temporal entre keyframes: el valor salta de uno a otro sin transición. No introduce ease ni Bezier."
+        },
+        {
+          "category": "Lenguaje audiovisual y teoría del montaje",
+          "prompt": "Respecto al eje de 180°, señala la opción incorrecta:",
+          "options": [
+            "Cumplir la regla evita necesariamente todos los jump cuts, incluso con focales y tamaños de plano similares.",
+            "Variar al menos ~30° y/o tamaño de plano ayuda a la continuidad cuando se corta dentro del mismo lado del eje.",
+            "Un plano neutro sobre el eje o un movimiento continuo de cámara puede servir de transición para cambiar de lado.",
+            "Cruzar el eje sin un plano puente puede invertir las direcciones relativas y confundir la espacialidad."
+          ],
+          "correctIndex": 0,
+          "explanation": "La regla de 180° restringe la colocación para mantener coherencia espacial, pero no evita por sí sola los jump cuts (la regla de 30° y cambios de escala inciden en ello)."
+        },
+        {
+          "category": "Lenguaje audiovisual y teoría del montaje",
+          "prompt": "En la práctica de montaje, identifica la afirmación correcta sobre Match Cut y Jump Cut:",
+          "options": [
+            "El Match Cut preserva continuidad formal (forma/acción/posición) entre planos distintos, mientras el Jump Cut introduce una discontinuidad perceptible por ruptura de continuidad temporal o espacial.",
+            "El Jump Cut se caracteriza por mantener el eje y cambiar de escala sutilmente para suavizar la transición, a diferencia del Match Cut.",
+            "Ambos buscan continuidad: el Jump Cut en movimiento y el Match Cut en dirección de mirada.",
+            "El Match Cut es un corte brusco que evidencia elipsis, y el Jump Cut una coincidencia precisa de acción que oculta la elipsis."
+          ],
+          "correctIndex": 0,
+          "explanation": "Match Cut enlaza planos mediante coincidencias formales o de acción para suavizar la transición; Jump Cut provoca ruptura perceptible (temporal/espacial) y subraya la discontinuidad."
+        },
+        {
+          "category": "Audio Broadcast, Redes IP y Almacenamiento",
+          "prompt": "Durante la mezcla de una pieza, se requiere que la música baje automáticamente cuando entra la locución. La configuración técnica adecuada es:",
+          "options": [
+            "Compresor con sidechain insertado en la pista de música, disparado por la pista de locución, ajustando ratio y release al habla.",
+            "Puerta de ruido en la música con clave externa invertida para elevar el nivel cuando hay voz.",
+            "Expansor en la voz con sidechain desde la música para realzar transitorios.",
+            "Limitador en el master con detección por picos para contener la suma de voz y música."
+          ],
+          "correctIndex": 0,
+          "explanation": "El ducking se logra comprimiendo la música con sidechain alimentado por la voz, de modo que la música se atenúe automáticamente cuando hay locución."
+        },
+        {
+          "category": "III Convenio CRTVE, Ley 13/2022 e Igualdad",
+          "prompt": "Según el art. 50 del III Convenio Colectivo de CRTVE, si una jornada finaliza a las 23:15 y la siguiente está programada a las 07:30 del día siguiente, la actuación correcta es:",
+          "options": [
+            "Acumular el descanso pendiente al final de la segunda jornada sin modificar la entrada.",
+            "Realizar una pausa intermedia adicional para compensar la falta de descanso entre jornadas.",
+            "Retrasar la hora de entrada para respetar un descanso mínimo de 12 horas, manteniendo la hora de salida prevista.",
+            "Acudir a la hora prevista y compensar posteriormente con horas extraordinarias."
+          ],
+          "correctIndex": 2,
+          "explanation": "El art. 50 establece un descanso mínimo de 12 horas entre el final de una jornada y el inicio de la siguiente. Si no se respeta, debe retrasarse la entrada manteniendo la salida publicada."
+        },
+        {
+          "category": "III Convenio CRTVE, Ley 13/2022 e Igualdad",
+          "prompt": "Sobre los criterios de tratamiento informativo de la violencia contra las mujeres en RTVE, señala la opción incorrecta:",
+          "options": [
+            "Usar terminología precisa que no diluya la responsabilidad del agresor.",
+            "No difundir datos que permitan la identificación de víctimas o de menores.",
+            "Incluir siempre imágenes del lugar y testimonios vecinales aunque no aporten contexto, para transmitir cercanía.",
+            "Evitar la espectacularización y el morbo, priorizando el enfoque contextual y preventivo."
+          ],
+          "correctIndex": 2,
+          "explanation": "Las guías internas recomiendan evitar morbo y elementos accesorios sin valor informativo; proteger la identidad de víctimas/menores y usar lenguaje preciso que no diluya la autoría del agresor."
+        }
+      ]
+    },
     {
       "id": "007",
       "title": "Examen 007",
