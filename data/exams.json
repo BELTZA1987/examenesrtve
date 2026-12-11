@@ -1,7 +1,267 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-11",
   "exams": [
+    {
+      "id": "009",
+      "title": "Examen 009",
+      "date": "2026-12-11",
+      "generation": 2,
+      "level": "ALTA / OPOSICIÓN REAL",
+      "timeMinutes": 29,
+      "blocks": [
+        "Señal, color y medida",
+        "Avid Media Composer / Interplay",
+        "EVS LSM Legacy / XT3 / IPDirector",
+        "Códecs / MXF / XDCAM / Cine digital",
+        "Adobe After Effects / Photoshop",
+        "Teoría del montaje y lenguaje audiovisual",
+        "Audio broadcast / Redes IP / Almacenamiento",
+        "Normativa general (CE / LPRL / Ley 13/2022 / Igualdad / III Convenio)"
+      ],
+      "questions": [
+        {
+          "category": "Señal, color y medida",
+          "prompt": "En cuantificación Y’CbCr de 10 bits (NCL) en interfaz SDI, ¿cuál de las siguientes afirmaciones es correcta?",
+          "options": [
+            "Y’ legal ocupa 64–940, Cb/Cr legales 64–960; los códigos 0–3 y 1020–1023 se reservan para TRS.",
+            "Y’ legal ocupa 16–235, Cb/Cr legales 16–240; los códigos 0–3 y 1020–1023 se reservan para TRS.",
+            "Y’ legal ocupa 4–1019, Cb/Cr legales 4–1019; los códigos 0–7 y 1016–1023 se reservan para TRS.",
+            "Y’ legal ocupa 64–960, Cb/Cr legales 64–940; los códigos 4–7 y 1016–1019 se reservan para TRS."
+          ],
+          "correctIndex": 0,
+          "explanation": "En 10 bits NCL, Y’ legal = 64–940, Cb/Cr legales = 64–960, con 0–3 y 1020–1023 reservados a los TRS (SMPTE). Los valores 16–235/16–240 corresponden a 8 bits."
+        },
+        {
+          "category": "Señal, color y medida",
+          "prompt": "En 12G‑SDI (SMPTE ST 2082, 11,88 Gb/s), un jitter aleatorio de 0,20 UI equivale aproximadamente a:",
+          "options": [
+            "33,6 ps.",
+            "84,0 ps.",
+            "16,8 ps.",
+            "8,4 ps."
+          ],
+          "correctIndex": 2,
+          "explanation": "Periodo de bit = 1/11,88e9 ≈ 84,18 ps. 0,20 UI → 0,20×84,18 ≈ 16,8 ps."
+        },
+        {
+          "category": "Señal, color y medida",
+          "prompt": "Para 1080i/50 conforme a SMPTE 274M, indique los totales por cuadro y por línea en el dominio muestreado:",
+          "options": [
+            "1250 líneas totales por cuadro y 2048 muestras totales por línea.",
+            "750 líneas totales por cuadro y 1650 muestras totales por línea.",
+            "1080 líneas activas por cuadro y 1920 muestras activas por línea.",
+            "1125 líneas totales por cuadro y 2200 muestras totales por línea."
+          ],
+          "correctIndex": 3,
+          "explanation": "SMPTE 274M define 1125 líneas totales con 1920×1080 activo y 2200 muestras por línea totales (incluye porciones en blanco)."
+        },
+        {
+          "category": "Señal, color y medida",
+          "prompt": "Sobre PQ (ST 2084) y HLG (ARIB STD‑B67), señale la opción correcta:",
+          "options": [
+            "Ambas curvas son relativas a la escena y exigen metadatos dinámicos (CM v2) para poder visualizarse en SDR.",
+            "PQ sólo es válido con Rec.709; HLG requiere siempre Rec.2020 y 12 bits para operar.",
+            "HLG fija 1000 nits de referencia y necesita siempre metadatos estáticos; PQ es relativo a la escena y prescinde de metadatos.",
+            "HDR10 (PQ) emplea luminancia absoluta en nits y metadatos estáticos; HLG es relativo (scene‑referred) y no fija nits de pico ni precisa metadatos estáticos."
+          ],
+          "correctIndex": 3,
+          "explanation": "PQ (HDR10) usa EOTF absoluta en nits y metadatos estáticos (MaxFALL/MaxCLL); HLG es scene‑referred, no impone nits fijos ni requiere metadatos estáticos."
+        },
+        {
+          "category": "Avid Media Composer / Interplay",
+          "prompt": "En Avid Media Composer, en modo Trim con los rodillos exteriores en rojo (Slide) sobre un segmento:",
+          "options": [
+            "Se mueven los contenidos internos del segmento manteniendo fijos sus puntos de corte (Slip).",
+            "Se recortan los bordes del segmento y cambia la duración total de la secuencia.",
+            "Se desplaza el segmento en el tiempo ajustando simultáneamente sus puntos de entrada y salida, sin variar su duración ni la de la secuencia.",
+            "Se desplaza el punto de corte común entre dos segmentos adyacentes sin mover el contenido de ninguno (Roll)."
+          ],
+          "correctIndex": 2,
+          "explanation": "Slide traslada el segmento dentro del hueco manteniendo constantes las duraciones; Slip modifica contenido interno (rodillos amarillos) y Roll mueve un corte común."
+        },
+        {
+          "category": "Avid Media Composer / Interplay",
+          "prompt": "Con un rango IN–OUT marcado y las pistas habilitadas para automatización, al pulsar en Audio Mixer:",
+          "options": [
+            "Set Level/Pan In/Out crea una rampa lineal de IN a OUT; Set Level/Pan Global sólo inserta una clave al inicio del rango.",
+            "Set Level/Pan In/Out ignora el rango y escribe globalmente; Set Level/Pan Global respeta IN y OUT exclusivamente.",
+            "Set Level/Pan In/Out escribe claves en IN y OUT con el valor actual; Set Level/Pan Global escribe claves al inicio y final de cada segmento seleccionado en todo su recorrido.",
+            "Set Level/Pan In/Out sólo actúa sobre la pista enfocada; Set Level/Pan Global sólo sobre pistas ocultas."
+          ],
+          "correctIndex": 2,
+          "explanation": "In/Out inserta claves exactamente en IN y OUT; Global aplica a todo el segmento/selección, creando claves al inicio y final de cada tramo afectado."
+        },
+        {
+          "category": "Avid Media Composer / Interplay",
+          "prompt": "Tras agrupar clips de cámara mediante Bin -> AutoSync… por Timecode y marcando “Create Group Clips”, el elemento generado en el bin:",
+          "options": [
+            "Pierde el metadato Source Timecode y requiere resincro por forma de onda para conmutar ángulos.",
+            "Se crea como una secuencia con render obligatorio (barra azul) sin opción de conmutación en tiempo real.",
+            "Añade el sufijo (Grp) al nombre y permite conmutación de ángulos en reproducción desde el monitor de Grabación con Toggle Multicam.",
+            "Sustituye los master clips originales y hereda únicamente su canal de audio 1."
+          ],
+          "correctIndex": 2,
+          "explanation": "El Group Clip se identifica con sufijo (Grp) y permite conmutación multicámara; no destruye los masters ni pierde metadatos de TC."
+        },
+        {
+          "category": "Avid Media Composer / Interplay",
+          "prompt": "Con Dupe Detection activado, el marcado de duplicados en la línea de tiempo se produce cuando:",
+          "options": [
+            "Existe coincidencia entre secuencias de proyectos distintos al compartir el mismo bin.",
+            "Coinciden Source Name (Tape/Source File) y Source Timecode en la misma pista; no se consideran Aux TC salvo que se hayan promovido a Source.",
+            "Coinciden los códigos de tiempo de grabación (Record TC) aunque los orígenes sean distintos.",
+            "Se detecta cualquier similitud de forma de onda sin atender a nombres de origen ni timecodes."
+          ],
+          "correctIndex": 1,
+          "explanation": "Dupe Detection compara Source Name y Source TC por pista; no usa Record TC ni Aux TC salvo promoción a Source."
+        },
+        {
+          "category": "EVS LSM Legacy / XT3 / IPDirector",
+          "prompt": "En el remoto LSM Legacy, la secuencia operativa estándar para cargar un plano concreto es:",
+          "options": [
+            "Escoger Cámara, seleccionar Banco, elegir Página, llamar Clip.",
+            "Seleccionar Página, elegir Banco, llamar Clip, escoger Cámara.",
+            "Llamar Clip, seleccionar Página, escoger Cámara, elegir Banco.",
+            "Elegir Banco, llamar Clip, seleccionar Página, escoger Cámara."
+          ],
+          "correctIndex": 1,
+          "explanation": "La jerarquía de acceso es Página → Banco → Clip → Cámara."
+        },
+        {
+          "category": "EVS LSM Legacy / XT3 / IPDirector",
+          "prompt": "En un XT3 configurado para SuperMotion 4× a 1080i/50, ¿cuántos canales de grabación consume cada cámara de alta velocidad?",
+          "options": [
+            "2 canales de grabación por cámara.",
+            "4 canales de grabación por cámara.",
+            "3 canales de grabación por cámara.",
+            "1 canal de grabación por cámara."
+          ],
+          "correctIndex": 2,
+          "explanation": "En XT/XT3, 3× suele requerir 2 canales por cámara; 4× requiere 3 canales por cámara."
+        },
+        {
+          "category": "EVS LSM Legacy / XT3 / IPDirector",
+          "prompt": "En un XT3 operado en modo PGM+PRV desde un LSM Legacy, al ejecutar TAKE:",
+          "options": [
+            "Sólo se realiza un CUE del PRV sin emitir cambios en PGM.",
+            "Se lanza una mezcla de 1 s entre PRV y PGM y ambos continúan en paralelo.",
+            "Se conmuta con corte el contenido del PRV al PGM y el PRV pasa a mostrar el PGM anterior.",
+            "Se detiene el PGM y comienza la reproducción del PRV en bucle sin conmutación."
+          ],
+          "correctIndex": 2,
+          "explanation": "TAKE en PGM+PRV realiza corte al PRV y hace swap entre buses PRV/PGM."
+        },
+        {
+          "category": "Códecs / MXF / XDCAM / Cine digital",
+          "prompt": "En un DCP interoperable para salas de cine, la combinación correcta es:",
+          "options": [
+            "Codificación JPEG 2000 con muestreo 4:4:4 en espacio CIE XYZ y gamma 2,6.",
+            "JPEG 2000 en Rec.2020 con gamma 2,4.",
+            "HEVC Main10 en Y’CbCr 4:2:2 Rec.709 con gamma BT.1886.",
+            "Apple ProRes 4444 en Rec.709 con gamma 2,4."
+          ],
+          "correctIndex": 0,
+          "explanation": "El DCP estándar usa JPEG 2000 en CIE XYZ (normalmente 4:4:4) y gamma 2,6."
+        },
+        {
+          "category": "Códecs / MXF / XDCAM / Cine digital",
+          "prompt": "El formato de producción XDCAM HD422 a 50i (25 fps) se caracteriza por:",
+          "options": [
+            "MPEG‑2 Intra a 50 Mb/s con muestreo 4:2:0, audio PCM 2 canales a 16 bits en MXF OP‑Atom.",
+            "HEVC Long GOP a 50 Mb/s con muestreo 4:2:2, audio AAC 8 canales en MXF OP1b.",
+            "MPEG‑2 Long GOP a 50 Mb/s con muestreo 4:2:2, audio PCM hasta 8 canales a 24 bits encapsulado en MXF OP1a.",
+            "AVC‑Intra a 50 Mb/s con muestreo 4:2:2, audio PCM 4 canales a 24 bits en QuickTime MOV."
+          ],
+          "correctIndex": 2,
+          "explanation": "XDCAM HD422 50i usa MPEG‑2 Long GOP 50 Mb/s 4:2:2, hasta 8 canales PCM 24 bits, encapsulado MXF OP1a."
+        },
+        {
+          "category": "Adobe After Effects / Photoshop",
+          "prompt": "En After Effects, al aplicar Keyframe Assistant -> Easy Ease In a un fotograma clave:",
+          "options": [
+            "Equivale a Easy Ease (F9), que facilita tanto la entrada como la salida.",
+            "Bloquea el valor (Hold/Mantener) antes y después del fotograma clave.",
+            "Se suaviza la salida desde ese fotograma y no la entrada.",
+            "Se suaviza la velocidad de entrada hacia ese fotograma clave, manteniendo sin facilitar la salida."
+          ],
+          "correctIndex": 3,
+          "explanation": "Ease In facilita la llegada (entrada) al keyframe; Ease Out facilita la salida; Easy Ease aplica ambos; Hold mantiene sin interpolación temporal."
+        },
+        {
+          "category": "Adobe After Effects / Photoshop",
+          "prompt": "Seleccione el conjunto que contiene únicamente formatos de imagen/imagen secuencial admitidos habitualmente y excluye formatos de audio:",
+          "options": [
+            "TGA, PNG, AIFF, BMP, DPX.",
+            "DPX, OpenEXR (EXR), TGA, PNG, BMP.",
+            "DPX, EXR, PNG, OGG, TGA.",
+            "EXR, TIFF, FLAC, PNG, BMP."
+          ],
+          "correctIndex": 1,
+          "explanation": "OGG, AIFF y FLAC son formatos de audio; el resto son formatos de imagen/imagen secuencial."
+        },
+        {
+          "category": "Teoría del montaje y lenguaje audiovisual",
+          "prompt": "Respecto al eje de 180°, señala la opción incorrecta:",
+          "options": [
+            "Reubicar la cámara atravesando físicamente el eje en una toma continua puede legitimar el cambio de lado.",
+            "Introducir un plano neutro sobre el eje (plano nodal) puede permitir el cruce manteniendo continuidad.",
+            "Usar un movimiento que muestre el nuevo posicionamiento espacial facilita la reorientación del espectador.",
+            "Aplicar una disolvencia sin modificar encuadre garantiza que el salto del eje no se perciba."
+          ],
+          "correctIndex": 3,
+          "explanation": "La disolvencia por sí sola no corrige un salto de eje; planos neutros, movimientos que muestren el cruce o reubicación explícita sí pueden legitimar el cambio."
+        },
+        {
+          "category": "Audio broadcast / Redes IP / Almacenamiento",
+          "prompt": "Se entrega una mezcla a −21,0 LUFS integrados con picos verdaderos a −0,5 dBTP. Para cumplir EBU R128 (objetivo −23,0 LUFS y true peak ≤ −1,0 dBTP) sin remezclar, la corrección mínima adecuada es:",
+          "options": [
+            "Sólo limitar 0,5 dBTP; la sonoridad integrada quedará conforme al objetivo.",
+            "Aplicar −2,0 LU y compensar +1,5 dB en un limitador brickwall, situando el true peak en −1,0 dBTP.",
+            "Subir 1,0 LU la mezcla y después limitar hasta −1,0 dBTP.",
+            "Aplicar −2,0 LU de ganancia global; la nueva medida será ~−23,0 LUFS y ~−2,5 dBTP, dentro de especificación."
+          ],
+          "correctIndex": 3,
+          "explanation": "Para pasar de −21 a −23 LUFS se reduce 2 LU. El true peak baja 2 dB (−2,5 dBTP) y cumple ≤ −1 dBTP. Limitar no ajusta integración."
+        },
+        {
+          "category": "Normativa general (Igualdad / RTVE)",
+          "prompt": "Sobre los criterios de tratamiento informativo de la violencia contra las mujeres en RTVE, señala la opción incorrecta:",
+          "options": [
+            "Evitar el sensacionalismo y preservar la dignidad y privacidad de víctimas y allegados.",
+            "Aportar contexto estructural de desigualdad y recursos de ayuda en piezas y cierres.",
+            "Emplear terminología jurídica adecuada evitando eufemismos como “crimen pasional”.",
+            "Identificar sin restricción la dirección exacta del suceso para dotar de precisión geográfica."
+          ],
+          "correctIndex": 3,
+          "explanation": "No se deben difundir datos que permitan identificar y localizar a las víctimas; el resto recoge pautas de rigor y no revictimización."
+        },
+        {
+          "category": "Normativa general (Ley 13/2022)",
+          "prompt": "Según la Ley 13/2022, para plataformas de intercambio de vídeos, ¿qué obligación es correcta?",
+          "options": [
+            "Emitir en abierto un informe mensual de inversión publicitaria segmentada por franja y género del público.",
+            "Adoptar medidas apropiadas para proteger a los menores y al público frente a contenidos nocivos, incluyendo sistemas de denuncia y control parental.",
+            "Aplicar obligatoriamente metadatos HDR dinámicos en todos los contenidos cargados por usuarios.",
+            "Limitar por ley todo contenido generado por usuarios a clasificación +18 independientemente de su naturaleza."
+          ],
+          "correctIndex": 1,
+          "explanation": "La Ley 13/2022 exige medidas de protección (p. ej., control parental, sistemas de denuncia). Las otras opciones no son obligaciones establecidas para VSP."
+        },
+        {
+          "category": "Normativa general (Igualdad / II Plan de Igualdad RTVE)",
+          "prompt": "En relación con el II Plan de Igualdad y la Guía de Igualdad de RTVE, ¿cuál de estas afirmaciones es correcta respecto a conciliación?",
+          "options": [
+            "Las medidas se circunscriben a mujeres con menores a cargo y no son aplicables a varones sin descendencia.",
+            "Sólo se activan previa declaración de emergencia familiar y con carácter temporal no prorrogable.",
+            "Su aplicación excluye a turnos rotatorios por su impacto en el servicio público esencial.",
+            "Las medidas de conciliación están concebidas para toda la plantilla, promoviendo la corresponsabilidad más allá de la existencia de hijos o cuidados."
+          ],
+          "correctIndex": 3,
+          "explanation": "La conciliación se orienta a toda la plantilla y promueve la corresponsabilidad; no se limita por sexo, parentalidad o tipo de turno."
+        }
+      ]
+    },
     {
       "id": "008",
       "title": "Examen 008",
